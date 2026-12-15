@@ -30,6 +30,11 @@ make
 
 The build process assembles graphics/text patches into `hacked.gba` (starting from your local `original.gba`) and also regenerates translation-related binary assets.
 
+Other targets:
+- `make check` — validate the text JSON and binary sizes (`tools/analyze_text.py`); also runs before every build
+- `make test` — run the Node unit tests for the shared text parser (`tools/lib/parse.js`)
+- `make clean` — remove the build outputs
+
 ## Translation/editor tools
 
 This repo includes browser-based helper tools under `tools/translate/` for working on script/menu/battle text data.
@@ -59,7 +64,3 @@ When reporting, include:
 
 - This repository does **not** distribute the original game ROM.
 - You must provide your own legally obtained `original.gba` for local builds.
-
----
-
-If you want, the next step can be creating a dedicated `GLITCHES.md` tracker in this fork so active issues are easier to organize and fix.

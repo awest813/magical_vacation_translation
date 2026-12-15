@@ -28,7 +28,7 @@ var characterWidths = [
   "Brownie", "Miss Madeleine", "Empty", "Empty", "Pooka", "Chappy", "Pucine"].map(computeWidth);
 
 function computeWidth(s) {
-  var width = 0
+  var width = 0;
   for (var ii = 0; ii < s.length; ii++) {
     width += (charWidths[s[ii]] || 0);
   }
@@ -44,7 +44,7 @@ function substituteMacros(english) {
   }
   for (var ii = 1; ii < strings.length; ii += 2) {
     if (!glossary[strings[ii]]) {
-      console.log ("Glossary name '" + strings[ii] + "' doesn't exist!");
+      console.log("Glossary name '" + strings[ii] + "' doesn't exist!");
       return english;
     }
     strings[ii] = glossary[strings[ii]];
@@ -54,7 +54,7 @@ function substituteMacros(english) {
 
 function insertLineBreaks(line, newlineInsert) {
   var words = line.split(" ");
-  var widths = []
+  var widths = [];
   words.forEach(function (w) {
     var width = 0;
     for (var ii = 0; ii < w.length; ii++) {
@@ -66,14 +66,15 @@ function insertLineBreaks(line, newlineInsert) {
         // Money control code, assume max width of 6 * 7 = 42
           width += 42;
         } else if (w[ii+1] == "8" && w[ii+2] == "7") {
-        // Item control code.
+          // Item control code. The argument is its own escape: "\87\19".
           ii += 3;
-          var n = parseInt(w.substring(ii, ii+2), 16);
-          width += itemWidths[n] + 18; // + 18 for icon
+          var n = parseInt(w.substring(ii+1, ii+3), 16);
+          width += (itemWidths[n] || 0) + 18; // + 18 for icon
         } else if (w[ii+1] == "8" && w[ii+2] == "6") {
+          // Character name control code, e.g. "\86\03".
           ii += 3;
-          var n = parseInt(w.substring(ii, ii+2), 16);
-          width += characterWidths[n];
+          var n = parseInt(w.substring(ii+1, ii+3), 16);
+          width += (characterWidths[n] || 0);
         }
         ii += 2;
         continue;

@@ -1,4 +1,4 @@
-.PHONY: all clean check
+.PHONY: all clean check test
 
 all: check
 	rm -f hacked.gba hacked.ups
@@ -36,3 +36,10 @@ all: check
 
 check:
 	python3 tools/analyze_text.py
+
+test:
+	node tests/test_parse.js
+	node tests/test_parse_fixes.js
+
+clean:
+	rm -f hacked.gba hacked.ups tmp.S

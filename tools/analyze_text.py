@@ -54,12 +54,11 @@ def check_bin_file(filepath):
         prev_offset = offset
 
     if wrap_count > 0:
-        print(f"CRITICAL: Detected {wrap_count} potential offset wraps! This confirms 16-bit offset overflow.")
-        # We return 0 here because wraps are expected in this specific engine
-        return 0
+        # Wraps are expected: the engine stores offsets modulo 0x10000.
+        print(f"INFO: {wrap_count} 16-bit offset wrap(s) in the table (expected for this engine).")
     else:
-        print("No obvious offset wraps detected in the table range.")
-        return 0
+        print("No offset wraps detected in the table range.")
+    return 0
 
 def check_script_bin():
     e1 = check_bin_file(SCRIPT_BIN)
@@ -170,7 +169,7 @@ def check_other_files():
     relocated_files = ["script.bin", "cutscene.bin"]
 
     if os.path.exists(original_dir):
-        for filename in os.listdir(text_dir):
+        for filename in sorted(os.listdir(text_dir)):
             if filename.endswith(".bin"):
                 original_filename = "original_" + filename
                 original_filepath = os.path.join(original_dir, original_filename)
@@ -182,7 +181,7 @@ def check_other_files():
                     diff = trans_size - orig_size
 
                     if filename in relocated_files:
-                         print(f"INFO: {filename} is relocated. Size: {trans_size} (Original: {orig_size}). Delta: +{diff} bytes. This is usually fine.")
+                         print(f"INFO: {filename} is relocated. Size: {trans_size} (Original: {orig_size}). Delta: {diff:+} bytes. This is usually fine.")
                     elif diff > 0:
                         print(f"WARNING: {filename} is larger than original! ({trans_size} > {orig_size}, +{diff} bytes). This might overwrite data!")
                         errors += 1
@@ -197,6 +196,8 @@ def check_other_files():
     return errors
 
 if __name__ == "__main__":
+    # Paths are relative to the repository root; allow running from anywhere.
+    os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
     err_bin = check_script_bin()
     err_json = check_script_json()
     err_files = check_other_files()

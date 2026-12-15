@@ -23,12 +23,13 @@ function testInsertLineBreaksFix() {
   itemWidths[16] = 1000; // Index 0x10
   itemWidths[0] = 1;     // Index 0x00
 
-  const inputItem = "Start \\8710 End";
+  // The script data writes the argument as a separate escape: "\87\10".
+  const inputItem = "Start \\87\\10 End";
   // If parsed correctly (0x10), width adds 1000+18 > 160. Result should have newline.
-  // If parsed incorrectly (0x00), width adds 1+18 < 160. Result should not have newline.
+  // If parsed incorrectly, the width is small or NaN and no newline is inserted.
 
   const resultItem = insertLineBreaks(inputItem, "\n");
-  assert.ok(resultItem.includes("\n"), "Should parse \\8710 as item 0x10 and trigger line break. Got: " + resultItem);
+  assert.ok(resultItem.includes("\n"), "Should parse \\87\\10 as item 0x10 and trigger line break. Got: " + resultItem);
 
   // Test \86 (Character)
   // Ensure we don't go out of bounds (characterWidths is short)
@@ -36,13 +37,19 @@ function testInsertLineBreaksFix() {
   characterWidths[16] = 1000;
   characterWidths[0] = 1;
 
-  const inputChar = "Start \\8610 End";
+  const inputChar = "Start \\86\\10 End";
   const resultChar = insertLineBreaks(inputChar, "\n");
-  assert.ok(resultChar.includes("\n"), "Should parse \\8610 as character 0x10 and trigger line break. Got: " + resultChar);
+  assert.ok(resultChar.includes("\n"), "Should parse \\86\\10 as character 0x10 and trigger line break. Got: " + resultChar);
 
   // Restore
   for(let i=0; i<originalItemWidths.length; i++) itemWidths[i] = originalItemWidths[i];
   for(let i=0; i<originalCharWidths.length; i++) characterWidths[i] = originalCharWidths[i];
+
+  // A line with a character name followed by enough text must still wrap:
+  // a NaN width would silently disable wrapping for the rest of the line.
+  const longLine = "\\86\\03 " + "word ".repeat(40);
+  assert.ok(insertLineBreaks(longLine, "\n").includes("\n"),
+            "Text after a character name must still be wrapped");
 
   console.log("testInsertLineBreaksFix passed!");
 }
