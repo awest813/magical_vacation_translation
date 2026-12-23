@@ -6,16 +6,29 @@ import sys
 
 # File paths
 SCRIPT_JSON = "text/_script.json"
+TEXT_JSONS = [
+    SCRIPT_JSON,
+    "text/_battle_text.json",
+    "text/_menu.json",
+    "text/_names.json",
+    "text/_cutscene.json",
+    "text/_character_cutscene.json",
+]
+GLOSSARY_JS = "tools/lib/glossary.js"
 SCRIPT_BIN = "text/script.bin"
 ORIGINAL_SCRIPT_BIN = "text/original/original_script.bin"
 TEXT_S = "text/text.S"
 
 # Regex for control codes \xx
 CONTROL_CODE_REGEX = re.compile(r"\\([0-9a-fA-F]{2})")
-# Regex for HTML tags
-HTML_TAG_REGEX = re.compile(r"<[^>]+>")
 # Regex for macros $...$
-MACRO_REGEX = re.compile(r"\$([^$]+)\$")
+MACRO_REGEX = re.compile(r"\$([^$]*)\$")
+# A backslash that isn't followed by exactly two hex digits
+BAD_ESCAPE_REGEX = re.compile(r"\\(?![0-9a-fA-F]{2})")
+# Markup the editors use to display Japanese. The game would print it literally.
+DISPLAY_MARKUP_REGEX = re.compile(r"<br>|</?span|\[space\]|\[icon ")
+# Script entries of the debug menu, which the exporter leaves out
+DEBUG_ENTRIES = range(1626, 1648)
 
 def check_bin_file(filepath):
     print(f"Checking {filepath}...")
@@ -65,52 +78,61 @@ def check_script_bin():
     e2 = check_bin_file(ORIGINAL_SCRIPT_BIN)
     return e1 + e2
 
-def check_script_json():
-    print(f"Checking {SCRIPT_JSON}...")
+def load_glossary_names():
+    with open(GLOSSARY_JS, "r", encoding="utf-8") as f:
+        return set(re.findall(r'^\s*"([^"]+)"\s*:', f.read(), re.MULTILINE))
+
+def check_english(english, macros):
+    """Returns a list of problems that would garble the text in the game."""
+    problems = []
+    if BAD_ESCAPE_REGEX.search(english):
+        problems.append("Malformed control code (expected \\ and two hex digits)")
+    if DISPLAY_MARKUP_REGEX.search(english):
+        problems.append("Display markup in text (use $n$ and $space$)")
+    if english.count("$") % 2 != 0:
+        problems.append("Unbalanced macro '$'")
+    else:
+        for name in MACRO_REGEX.findall(english):
+            if name not in macros:
+                problems.append(f"Unknown macro ${name}$")
+
+    # The fonts only cover ASCII.
+    plain = CONTROL_CODE_REGEX.sub("", MACRO_REGEX.sub("", english))
+    bad = sorted({c for c in plain if c != "\n" and not 0x20 <= ord(c) < 0x7F})
+    if bad:
+        problems.append("Characters without a glyph: " + ", ".join(f"U+{ord(c):04X}" for c in bad))
+    return problems
+
+def check_text_json(filepath, macros):
+    print(f"Checking {filepath}...")
     try:
-        with open(SCRIPT_JSON, "r", encoding="utf-8") as f:
-            script = json.load(f)
-    except Exception as e:
-        print(f"Error reading {SCRIPT_JSON}: {e}")
+        with open(filepath, "r", encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError) as e:
+        print(f"Error reading {filepath}: {e}")
         return 1
 
-    print(f"Entries: {len(script)}")
-
+    # Menus and names are split into sections, the others are flat.
+    sections = data if data and isinstance(data[0], list) else [data]
     errors = 0
-    warnings = 0
+    for s, section in enumerate(sections):
+        for i, entry in enumerate(section):
+            if filepath == SCRIPT_JSON and i in DEBUG_ENTRIES:
+                continue
+            english = entry.get("English", "")
+            where = f"{s}/{i}" if len(sections) > 1 else i
+            for problem in check_english(english, macros):
+                print(f"Error at index {where}: {problem}: {english[:80]!r}")
+                errors += 1
+            if "TODO" in english or "FIXME" in english:
+                print(f"Warning at index {where}: 'TODO' or 'FIXME' found in text: {english[:50]!r}")
 
-    for i, entry in enumerate(script):
-        english = entry.get("English", "")
-        if not english:
-            continue
-
-        # Check for unbalanced brackets
-        if english.count("<") != english.count(">"):
-            print(f"Error at index {i}: Unbalanced HTML tags: {english}")
-            errors += 1
-
-        if english.count("$") % 2 != 0:
-            print(f"Error at index {i}: Unbalanced macro '$': {english}")
-            errors += 1
-
-        # Check for suspicious content
-        if "TODO" in english or "FIXME" in english:
-            print(f"Warning at index {i}: 'TODO' or 'FIXME' found in text: {english[:50]}...")
-            warnings += 1
-
-        # Check for unprintable characters (excluding newline)
-        # We strip out control codes first to check remaining text
-        clean_text = CONTROL_CODE_REGEX.sub("", english)
-        clean_text = HTML_TAG_REGEX.sub("", clean_text)
-
-        for char in clean_text:
-            if ord(char) < 0x20 and char != '\n':
-                 print(f"Warning at index {i}: Unprintable char {ord(char):02X} found: {english[:50]}...")
-                 warnings += 1
-                 break
-
-    print(f"JSON Check Complete: {errors} errors, {warnings} warnings found.")
+    print(f"Entries: {sum(map(len, sections))}, errors: {errors}")
     return errors
+
+def check_json():
+    macros = load_glossary_names()
+    return sum(check_text_json(filepath, macros) for filepath in TEXT_JSONS)
 
 def check_other_files():
     print("Checking other text files...")
@@ -199,7 +221,7 @@ if __name__ == "__main__":
     # Paths are relative to the repository root; allow running from anywhere.
     os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
     err_bin = check_script_bin()
-    err_json = check_script_json()
+    err_json = check_json()
     err_files = check_other_files()
 
     if err_bin > 0 or err_json > 0 or err_files > 0:

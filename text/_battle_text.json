@@ -1186,7 +1186,7 @@
     ]
   },
   {
-    "English": "When the other player is ready,<br>press the A Button.<br>B: Menu, R: Title",
+    "English": "Press A when your opponent$n$\nis ready.$n$\nB: Menu, R: Title",
     "Japanese": "相手も通信の用意ができたら<br>Aボタンを押してください。<br>Bでメニュー、Rでタイトル",
     "Comments": "",
     "u8": [
@@ -1490,7 +1490,7 @@
     ]
   },
   {
-    "English": "increased.",
+    "English": "rose.",
     "Japanese": "になった",
     "Comments": "",
     "u8": [
@@ -1505,7 +1505,7 @@
     ]
   },
   {
-    "English": "Your stats rose from the hot spring!!",
+    "English": "Your stats rose!",
     "Japanese": "温泉の効能で能力が上がった！！",
     "Comments": "",
     "u8": [
@@ -1542,7 +1542,7 @@
     ]
   },
   {
-    "English": "HP and MP were restored",
+    "English": "HP/MP restored",
     "Japanese": "HP、MPが回復した",
     "Comments": "",
     "u8": [
@@ -1569,7 +1569,7 @@
     ]
   },
   {
-    "English": "[space][space][space]Title:\\98<br>[space][space][space][space]\\95 Wins[space]\\96 Losses",
+    "English": "$space$$space$$space$Title:|\\98`$n$\n$space$$space$$space$$space$|\\95` Wins$space$|\\96` Losses",
     "Japanese": "[space][space][space]称号：\\98<br>[space][space][space][space]\\95勝[space]\\96敗",
     "Comments": "",
     "u8": [
@@ -1606,7 +1606,7 @@
     ]
   },
   {
-    "English": "Communication was disconnected",
+    "English": "Disconnected",
     "Japanese": "通信が切断されました",
     "Comments": "",
     "u8": [

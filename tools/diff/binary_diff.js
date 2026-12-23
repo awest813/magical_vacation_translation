@@ -20,8 +20,11 @@ function readROM(which) {
 }
 
 function diff() {
-  if (!original_rom || !modified_rom) {
+  if (!rom.original || !rom.modified) {
     return 'Make sure you select ROMs to diff!';
+  }
+  if (rom.modified.u8.length < rom.original.u8.length) {
+    return 'The modified ROM is smaller than the original ROM!';
   }
   var bytes_per_row = 8;
   var output = '';

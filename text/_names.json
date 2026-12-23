@@ -15511,7 +15511,7 @@
       ]
     },
     {
-      "English": "Jill-o'-latern",
+      "English": "Jill-o'-lantern",
       "Japanese": "あんこくかぼちゃ",
       "Comments": "",
       "u8": [
@@ -19264,9 +19264,9 @@
   ],
   [
     {
-      "English": "Male",
+      "English": "]",
       "Japanese": "♂",
-      "Comments": "",
+      "Comments": "This translates to the male symbol in the font.",
       "u8": [
         0,
         27,
@@ -19287,9 +19287,9 @@
       ]
     },
     {
-      "English": "Female",
+      "English": "[",
       "Japanese": "♀",
-      "Comments": "",
+      "Comments": "This translates to the female symbol in the font.",
       "u8": [
         0,
         28,
@@ -19310,7 +19310,7 @@
       ]
     },
     {
-      "English": "Unknown",
+      "English": "?",
       "Japanese": "?",
       "Comments": "",
       "u8": [

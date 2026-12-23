@@ -14,18 +14,22 @@ function readROM(e) {
   var fileReader = new FileReader();
   fileReader.onload = function (e) {
     rom = new Uint8Array(e.target.result);
+    update();
   };
   fileReader.readAsArrayBuffer(file);
 }
 
 function update() {
+  if (!rom || !(offset >= 0)) return;
+  // Don't read past the end of the ROM.
+  var end = Math.max(0, Math.min(length || 0, rom.length - offset));
   var original = '';
   var tabled = '';
-  for (var ii = 0; ii < length; ii++) {
+  for (var ii = 0; ii < end; ii++) {
     original += pad(rom[offset+ii].toString(16), 2) + ' ';
     original += (ii % 16 == 15) ?  '\n' : ' ';
   }
-  for (var ii = 0; ii < length/2; ii++) {
+  for (var ii = 0; ii < Math.floor(end/2); ii++) {
     var v = (rom[offset + 2*ii] << 8) + rom[offset + 2*ii + 1];
     if (table[v]) {
       tabled += table[v]

@@ -1,4 +1,4 @@
-.PHONY: all clean check test
+.PHONY: all clean check test text
 
 all: check
 	rm -f hacked.gba hacked.ups
@@ -34,12 +34,17 @@ all: check
 	bin/armips.exe text_positioning/battle_text/battle_text.S
 	bin/armips.exe misc/name_select.S
 
+# Regenerate text/*.bin from text/_*.json.
+text:
+	node tools/export_text.js
+
 check:
 	python3 tools/analyze_text.py
 
 test:
 	node tests/test_parse.js
 	node tests/test_parse_fixes.js
+	node tools/export_text.js --check
 
 clean:
 	rm -f hacked.gba hacked.ups tmp.S

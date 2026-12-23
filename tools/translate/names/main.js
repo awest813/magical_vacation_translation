@@ -30,12 +30,19 @@ function readJSON(e) {
     document.getElementById('japanese_search').disabled = false;
     document.getElementById('english_search').disabled = false;
 
-    document.getElementById('max_number').innerHTML = names[0].length - 1;
-    document.getElementById('number').max = names[0].length - 1;
+    document.getElementById('max_number').innerHTML = names[section].length - 1;
+    document.getElementById('number').max = names[section].length - 1;
     document.getElementById('number').value = 0;
+    number = 0;
 
     // Called each time so that updates to the parsing are reflected.
     generateJapanese(names);
+
+    // Show the first entry now. Otherwise heartBeat() overwrites it with whatever
+    // is still in the text boxes.
+    document.getElementById('japanese').innerHTML = names[section][number].Japanese;
+    document.getElementById('english').value = names[section][number].English;
+    document.getElementById('comments').value = names[section][number].Comments;
   };
   fileReader.readAsText(file);
 }
@@ -96,26 +103,6 @@ function generateBinary(name) {
     }
   }
   return binary;
-}
-
-function japanese_search() {
-  var text = document.getElementById('japanese_search_text').value;
-  document.getElementById('search_results').innerHTML = '';
-  for (var ii = 0; ii < script.length; ii++) {
-    if (script[ii].Japanese.indexOf(text) != -1) {
-      document.getElementById('search_results').innerHTML += ii + '<br>';
-    }
-  }
-}
-
-function english_search() {
-  var text = document.getElementById('english_search_text').value;
-  document.getElementById('search_results').innerHTML = '';
-  for (var ii = 0; ii < script.length; ii++) {
-    if (script[ii].English.indexOf(text) != -1) {
-      document.getElementById('search_results').innerHTML += ii + '<br>';
-    }
-  }
 }
 
 function japanese_search() {

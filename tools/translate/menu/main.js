@@ -26,12 +26,19 @@ function readJSON(e) {
     document.getElementById('japanese_search').disabled = false;
     document.getElementById('english_search').disabled = false;
 
-    document.getElementById('max_number').innerHTML = menus[0].length - 1;
-    document.getElementById('number').max = menus[0].length - 1;
+    document.getElementById('max_number').innerHTML = menus[section].length - 1;
+    document.getElementById('number').max = menus[section].length - 1;
     document.getElementById('number').value = 0;
+    number = 0;
 
     // Called each time so that updates to the parsing are reflected.
     generateJapanese(menus);
+
+    // Show the first entry now. Otherwise heartBeat() overwrites it with whatever
+    // is still in the text boxes.
+    document.getElementById('japanese').innerHTML = menus[section][number].Japanese;
+    document.getElementById('english').value = menus[section][number].English;
+    document.getElementById('comments').value = menus[section][number].Comments;
   };
   fileReader.readAsText(file);
 }

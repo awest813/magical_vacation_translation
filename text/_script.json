@@ -12229,7 +12229,7 @@
   },
   {
     "Japanese": "\\8b\\d9グラン・ドラジェ<br>「楽しいキャンプになるよう<br>[space]祈っておる。<br>[space]その楽しさが、これからも<br>[space]ずっと続くようにな。",
-    "English": "Principal Biscotti$n$\n@I pray that your camp may be filled with everlasting joy.",
+    "English": "Biscotti$n$\n@I pray that your camp may be filled with everlasting joy.",
     "Comments": "",
     "u8": [
       139,
@@ -12534,7 +12534,7 @@
   },
   {
     "Japanese": "\\8b\\d9グラン・ドラジェ<br>「こちらの動きを<br>[space]ヤツらに知られたくないんだ。\\82<br>[space]子供たち全✈とは言わぬ。<br>[space]半分でいい。<br>[space]前線に出せる魔法使いとして<br>[space]育てて帰ってきてほしい。",
-    "English": "Principal Biscotti$n$\n@I don't want them to know about our plans. I won't ask for all the children.$n$\nHalf is enough. I want them to return, trained as wizards who can fight on the front line.",
+    "English": "Biscotti$n$\n@I don't want them to know about our plans. I won't ask for all the children.$n$\nHalf is enough. I want them to return, trained as wizards who can fight on the front line.",
     "Comments": "",
     "u8": [
       139,
@@ -12706,7 +12706,7 @@
   },
   {
     "Japanese": "\\8b\\acマドレーヌ先生<br>「半分！?\\82<br>[space]他は死んでもいいって<br>[space]おっしゃるんですか！?<br>[space]それはあんまりです！！<br>[space]何かあったらすぐ、<br>[space]私の判断で学校に戻ります！！",
-    "English": "$Miss Madeleine$$n$\n@Half?!$n$\nAre you saying that it's fine for the others to die!?$n$\nNo, I won't have that!$n$\nIf anything were to happen, we shall immediately return to school on my judgment!",
+    "English": "$Miss Madeleine$$n$\n@Half?!$n$\nAre you saying that it's fine for the others to die?!$n$\nNo, I won't have that!$n$\nIf anything were to happen, we shall immediately return to school on my judgment!",
     "Comments": "",
     "u8": [
       139,
@@ -12866,7 +12866,7 @@
   },
   {
     "Japanese": "\\8b\\d9グラン・ドラジェ<br>「一刻を争うんじゃ。<br>[space]軍にはもう、頼れる者はおらん。<br>[space]このままだと、１５年前の悪夢の<br>[space]再来‥‥‥‥\\82<br>[space]いや、こちらにはもうヤツらを<br>[space]おさえこむ戦力がない‥‥‥‥<br>[space]どうなるかは火を見るより<br>[space]あきらか。\\82<br>[space]たのむ、マドレーヌ。<br>[space]戦争はもう始まっておるんじゃ。",
-    "English": "Principal Biscotti$n$\n@We will end the fighting swiftly. There is no one left in the army that I can rely on. At this rate, the nightmare we experienced 15 years ago will repeat itself...$n$\nWe don't have the manpower to fight back anymore...$n$\nThe outcome is as clear as day.$n$\nI implore you, Madeleine.$n$\nThe war has already begun.",
+    "English": "Biscotti$n$\n@We will end the fighting swiftly. There is no one left in the army that I can rely on. At this rate, the nightmare we experienced 15 years ago will repeat itself...$n$\nWe don't have the manpower to fight back anymore...$n$\nThe outcome is as clear as day.$n$\nI implore you, Madeleine.$n$\nThe war has already begun.",
     "Comments": "",
     "u8": [
       139,
@@ -15948,7 +15948,7 @@
   },
   {
     "Japanese": "\\8b\\d8ピッツァ<br>「<span class=\"red\">[icon 0x0e]まつぼっくり</span>を<span class=\"red\">５個</span>払うと<br>[space]ここをワープ先に登録できます。<br>[space]この場所をワープ先に登録して<br>[space]おくと、どこからでも[space]ここに<br>[space]ワープできるようになるよ。<br>[space]ワープするには、まず<span class=\"red\">メニュー</span>の<br>[space]<span class=\"red\">メモ</span>から、<span class=\"red\">ワールドマップ</span>の<br>[space]<span class=\"red\">地図</span>を選ぶんだ。<br>[space]次に、行きたい場所に羽を<br>[space]あわせて、<span class=\"red\">Aボタン</span>を押せば、<br>[space]ワープできるよ。<br>[space]登録しちゃう?",
-    "English": "Pizza$n$\n@If you pay me $red$5 |\\00\\0ePine Cones$black$, I'll register this as a warp spot. Once this is registered as a warp spot, you can warp here no matter where you are. To warp, first select $red$All Files$black$ in your $red$menu$black$ and then select the $red$World Map$black$. Align the quill with the place you want to go, press the $red$A button$black$, and you'll warp there!$n$\nDo you want to register this warp spot?",
+    "English": "Pizza$n$\n@If you pay me $red$5 |\\00\\0ePinecones$black$, I'll register this as a warp spot. Once this is registered as a warp spot, you can warp here no matter where you are. To warp, first select $red$All Files$black$ in your $red$menu$black$ and then select the $red$World Map$black$. Align the quill with the place you want to go, press the $red$A button$black$, and you'll warp there!$n$\nDo you want to register this warp spot?",
     "Comments": "",
     "u8": [
       139,
@@ -16347,7 +16347,7 @@
   },
   {
     "Japanese": "\\8b\\d8ピッツァ<br>「<span class=\"red\">[icon 0x0e]まつぼっくり</span>を<span class=\"red\">５個</span>払うと<br>[space]ここをワープ先に登録できます。<br>[space]この場所をワープ先に登録して<br>[space]おくと、どこからでも[space]ここに<br>[space]ワープできるようになるよ。<br>[space]登録しちゃう?",
-    "English": "Pizza$n$\n@If you pay me $red$5 |\\00\\0ePine Cones$black$, I'll register this as a warp spot. Once this is registered as a warp spot, you can warp here no matter where you are.$n$\nDo you want to register this warp spot?",
+    "English": "Pizza$n$\n@If you pay me $red$5 |\\00\\0ePinecones$black$, I'll register this as a warp spot. Once this is registered as a warp spot, you can warp here no matter where you are.$n$\nDo you want to register this warp spot?",
     "Comments": "",
     "u8": [
       139,
@@ -16538,7 +16538,7 @@
   },
   {
     "Japanese": "\\8b\\d8ピッツァ<br>「<span class=\"red\">[icon 0x0e]まつぼっくり</span>が足りないよ~。",
-    "English": "Pizza$n$\n@You don't have enough $red$|\\00\\0ePine Cones$black$.",
+    "English": "Pizza$n$\n@You don't have enough $red$|\\00\\0ePinecones$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -20770,7 +20770,7 @@
   },
   {
     "Japanese": "[space][space]<span class=\"red\">[icon 0x0e]まつぼっくり</span>をふみつぶして<br>[space][space]しまった‥‥",
-    "English": "You stepped on a $red$|\\00\\0ePine Cone$black$ and crushed it...",
+    "English": "You stepped on a $red$|\\00\\0ePinecone$black$ and crushed it...",
     "Comments": "",
     "u8": [
       0,
@@ -21686,7 +21686,7 @@
   },
   {
     "Japanese": "\\8b\\c\\86\\2(Kirsche)<br>「なんだって！?<br>[space]<span class=\"red\">カエルグミ</span>！?<br>[space]よ~し！[space]アランシア！<br>[space]オマエはここにいろ！<br>[space]マズはオレからだぁぁぁ！！",
-    "English": "\\86\\02$n$\n@Whatcha say?! $red$GUMMY FROGS$black$!?$n$\nAll right! $Arancia$, you stay here! I'm going first!",
+    "English": "\\86\\02$n$\n@Whatcha say?! $red$GUMMY FROGS$black$?!$n$\nAll right! $Arancia$, you stay here! I'm going first!",
     "Comments": "",
     "u8": [
       139,
@@ -23016,7 +23016,7 @@
   },
   {
     "Japanese": "\\8b\\16\\86\\c(Arancia)<br>「なんなの~~~！?<br>[space]どうしちゃったの~~~！?",
-    "English": "\\86\\0c$n$\n@What's going on?!$n$\nWhat happened!?",
+    "English": "\\86\\0c$n$\n@What's going on?!$n$\nWhat happened?!",
     "Comments": "",
     "u8": [
       139,
@@ -23126,7 +23126,7 @@
   },
   {
     "Japanese": "\\8b\\12\\86\\8(Lemon)<br>「そんなの知らないわよ！！<br>[space]ご本人に[space]聞いてみれば！！",
-    "English": "\\86\\08$n$\n@How should I know?!$n$\nWhy don't you go ask it yourself!?",
+    "English": "\\86\\08$n$\n@How should I know?!$n$\nWhy don't you go ask it yourself?!",
     "Comments": "",
     "u8": [
       139,
@@ -25891,7 +25891,7 @@
   },
   {
     "Japanese": "\\8b\\f\\86\\5(Candy)<br>「え！?[space]わたし！?<br>[space]わたしは、来月だけど‥‥",
-    "English": "\\86\\05$n$\n@Huh?! Mine!? Mine is next month...",
+    "English": "\\86\\05$n$\n@Huh?! Mine?! Mine is next month...",
     "Comments": "",
     "u8": [
       139,
@@ -26610,7 +26610,7 @@
   },
   {
     "Japanese": "\\8b\\acマドレーヌ先生<br>「あっ！！<br>[space]ヘンなとこ見られたっ！！\\82<br>[space]あはははははは。<br>[space]‥‥‥‥。<br>[space]あ、そうそう、<br>[space]ところで\\85\\0さぁ、<br>[space]<span class=\"red\">HP</span>って何のことか知ってる?",
-    "English": "$Miss Madeleine$$n$\n@Ahhh! You saw me doing something weird!$n$\nAhahaha....$n$\nOh, that's right, by the way |\\85\\00, do you know about $red$HP$black$?",
+    "English": "$Miss Madeleine$$n$\n@Ahhh! You saw me doing something weird!$n$\nAhahaha...$n$\nOh, that's right, by the way |\\85\\00, do you know about $red$HP$black$?",
     "Comments": "Same as in 1035.",
     "u8": [
       139,
@@ -30573,7 +30573,7 @@
   },
   {
     "Japanese": "\\8b\\18\\86\\e(Pistachio)<br>「強くなれるっぴ！?<br>[space]どうすればいいっぴ！?",
-    "English": "\\86\\0e$n$\n@So I can become strong?! How!?",
+    "English": "\\86\\0e$n$\n@So I can become strong?! How?!",
     "Comments": "",
     "u8": [
       139,
@@ -32581,7 +32581,7 @@
   },
   {
     "Japanese": "\\8b\\b6パペット<br>「ちょっとちょっと！<br>[space]ねぇ、アンタ、聞いた！?<br>[space]この前の、連続殺パペット事件！<br>[space]宿屋のティラミスさんが犯人<br>[space]だったって言うじゃないのよ！<br>[space]パペットを殺して中からハートを<br>[space]取り出して、死んだ弟にいれて<br>[space]生き返らせたかったんだって！<br>[space]それが、ミルフィがさぁ、<br>[space]あの、ホラ、村長の孫の<br>[space]ミルフィーユちゃんのことよー<br>[space]あの子が、ティラミスさんに<br>[space]自分のハートをあげるから、<br>[space]もう殺パペットはやめてーって<br>[space]言ったらしいのよ~<br>[space]あー、でも、あたしが自分で<br>[space]見てきたわけじゃなくてよ。<br>[space]ウワサよ、ウワサ。<br>[space]っちゅーか、いいから<br>[space]続きを聞きなさいよ。\\82<br>[space]ちゃんと最後まで聞かないと<br>[space]オジさん、はなさないからね。<br>[space]そしたら、あーた、アレよね<br>[space]ティラミスさんもジンときた<br>[space]んじゃないの?<br>[space]いいや、可愛いミルフィちゃんの<br>[space]命をもらうワケには行かねぇ！<br>[space]とかなんとか言っちゃって、<br>[space]自分の命を絶っちゃったって<br>[space]言うのよー。<br>[space]もー、どうしましょ！<br>[space]あたしなんか、もー<br>[space]泣いちゃったわよー。<br>[space]もー、わんわんわんわん。<br>[space]あー、だめ。[space]もー<br>[space]思い出しただけで涙出そう。<br>[space]なんなのよ、ほんとに~！",
-    "English": "Puppet$n$\n@Wait just a moment!$pause$ Hey, are you listening to me?!$n$\nYou know the serial puppet killing from before!?$n$\nThey're saying the inn owner $ティラミス$ was the perpetrator!$n$\nHe was killing puppets, taking their hearts, and using them to revive his dead brother!$n$\nAnd then $ミルフィ$, you know, the village chief's granddaughter.$n$\nShe gave $ティラミス$ her own heart and told him to stop killing\npuppets apparently.$n$\nAh, but I didn't actually witness any of this myself. They're just rumors.$n$\nAnyways, there's more.$n$ \n$ティラミス$ came back heartwrenched didn't he?$n$\nHe said something along the lines of,$n$\n\"There's no way I could kill $ミルフィ$~\"$n$\nbefore he took his own life.$n$\nOh, what are we to do!? I'm already about to cry.$n$\n*sniff*$n$\nJust thinking about it makes me want to cry.$n$\nSeriously, what the heck?",
+    "English": "Puppet$n$\n@Wait just a moment!$pause$ Hey, are you listening to me?!$n$\nYou know the serial puppet killing from before?!$n$\nThey're saying the inn owner $ティラミス$ was the perpetrator!$n$\nHe was killing puppets, taking their hearts, and using them to revive his dead brother!$n$\nAnd then $ミルフィ$, you know, the village chief's granddaughter.$n$\nShe gave $ティラミス$ her own heart and told him to stop killing\npuppets apparently.$n$\nAh, but I didn't actually witness any of this myself. They're just rumors.$n$\nAnyways, there's more.$n$ \n$ティラミス$ came back heartwrenched didn't he?$n$\nHe said something along the lines of,$n$\n\"There's no way I could kill $ミルフィ$~\"$n$\nbefore he took his own life.$n$\nOh, what are we to do?! I'm already about to cry.$n$\n*sniff*$n$\nJust thinking about it makes me want to cry.$n$\nSeriously, what the heck?",
     "Comments": "",
     "u8": [
       139,
@@ -34360,7 +34360,7 @@
   },
   {
     "Japanese": "\\8b\\b6パペット<br>「どうした！?<br>[space]また[space]コロシかッ！?",
-    "English": "Puppet$n$\n@What happened?!$n$\nAnother killing!?",
+    "English": "Puppet$n$\n@What happened?!$n$\nAnother killing?!",
     "Comments": "",
     "u8": [
       139,
@@ -34765,7 +34765,7 @@
   },
   {
     "Japanese": "\\8b\\b3ミルフィーユ<br>「どうして‥‥！?<br>[space]どうしてなのッ！?<br>[space]どうしてわたしたちが、<br>[space]こんなに[space]みじめに<br>[space]殺されなきゃいけないの！?",
-    "English": "$ミルフィ$$n$\n@Why...?!$n$\nWhy!?$n$\nWhy must we be killed in this miserable fashion!?",
+    "English": "$ミルフィ$$n$\n@Why...?!$n$\nWhy?!$n$\nWhy must we be killed in this miserable fashion?!",
     "Comments": "",
     "u8": [
       139,
@@ -45143,7 +45143,7 @@
   },
   {
     "Japanese": "\\8b\\16\\86\\c(Arancia)<br>「帰ってこない！?<br>[space]\\86\\8(Lemon)たちはどうしたの！?",
-    "English": "\\86\\0c$n$\n@They're not coming back?! What happened to |\\86\\08 and the others!?",
+    "English": "\\86\\0c$n$\n@They're not coming back?! What happened to |\\86\\08 and the others?!",
     "Comments": "",
     "u8": [
       139,
@@ -45338,7 +45338,7 @@
   },
   {
     "Japanese": "\\8b\\c\\86\\2(Kirsche)<br>「探しに！?<br>[space]\\86\\d(Latte)はどうしたの！?<br>[space]わけわかんねぇよ！！",
-    "English": "\\86\\02$n$\n@They went to search for him?!$n$\nWhat happened to \\86\\0d!?$n$\nThis doesn't make any sense!",
+    "English": "\\86\\02$n$\n@They went to search for him?!$n$\nWhat happened to \\86\\0d?!$n$\nThis doesn't make any sense!",
     "Comments": "",
     "u8": [
       139,
@@ -51999,7 +51999,7 @@
   },
   {
     "Japanese": "\\8b\\c8ヌクマム<br>「ダんメだー！<br>[space]ここから先は通さないべ。<br>[space]なんつっても、この先には<br>[space]ドワーフの塔[space]<span class=\"red\">キード・モンガ</span>が<br>[space]あるべさ。<br>[space]どこのウマのホネとも知れん<br>[space]モンを通すわげにはいがねべ。",
-    "English": "\\8b\\8\n$ヌクマム$$n$\n@No! You can't go through this way.$n$\nBeyond here is the dwarfs' tower, $red$$キード・モンガ$$black$.$n$\nI can't just let a nobody like you pass.",
+    "English": "$ヌクマム$$n$\n@No! You can't go through this way.$n$\nBeyond here is the dwarfs' tower, $red$$キード・モンガ$$black$.$n$\nI can't just let a nobody like you pass.",
     "Comments": "",
     "u8": [
       139,
@@ -53649,7 +53649,7 @@
   },
   {
     "Japanese": "\\8b\\16\\86\\c(Arancia)<br>「ホント~！?<br>[space]この中にいるの~！?",
-    "English": "\\86\\0c$n$\n@Really?! Are they inside!?",
+    "English": "\\86\\0c$n$\n@Really?! Are they inside?!",
     "Comments": "",
     "u8": [
       139,
@@ -54012,7 +54012,7 @@
   },
   {
     "Japanese": "\\8b\\b8トルティーヤ<br>「しょうちだと?<br>[space]オマエに何がわかるかッ！！<br>[space]<span class=\"red\">この中にいるエニグマは<br>[space]おそらく３体</span>。<br>[space]しかも、手ごわい相手だ。<br>[space]簡単に[space]倒せると思うなッ！",
-    "English": "Sonny$n$\n@You know you say?! What do YOU know!?$n$\n$red$Inside here, there's probably 3 Enigmas$black$.$n$\nThey're tough foes. Don't think you can defeat them so easily!",
+    "English": "Sonny$n$\n@You know you say?! What do YOU know?!$n$\n$red$Inside here, there's probably 3 Enigmas$black$.$n$\nThey're tough foes. Don't think you can defeat them so easily!",
     "Comments": "",
     "u8": [
       139,
@@ -54695,7 +54695,7 @@
   },
   {
     "Japanese": "\\8b\\b8トルティーヤ<br>「なぜ倒す必要がある‥‥?<br>[space]ヤツらが何をした！?<br>[space]光におびえ、<br>[space]宮殿に引きこもっているだけの<br>[space]相手をッ‥‥！",
-    "English": "Tortilla$n$\n@Why must we defeat them...?$pause$ What have they done to us?!$n$\nAre they not just staying inside the palace because they're scared of the light...!?",
+    "English": "Tortilla$n$\n@Why must we defeat them...?$pause$ What have they done to us?!$n$\nAre they not just staying inside the palace because they're scared of the light...?!",
     "Comments": "",
     "u8": [
       139,
@@ -58061,7 +58061,7 @@
   },
   {
     "Japanese": "\\8b\\b8トルティーヤ<br>「助かったからなんだって<br>[space]言うんだッ！！<br>[space]戦わなければ[space]生きていけない<br>[space]なら、なぜオレは愛の大使なんか<br>[space]に生まれてきたんだ！！<br>[space]オレはもう‥‥<br>[space]愛の大使なんかじゃない‥‥<br>[space]生きてるシカクなんてない！！",
-    "English": "Sonny\n@Must I be grateful for being alive?!$n$\nIf I must fight to stay alive, why was I born an Envoy of Love!?\nI can't...$n$\nI'm not an Envoy of Love...$n$\nI don't have the right to live!",
+    "English": "Sonny\n@Must I be grateful for being alive?!$n$\nIf I must fight to stay alive, why was I born an Envoy of Love?!\nI can't...$n$\nI'm not an Envoy of Love...$n$\nI don't have the right to live!",
     "Comments": "",
     "u8": [
       139,
@@ -58794,7 +58794,7 @@
   },
   {
     "Japanese": "\\8b\\b8トルティーヤ<br>「ハッ！<br>[space]このオレが英雄か！<br>[space]村へ帰り、みなの前で、<br>[space]『オレを見ろ<br>[space][space]オレがしたように戦え』<br>[space]そう言えばいいのか！?",
-    "English": "Sonny$n$\n@Bah! Me, a hero?!$n$\nAre you saying I should return to the village and tell everyone$n$$n$\n@Look at me! You should all fight like me!\"!?",
+    "English": "Sonny$n$\n@Bah! Me, a hero?!$n$\nAre you saying I should return to the village and tell everyone$n$$n$\n@Look at me! You should all fight like me!\"?!",
     "Comments": "",
     "u8": [
       139,
@@ -62254,7 +62254,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「‥‥<br>[space]ありがとう、レモン。<br>[space]あの‥‥<br>[space]ごめんね、私‥‥<br>[space]めいわくばかりかけて‥‥‥‥",
-    "English": "\\86\\03$n$\n@...$n$\nThanks, $Lemon$.$n$\nUmm....$n$\nSorry, I...$n$\nI've been causing you so much trouble...",
+    "English": "\\86\\03$n$\n@...$n$\nThanks, $Lemon$.$n$\nUmm...$n$\nSorry, I...$n$\nI've been causing you so much trouble...",
     "Comments": "",
     "u8": [
       139,
@@ -70254,7 +70254,7 @@
   },
   {
     "Japanese": "\\8b\\18\\86\\e(Pistachio)<br>「レモンやブルーベリーは<br>[space]どうしたっぴ！！<br>[space]ペシュもカフェオレも<br>[space]いるっぴか！?",
-    "English": "\\86\\0e$n$\n@What happened to $Lemon$ and $Blueberry$?!$n$\nAre $Peche$ and $Latte$ here too!?",
+    "English": "\\86\\0e$n$\n@What happened to $Lemon$ and $Blueberry$?!$n$\nAre $Peche$ and $Latte$ here too?!",
     "Comments": "",
     "u8": [
       139,
@@ -72042,7 +72042,7 @@
   },
   {
     "Japanese": "\\8b\\d9グラン・ドラジェ<br>「ぎくっ！！\\82<br>[space]それじゃ、わしはこれで！！<br>[space]楽しいキャンプをッ！！",
-    "English": "Principal Biscotti$n$\n@Eek!$pause$ Well then, I shall take my leave!$n$\nHave fun!",
+    "English": "Biscotti$n$\n@Eek!$pause$ Well then, I shall take my leave!$n$\nHave fun!",
     "Comments": "",
     "u8": [
       139,
@@ -94770,7 +94770,7 @@
   },
   {
     "Japanese": "\\8b\\38まもの<br>「<i>なんだ――――ッ！?<br>[space]オマエたちわ―――ッ！?<br>[space]オマエらも、ドワーフみてぇに<br>[space]クルクルまわしてやろう<br>[space]か―――――――――ッ！?</i>",
-    "English": "Magical creature$n$\n@What?! You guys!?$n$\nI'll make you spin around too, like the dwarfs.",
+    "English": "Magical creature$n$\n@What?! You guys?!$n$\nI'll make you spin around too, like the dwarfs.",
     "Comments": "",
     "u8": [
       139,
@@ -99863,7 +99863,7 @@
   },
   {
     "Japanese": "\\8b\\bb愛のかりゅうど<br>「どーして[space]どーどーなんかに<br>[space]変えられたんでしょう。<br>[space]もー！<br>[space]どーなってるのッ！",
-    "English": "Hunter of Love$n$\n@Why were they turned into dodos?!$n$\nWhy!? What is going on!?",
+    "English": "Hunter of Love$n$\n@Why were they turned into dodos?!$n$\nWhy?! What is going on?!",
     "Comments": "",
     "u8": [
       139,
@@ -103919,7 +103919,7 @@
   },
   {
     "Japanese": "\\8b\\ccさすらいポット族<br>「ボク、<br>[space]ウコンくさいでしょ?<br>[space]ウコンがいっぱい入ってるから。<br>[space]ウコンって、カレーのざいりょう<br>[space]だよ。知ってる?",
-    "English": "Wandering Pot$n$\n@I reek of tumeric don't I? That's because there's a lot of tumeric inside of me. Did you know that tumeric is an ingredient in curry?",
+    "English": "Wandering Pot$n$\n@I reek of turmeric don't I? That's because there's a lot of turmeric inside of me. Did you know that turmeric is an ingredient in curry?",
     "Comments": "",
     "u8": [
       139,
@@ -108763,7 +108763,7 @@
   },
   {
     "Japanese": "\\8b\\c8MD職人・ウスター<br>「<span class=\"red\">ジェム</span>は、<span class=\"red\">入魂</span>した魂から<br>[space]力を引き出す宝石のことだべさ。<br>[space]<span class=\"red\">\\87\\6f</span>やら<span class=\"red\">\\87\\72</span>やら<br>[space]なんでもええべさ。",
-    "English": "Worcestershire$n$\n@$red$Gems\\d are used to draw out the power after the magic doll is $red$bewitched$black$.$n$\nThings like $red$|\\87\\6f$black$ and $red$|\\87\\72$black$ work fine.",
+    "English": "Worcestershire$n$\n@$red$Gems$black$ are used to draw out the power after the magic doll is $red$bewitched$black$.$n$\nThings like $red$|\\87\\6f$black$ and $red$|\\87\\72$black$ work fine.",
     "Comments": "",
     "u8": [
       139,
@@ -112469,7 +112469,7 @@
   },
   {
     "Japanese": "\\8b\\acマドレーヌ先生<br>「あっ！！<br>[space]ヘンなとこ見られたっ！！\\82<br>[space]あはははははは。<br>[space]‥‥‥‥。<br>[space]あ、そうそう、<br>[space]ところで\\85\\0さぁ、<br>[space]<span class=\"red\">メニュー</span>について知ってる?",
-    "English": "$Miss Madeleine$$n$\n@Ahhh! You saw me doing something weird!$n$\nAhahaha....$n$\nOh, that's right, by the way |\\85\\00, do you know about the $red$menu$black$?",
+    "English": "$Miss Madeleine$$n$\n@Ahhh! You saw me doing something weird!$n$\nAhahaha...$n$\nOh, that's right, by the way |\\85\\00, do you know about the $red$menu$black$?",
     "Comments": "Same format as in 229.",
     "u8": [
       139,
@@ -118084,7 +118084,7 @@
   },
   {
     "Japanese": "\\8b\\96風の精霊・エア<br>「あのね、<br>[space]<span class=\"red\">風の精霊・エア</span>なの。<br>[space]あのね、<br>[space]<span class=\"red\">\\87\\19</span>が１個だけね、<br>[space]ほしいの。",
-    "English": "Gusty$n$\n@Hey, I'm the the $red$wind spirit Gusty$black$.\nHey, I just want 1 $red$|\\87\\19$black$.",
+    "English": "Gusty$n$\n@Hey, I'm the $red$wind spirit Gusty$black$.\nHey, I just want 1 $red$|\\87\\19$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -118348,7 +118348,7 @@
   },
   {
     "Japanese": "\\8b\\9d美の精霊・パウダー<br>「われは<span class=\"red\">美の精霊・パウダー</span>‥‥。<br>[space]そなたにたのみがある‥‥。<br>[space]われは<span class=\"red\">\\87\\19</span>が一つ<br>[space]ほしいとのぞんでいる‥‥。<br>[space]くれぬか‥‥?",
-    "English": "Pretty$n$\n@I am the $red$beauty spirit Pretty$black$...$n$\nI have a request for you...$n$\nI am looking for a $red$|\\87\\19$black$....$n$\nWould you give me one...?",
+    "English": "Pretty$n$\n@I am the $red$beauty spirit Pretty$black$...$n$\nI have a request for you...$n$\nI am looking for a $red$|\\87\\19$black$...$n$\nWould you give me one...?",
     "Comments": "",
     "u8": [
       139,
@@ -123258,7 +123258,7 @@
   },
   {
     "Japanese": "\\8b\\c\\86\\2(Kirsche)<br>「なんだって！?<br>[space]沼を！?<br>[space]いったい、どうやって！?",
-    "English": "\\86\\02$n$\n@What?! The swamp!? How!?",
+    "English": "\\86\\02$n$\n@What?! The swamp?! How?!",
     "Comments": "",
     "u8": [
       139,
@@ -123375,7 +123375,7 @@
   },
   {
     "Japanese": "\\8b\\11\\86\\7(Peche)<br>「沼！?[space]沼って、ヒルとか‥‥<br>[space]フンゾゾ虫とか‥‥<br>[space]いろんなヘンな虫がいるんじゃ<br>[space]ありませんの！?",
-    "English": "\\86\\07$n$$n$\n@The swamp?! Aren't there leeches and...$pause$ silverfishes and...$pause$ a lot of other bugs!?",
+    "English": "\\86\\07$n$$n$\n@The swamp?! Aren't there leeches and...$pause$ silverfishes and...$pause$ a lot of other bugs?!",
     "Comments": "フンゾゾ虫 is https://en.wikipedia.org/wiki/Thysanura",
     "u8": [
       139,
@@ -123859,7 +123859,7 @@
   },
   {
     "Japanese": "\\8b\\16\\86\\c(Arancia)<br>「え~~~！?<br>[space]沼~~~~！?<br>[space]なんだか、きたな~い！！",
-    "English": "\\86\\0c$n$\n@Whaaaat?! The swamp!? That's gross!",
+    "English": "\\86\\0c$n$\n@Whaaaat?! The swamp?! That's gross!",
     "Comments": "",
     "u8": [
       139,
@@ -124023,7 +124023,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「エニグマの森ですって！?<br>[space]どうしてそんなとこに！?",
-    "English": "\\86\\03$n$\n@Enigma Forest?! Why there!?",
+    "English": "\\86\\03$n$\n@Enigma Forest?! Why there?!",
     "Comments": "",
     "u8": [
       139,
@@ -125142,7 +125142,7 @@
   },
   {
     "Japanese": "\\8b\\beシナモン<br>「メース、私の気持ち<br>[space]わかってるでしょ?<br>[space]それなのに、どうしてそんな<br>[space]私をためすようなこと聞くの！?<br>[space]信じてくれないの！?",
-    "English": "Cinnamon$n$\n@$メース$, you know how I feel don't you?$n$\nIf so, then why are you still speaking like that?!$n$\nCan't you just trust me!?",
+    "English": "Cinnamon$n$\n@$メース$, you know how I feel don't you?$n$\nIf so, then why are you still speaking like that?!$n$\nCan't you just trust me?!",
     "Comments": "",
     "u8": [
       139,
@@ -130582,7 +130582,7 @@
   },
   {
     "Japanese": "\\8b\\17\\86\\d(Latte)<br>「<i>オオット！[space]ダレデイ！<br>[space]クチヲ[space]ハサムノハ！?</i>",
-    "English": "\\86\\0d$n$$n$\n@Hey there! Who're you?! What's with cutting us off!?",
+    "English": "\\86\\0d$n$$n$\n@Hey there! Who're you?! What's with cutting us off?!",
     "Comments": "",
     "u8": [
       139,
@@ -132842,7 +132842,7 @@
   },
   {
     "Japanese": "\\8b\\bdヴォークスの男<br>「言うにことかいて！<br>[space]本当に病気かだと！?<br>[space]私がウソをついていると<br>[space]言いたいのか！?",
-    "English": "Canin$n$\n@That's what I said! \"Is she really sick\"?!$n$\nAre you trying to say that I'm lying!?",
+    "English": "Canin$n$\n@That's what I said! \"Is she really sick\"?!$n$\nAre you trying to say that I'm lying?!",
     "Comments": "",
     "u8": [
       139,
@@ -132953,7 +132953,7 @@
   },
   {
     "Japanese": "\\8b\\bfメース<br>「いえ、そんなつもりでは‥‥<br>[space]せめて病名だけでも‥‥",
-    "English": "$メース$$n$\n@No, that's not what I meant...$n$\nAt least tell me the name of her sickness..",
+    "English": "$メース$$n$\n@No, that's not what I meant...$n$\nAt least tell me the name of her sickness...",
     "Comments": "",
     "u8": [
       139,
@@ -134016,7 +134016,7 @@
   },
   {
     "Japanese": "\\8b\\11\\86\\7(Peche)<br>「どうしましたのっ！?<br>[space]だいじょうぶですのっ！?",
-    "English": "\\86\\07$n$\n@What happened?! Are you okay!?",
+    "English": "\\86\\07$n$\n@What happened?! Are you okay?!",
     "Comments": "",
     "u8": [
       139,
@@ -137453,7 +137453,7 @@
   },
   {
     "Japanese": "\\8b\\beシナモン<br>「お父様！！<br>[space]いったいどういうこと！?<br>[space]私がここにいた間に<br>[space]何がおこったの！?<br>[space]説明して！！",
-    "English": "Cinnamon$n$\n@Father! What's the meaning of this?!$n$\nWhat happened while I was here!? Tell me!",
+    "English": "Cinnamon$n$\n@Father! What's the meaning of this?!$n$\nWhat happened while I was here?! Tell me!",
     "Comments": "",
     "u8": [
       139,
@@ -139147,7 +139147,7 @@
   },
   {
     "Japanese": "\\8b\\beシナモン<br>「聞かせて！<br>[space]何もかも聞かせて！<br>[space]彼は生きてるの！?<br>[space]どこへ行ったの！?",
-    "English": "Cinnamon$n$\n@Tell me! Tell me everything!$n$\nIs he alive?! Where did he go!?",
+    "English": "Cinnamon$n$\n@Tell me! Tell me everything!$n$\nIs he alive?! Where did he go?!",
     "Comments": "",
     "u8": [
       139,
@@ -139240,7 +139240,7 @@
   },
   {
     "Japanese": "[space][space]\\85\\0たちは、<br>[space][space]今までのことをすべて話し‥‥<br>\\82[space][space]ジンジャーさんから受け取った<br>[space][space]<span class=\"red\">\\87\\fd</span><span class=\"red\">１０枚</span>を<br>[space][space]シナモンにわたした。[space][space]",
-    "English": "\\85\\00 and the others explained everything that has happened so far..$n$.\nThey handed the $red$10 |\\87\\fd$black$ that Ginger gave them to Cinnamon.",
+    "English": "\\85\\00 and the others explained everything that has happened so far...$n$.\nThey handed the $red$10 |\\87\\fd$black$ that Ginger gave them to Cinnamon.",
     "Comments": "",
     "u8": [
       0,
@@ -141307,7 +141307,7 @@
   },
   {
     "Japanese": "\\8b\\18\\86\\e(Pistachio)<br>「え~~~~~ッ！?<br>\\82[space]それじゃ、奥にいるヒゲの<br>[space]パペットは~~~ッ！?",
-    "English": "\\86\\0e$n$\n@What?! Then what about the puppet inside with the beard!?",
+    "English": "\\86\\0e$n$\n@What?! Then what about the puppet inside with the beard?!",
     "Comments": "",
     "u8": [
       139,
@@ -152549,7 +152549,7 @@
   },
   {
     "Japanese": "\\8b\\15\\86\\b(Cider)<br>「ひゅ~！！<br>[space]<span class=\"red\">[icon 0x0e]まつぼっくり</span>だって！?<br>[space]リスかネズミにとっては<br>[space]すごい宝物かも知れないけどね！",
-    "English": "\\86\\0b$n$\n@What?! $red$|\\00\\0e Pinecones$black$!?$n$\nThis might be an amazing treasure to squirrels or mice though!",
+    "English": "\\86\\0b$n$\n@What?! $red$|\\00\\0e Pinecones$black$?!$n$\nThis might be an amazing treasure to squirrels or mice though!",
     "Comments": "",
     "u8": [
       139,
@@ -152895,7 +152895,7 @@
   },
   {
     "Japanese": "\\8b\\a0木の精霊・スティック<br>「オラ、木の精霊<br>[space]スティックぐり。<br>[space]<span class=\"red\">まつぼっくり</span>はオラの兄弟ぐり。<br>[space]<span class=\"red\">まつぼっくり</span>を<span class=\"red\">\\93個</span>[space]オラに<br>[space]わたすぐり。[space]",
-    "English": "Sticky$n$\n@I'm the tree spirit, Sticky. $red$Pinecones$black$ are my siblings.$n$\nPlease give me some Pinecones$black$.",
+    "English": "Sticky$n$\n@I'm the tree spirit, Sticky. $red$Pinecones$black$ are my siblings.$n$\nPlease give me some $red$Pinecones$black$.",
     "Comments": "UNSATISFACTORY: Need to do this for plurality to work correctly.",
     "u8": [
       139,
@@ -162131,7 +162131,7 @@
   },
   {
     "Japanese": "\\8b\\c8MD職人・クランベリー<br>「マジックドールに<span class=\"red\">入魂</span>する時は<br>[space]装備のぶんは関係ねぇんだ。<br>[space]いいもん装備して、強くなった<br>[space]つもりでも、中身がヘボければ<br>[space]マジックドールにゃ反映されね。<br>[space]キモに命じとけな。",
-    "English": "Cranberry$n$\n@The equipment of the soul you $red$bewitch$black$ a magic doll with doesn't matter. Even if you equipped the soul with good equipment, it won't be make a differene in your magic doll.",
+    "English": "Cranberry$n$\n@The equipment of the soul you $red$bewitch$black$ a magic doll with doesn't matter. Even if you equipped the soul with good equipment, it won't make a difference in your magic doll.",
     "Comments": "This is hard to translate. Omitted the last sentence currently.",
     "u8": [
       139,
@@ -165408,7 +165408,7 @@
   },
   {
     "Japanese": "\\8b\\11\\86\\7(Peche)<br>「先生！?<br>[space]どうかしましたの！?<br>[space]だいじょうぶですの！?",
-    "English": "\\86\\07$n$\n@$Miss Madeleine$?! What's wrong!?$n$\nAre you okay!?",
+    "English": "\\86\\07$n$\n@$Miss Madeleine$?! What's wrong?!$n$\nAre you okay?!",
     "Comments": "",
     "u8": [
       139,
@@ -167441,7 +167441,7 @@
   },
   {
     "Japanese": "\\8b\\16\\86\\c(Arancia)<br>「どうして~！?<br>[space]ガナッシュ~！?",
-    "English": "\\86\\0c$n$\n@Why?! $Ganache$!?",
+    "English": "\\86\\0c$n$\n@Why?! $Ganache$?!",
     "Comments": "",
     "u8": [
       139,
@@ -169303,7 +169303,7 @@
   },
   {
     "Japanese": "\\8b\\b4ティラミス<br>「オマエはッ！?<br>[space]一人で先に行ったんじゃッ！?",
-    "English": "$ティラミス$$n$\n@She has a heart?! Even though she went off by herself!?",
+    "English": "$ティラミス$$n$\n@She has a heart?! Even though she went off by herself?!",
     "Comments": "",
     "u8": [
       139,
@@ -172031,7 +172031,7 @@
   },
   {
     "Japanese": "\\8b\\13\\86\\9(Cabernet)<br>「なななななななッ！！<br>[space]なんだヌ~！！",
-    "English": "\\86\\09$n$\n@W-w-w-what?! What is it!?",
+    "English": "\\86\\09$n$\n@W-w-w-what?! What is it?!",
     "Comments": "",
     "u8": [
       139,
@@ -175019,7 +175019,7 @@
   },
   {
     "Japanese": "\\8b\\17\\86\\d(Latte)<br>「<i>カネダ！[space]カネダ~！！<br>[space]ヤッホ~！！<br>[space]コノカネ、シナモンガ<br>[space]タビニデナイッテ[space]イッタラ<br>[space]オレノモノニ[space]ナルノカ！?<br>[space]シナモンガ[space]イラナイッツッテモ<br>[space]カエサネェゾ！！<br>[space]エエノカ！?</i>",
-    "English": "\\86\\0d$n$\n@Money! Money! Yahoo!$n$\nAre you saying you'll give me this money if Cinnamon doesn't leave the village?!$n$\nIf you later decide you don't care about Cinnamon, I won't return it you know!$n$\nIs that okay with you!?",
+    "English": "\\86\\0d$n$\n@Money! Money! Yahoo!$n$\nAre you saying you'll give me this money if Cinnamon doesn't leave the village?!$n$\nIf you later decide you don't care about Cinnamon, I won't return it you know!$n$\nIs that okay with you?!",
     "Comments": "WTF?",
     "u8": [
       139,
@@ -175220,7 +175220,7 @@
   },
   {
     "Japanese": "\\8b\\18\\86\\e(Pistachio)<br>「シナモンさんまで追い出す気<br>[space]だっぴか！?<br>[space]今すぐメースをむかえに行く<br>[space]ことはできないんだっぴか！?\\82<br>[space]シナモンさんが<br>[space]カワイソすぎるっぴ！！<br>[space]アンタはオニだっぴ！！",
-    "English": "\\86\\0e$n$\n@Are you going to exile Cinnamon too?!$n$\nCan't you go find $メース$ now!?$n$\nThis is too much for Cinnamon!$n$\nYou're a demon!",
+    "English": "\\86\\0e$n$\n@Are you going to exile Cinnamon too?!$n$\nCan't you go find $メース$ now?!$n$\nThis is too much for Cinnamon!$n$\nYou're a demon!",
     "Comments": "",
     "u8": [
       139,
@@ -185968,7 +185968,7 @@
   },
   {
     "Japanese": "\\8b\\c0ムスク<br>「あと、ひと月ばかりの<br>[space]しんぼうじゃないか。\\82<br>[space]病気がなおったら、うまいものを<br>[space]たくさん食べよう。<br>[space]肉でも、果物でも、ケーキでも、<br>[space]なんでもいいぞ。<br>[space]何が食べたい?",
-    "English": "Musk$n$\n@You just need to endure it for a month.$n$\nOnce you recover, we can go eat delicious food..\nWe can go eat meat, fruits, cakes, anything you'd like.$n$\nWhat would you like to eat?",
+    "English": "Musk$n$\n@You just need to endure it for a month.$n$\nOnce you recover, we can go eat delicious food...\nWe can go eat meat, fruits, cakes, anything you'd like.$n$\nWhat would you like to eat?",
     "Comments": "",
     "u8": [
       139,
@@ -192694,7 +192694,7 @@
   },
   {
     "Japanese": "\\8b\\17\\86\\d(Latte)<br>「<i>プシュ~~~~‥‥‥</i>",
-    "English": "\\86\\0d$n$\n@Pshh....",
+    "English": "\\86\\0d$n$\n@Pshh...",
     "Comments": "TODO: definitely not the right onomaetopoeia",
     "u8": [
       139,
@@ -199569,7 +199569,7 @@
   },
   {
     "Japanese": "\\8b\\16\\86\\c(Arancia)<br>「いや~ん<br>[space]虫なの~！?<br>[space]イモ虫なの~！?",
-    "English": "\\86\\0c$n$\n@Eek! Are you a bug?! A caterpillar!?",
+    "English": "\\86\\0c$n$\n@Eek! Are you a bug?! A caterpillar?!",
     "Comments": "",
     "u8": [
       139,
@@ -202665,7 +202665,7 @@
   },
   {
     "Japanese": "\\8b\\16\\86\\c(Arancia)<br>「セサミ！?<br>[space]セサミなの！?",
-    "English": "\\86\\0c$n$\n@$Sesame$?! Is it Sesame!?",
+    "English": "\\86\\0c$n$\n@$Sesame$?! Is it Sesame?!",
     "Comments": "",
     "u8": [
       139,
@@ -203004,7 +203004,7 @@
   },
   {
     "Japanese": "\\8b\\d3こんにゃく様の声<br>「どうしたでぺたん！！<br>[space]だいじょうぶでぺたこんか！?<br>[space]うぎゃっ！！",
-    "English": "Traveling putty$n$\n@What's wrong?! Are you okay!?$n$\nAhhh!",
+    "English": "Traveling putty$n$\n@What's wrong?! Are you okay?!$n$\nAhhh!",
     "Comments": "",
     "u8": [
       139,
@@ -203309,7 +203309,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「セサミ！?<br>[space]どうかしたのかしら！?",
-    "English": "\\86\\03$n$\n@$Sesame$?! What happened!?",
+    "English": "\\86\\03$n$\n@$Sesame$?! What happened?!",
     "Comments": "",
     "u8": [
       139,
@@ -203639,7 +203639,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「だいじょうぶ！?<br>[space]いったい何があったの！?",
-    "English": "\\86\\03$n$\n@Are you okay?! What in the world happened!?",
+    "English": "\\86\\03$n$\n@Are you okay?! What in the world happened?!",
     "Comments": "",
     "u8": [
       139,
@@ -203696,7 +203696,7 @@
   },
   {
     "Japanese": "\\8b\\11\\86\\7(Peche)<br>「だいじょうぶですの！?<br>[space]なにがありましたの！?",
-    "English": "\\86\\07$n$\n@Are you okay?! What happened!?",
+    "English": "\\86\\07$n$\n@Are you okay?! What happened?!",
     "Comments": "",
     "u8": [
       139,
@@ -204635,7 +204635,7 @@
   },
   {
     "Japanese": "\\8b\\1a\\86\\10(Sesame)<br>「こんにゃくが<br>[space]しゃべってんだぜ！！<br>[space]どうなってんだよ！！！<br>[space]フシギじゃねぇのかよ！！<br>[space]オイ！！",
-    "English": "\\86\\10$n$\n@The putty spoke! What's going on?!$n$\nIsn't this strange!? Hey!",
+    "English": "\\86\\10$n$\n@The putty spoke! What's going on?!$n$\nIsn't this strange?! Hey!",
     "Comments": "",
     "u8": [
       139,
@@ -206958,7 +206958,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「セサミ！！<br>[space]いったいどうしたの！?<br>[space]何のつもり！?<br>[space]やめなさい！！",
-    "English": "\\86\\03$n$\n@$Sesame$!$n$\nWhat's going on?! What are you planning on doing!?$n$\nStop it!",
+    "English": "\\86\\03$n$\n@$Sesame$!$n$\nWhat's going on?! What are you planning on doing?!$n$\nStop it!",
     "Comments": "",
     "u8": [
       139,
@@ -207115,7 +207115,7 @@
   },
   {
     "Japanese": "\\8b\\12\\86\\8(Lemon)<br>「セサミ！！<br>[space]何やってんだ！！<br>[space]おかしくなっちまったのか！?<br>[space]やめるんだ！！",
-    "English": "\\86\\08$n$\n@$Sesame$! What are you doing?!$n$\nAre you crazy!? Stop it!",
+    "English": "\\86\\08$n$\n@$Sesame$! What are you doing?!$n$\nAre you crazy?! Stop it!",
     "Comments": "",
     "u8": [
       139,
@@ -207269,7 +207269,7 @@
   },
   {
     "Japanese": "\\8b\\15\\86\\b(Cider)<br>「セサミ！?<br>[space]どうしてセサミがここに！?",
-    "English": "\\86\\0b$n$\n@$Sesame$?! Why are you here!?",
+    "English": "\\86\\0b$n$\n@$Sesame$?! Why are you here?!",
     "Comments": "",
     "u8": [
       139,
@@ -207514,7 +207514,7 @@
   },
   {
     "Japanese": "\\8b\\1a\\86\\10(Sesame)<br>「オマエは、ムスクさんの<br>[space]妹のココア！?<br>[space]なんでオマエがジャマしに<br>[space]来るんだよー！！",
-    "English": "\\86\\10$n$\n@Are you Musk's sister, Cocoa?!$n$\nWhy are you getting in our way!?",
+    "English": "\\86\\10$n$\n@Are you Musk's sister, Cocoa?!$n$\nWhy are you getting in our way?!",
     "Comments": "",
     "u8": [
       139,
@@ -208501,7 +208501,7 @@
   },
   {
     "Japanese": "\\8b\\c0ムスク<br>「すまない‥‥。<br>[space]知らなかったんだ‥‥。<br>[space]妹の呪いをとくためには<br>[space]どうしてもどーどーの血が<br>[space]必要で‥‥‥‥<br>[space]森で助けたセサミくんを<br>[space]使って、ここのど－どーを<br>[space]とらせてたんだ‥‥‥‥。<br>[space]いや、知っていたところで‥‥\\82<br>[space]１０００年後！?\\82<br>[space]１０００年後にもどるって！?",
-    "English": "Musk$n$\n@Sorry...$n$\nI didn't know...$n$\nTo lift the curse on my sister, I needed blood from a dodo...$n$\nI rescued $Sesame$ in the forest and used him to capture the dodos here...$n$\nBut I didn't know...$n$\n1000 years?!$n$\nThey'll recover in a 1000 years!?",
+    "English": "Musk$n$\n@Sorry...$n$\nI didn't know...$n$\nTo lift the curse on my sister, I needed blood from a dodo...$n$\nI rescued $Sesame$ in the forest and used him to capture the dodos here...$n$\nBut I didn't know...$n$\n1000 years?!$n$\nThey'll recover in a 1000 years?!",
     "Comments": "",
     "u8": [
       139,
@@ -210146,7 +210146,7 @@
   },
   {
     "Japanese": "\\8b\\c0ムスク<br>「クソッ！！<br>[space]オレはどうすればいいんだッ！！<br>[space]オレはいったいッ！！",
-    "English": "Musk$n$\n@Darn it! What do I do?! What can I do!?",
+    "English": "Musk$n$\n@Darn it! What do I do?! What can I do?!",
     "Comments": "",
     "u8": [
       139,
@@ -211529,7 +211529,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「カクゴできてるのね‥‥。<br>[space]でも、いいの?",
-    "English": "\\86\\03$n$\n@You look like you've made up your mind...$n$\nBut are you really fine with that?L",
+    "English": "\\86\\03$n$\n@You look like you've made up your mind...$n$\nBut are you really fine with that?",
     "Comments": "",
     "u8": [
       139,
@@ -214207,7 +214207,7 @@
   },
   {
     "Japanese": "\\8b\\c3ネクター<br>「兄さん‥‥<br>[space]本当に‥‥",
-    "English": "Nectar$n$\n@Brother...$n$\nI'm really..",
+    "English": "Nectar$n$\n@Brother...$n$\nI'm really...",
     "Comments": "",
     "u8": [
       139,
@@ -215074,7 +215074,7 @@
   },
   {
     "Japanese": "\\8b\\f\\86\\5(Candy)<br>「え~~~~~~~~~~<br>[space]~~~~~~~~っ！！<br>[space]カベルネのお兄さんと<br>[space]ガナッシュって、もしかして<br>[space]おつきあいしてたの~っ！?",
-    "English": "\\86\\05$n$\n@What?! Do you mean $Cabernet$'s brother and $Ganache$ were dating!?",
+    "English": "\\86\\05$n$\n@What?! Do you mean $Cabernet$'s brother and $Ganache$ were dating?!",
     "Comments": "",
     "u8": [
       139,
@@ -216975,7 +216975,7 @@
   },
   {
     "Japanese": "\\8b\\10\\86\\6(Ganache)<br>「エニグマはプレーン間を<br>[space]自由に行き来してるだろ?<br>[space]ヤツらを利用できれば<br>[space]帰れるんじゃないか?",
-    "English": "\\86\\06$n$\n@Enigmas can freely move between planes realm can't they?$n$\nIf we use them, we should be able to return home.",
+    "English": "\\86\\06$n$\n@Enigmas can freely move between realms, can't they?$n$\nIf we use them, we should be able to return home.",
     "Comments": "",
     "u8": [
       139,
@@ -217084,7 +217084,7 @@
   },
   {
     "Japanese": "\\8b\\f\\86\\5(Candy)<br>「え~！?<br>[space]そんなことできるの~！?",
-    "English": "\\86\\05$n$\n@What?! You can do that!?",
+    "English": "\\86\\05$n$\n@What?! You can do that?!",
     "Comments": "",
     "u8": [
       139,
@@ -220926,7 +220926,7 @@
   },
   {
     "Japanese": "\\8b\\a4ツリーマン<br>「以前は、もっとたくさんの<br>[space]エニグマがこの森にいたんだ。<br>[space]でも、彼らはいろんなプレーンの<br>[space]いろんな生き物と融合して、それ<br>[space]ぞれのプレーンに行ったきりさ。",
-    "English": "Treeman$n$\n@In the past, there used to be even more Enigmas living here. But\nthey fused with living beings from other planes and have since scattered across different realms.",
+    "English": "Treeman$n$\n@In the past, there used to be even more Enigmas living here. But\nthey fused with living beings from other realms and have since scattered across them.",
     "Comments": "",
     "u8": [
       139,
@@ -223894,7 +223894,7 @@
   },
   {
     "Japanese": "\\8b\\a3バルサミコ<br>「カフェオレを魔バスにつないだら<br>[space]さっさと行っちまうぜ。<br>[space]このプレーンで[space]やり残した<br>[space]ことがあるなら、もう少し待って<br>[space]やってもいいんだが‥‥‥<br>[space]もう、行ってもいいのか?",
-    "English": "Balsamico$n$\n@Once I get $Latte$ connected to the magic bus, let's hurry up and leave.$n$\nIf you still have unfinished business in this plane, I guess we can wait a bit longer...$n$\nAre you ready to leave?",
+    "English": "Balsamico$n$\n@Once I get $Latte$ connected to the magic bus, let's hurry up and leave.$n$\nIf you still have unfinished business in this realm, I guess we can wait a bit longer...$n$\nAre you ready to leave?",
     "Comments": "",
     "u8": [
       139,
@@ -224675,7 +224675,7 @@
   },
   {
     "Japanese": "\\8b\\f\\86\\5(Candy)<br>「全部じゃないにしても<br>[space]少しは読めるってこと！?\\82<br>[space]じゃあ、ガナッシュがどこに<br>[space]行こうとしてるか教えて！<br>[space]どうしてガナッシュは<br>[space]私たちに何の説明も<br>[space]してくれないの！?",
-    "English": "\\86\\05$n$\n@Even if it's not completely, you can read people's minds?!$n$\nThen tell me where $Ganache$ is going!$n$\nWhy won't Ganache explain himself to us!?",
+    "English": "\\86\\05$n$\n@Even if it's not completely, you can read people's minds?!$n$\nThen tell me where $Ganache$ is going!$n$\nWhy won't Ganache explain himself to us?!",
     "Comments": "",
     "u8": [
       139,
@@ -226060,7 +226060,7 @@
   },
   {
     "Japanese": "\\8b\\f\\86\\5(Candy)<br>「何！?<br>[space]今の声！?",
-    "English": "\\86\\05$n$\n@What?! What was that sound!?",
+    "English": "\\86\\05$n$\n@What?! What was that sound?!",
     "Comments": "",
     "u8": [
       139,
@@ -226569,7 +226569,7 @@
   },
   {
     "Japanese": "\\8b\\19\\86\\f(Olive)<br>「‥‥‥‥<br>[space]‥‥‥‥ん‥‥‥‥<br>[space]んん‥‥‥‥",
-    "English": "\\86\\0f$n$\n@...$n$\n...hngh...$n$\nUgh....",
+    "English": "\\86\\0f$n$\n@...$n$\n...hngh...$n$\nUgh...",
     "Comments": "",
     "u8": [
       139,
@@ -227157,7 +227157,7 @@
   },
   {
     "Japanese": "\\8b\\10\\86\\6(Ganache)<br>「キャンディは！?<br>[space]キャンディはだいじょうぶか！?",
-    "English": "\\86\\06$n$\n@What about $Candy$?! Is Candy okay!?",
+    "English": "\\86\\06$n$\n@What about $Candy$?! Is Candy okay?!",
     "Comments": "",
     "u8": [
       139,
@@ -227220,7 +227220,7 @@
   },
   {
     "Japanese": "\\8b\\c\\86\\2(Kirsche)<br>「どうしたんだ！?<br>[space]何があったんだ！?",
-    "English": "\\86\\02$n$\n@What happened?! What was it!?",
+    "English": "\\86\\02$n$\n@What happened?! What was it?!",
     "Comments": "",
     "u8": [
       139,
@@ -227271,7 +227271,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「どうしたの！?<br>[space]だいじょうぶ！?",
-    "English": "\\86\\03$n$\n@What happened?! Are you okay!?",
+    "English": "\\86\\03$n$\n@What happened?! Are you okay?!",
     "Comments": "",
     "u8": [
       139,
@@ -227318,7 +227318,7 @@
   },
   {
     "Japanese": "\\8b\\11\\86\\7(Peche)<br>「どうしましたの！?<br>[space]いったい何がありましたの！?",
-    "English": "\\86\\07$n$\n@What happened?! Exactly what happened here!?",
+    "English": "\\86\\07$n$\n@What happened?! Exactly what happened here?!",
     "Comments": "",
     "u8": [
       139,
@@ -227381,7 +227381,7 @@
   },
   {
     "Japanese": "\\8b\\12\\86\\8(Lemon)<br>「だいじょうぶか！?<br>[space]いったい何があったんだ！?",
-    "English": "\\86\\08$n$\n@Are you okay?! What happened exactly!?",
+    "English": "\\86\\08$n$\n@Are you okay?! What happened exactly?!",
     "Comments": "",
     "u8": [
       139,
@@ -232594,7 +232594,7 @@
   },
   {
     "Japanese": "\\8b\\18\\86\\e(Pistachio)<br>「<i>いつ決めたっぴ――――ッ！！<br>[space]オイラ知らないっぴ―――ッ！！</i>",
-    "English": "\\86\\0e$n$\n@When did we decide that?!$n$\nHow come I didn't know about it!?",
+    "English": "\\86\\0e$n$\n@When did we decide that?!$n$\nHow come I didn't know about it?!",
     "Comments": "",
     "u8": [
       139,
@@ -235158,7 +235158,7 @@
   },
   {
     "Japanese": "\\8b\\acマドレーヌ先生<br>「ショコラが！?<br>[space]まさか、宝石目当て！?",
-    "English": "$Miss Madeleine$$n$\n@$Chocolat$?! Don't tell me they're after his jewel!?",
+    "English": "$Miss Madeleine$$n$\n@$Chocolat$?! Don't tell me they're after his jewel?!",
     "Comments": "",
     "u8": [
       139,
@@ -238075,7 +238075,7 @@
   },
   {
     "Japanese": "\\8b\\18\\86\\e(Pistachio)<br>「ショコラは無事だっぴか！?<br>[space]他のみんなはどこだっぴ！?",
-    "English": "\\86\\0e$n$\n@$Chocolat$, are you okay?!$n$\nWhere are the others!?",
+    "English": "\\86\\0e$n$\n@$Chocolat$, are you okay?!$n$\nWhere are the others?!",
     "Comments": "",
     "u8": [
       139,
@@ -238302,7 +238302,7 @@
   },
   {
     "Japanese": "\\8b\\acマドレーヌ先生<br>「だいじょうぶ！?<br>[space]ショコラ！?",
-    "English": "$Miss Madeleine$$n$\n@Are you okay?! $Chocolat$!?",
+    "English": "$Miss Madeleine$$n$\n@Are you okay?! $Chocolat$?!",
     "Comments": "",
     "u8": [
       139,
@@ -239455,7 +239455,7 @@
   },
   {
     "Japanese": "\\8b\\a7パイライト<br>「<i>あなたたたたた‥‥‥‥<br>[space]あたなちちちちちち‥‥‥‥<br>[space]あうー\\82<br>[space]あなたちちも、がなっしゅとか<br>[space]いうこの、なかま?</i>",
-    "English": "Pyrite$n$\n@You....$pause$you guys....$n$\nAhhhh.$n$\nYou know $Ganache$ do you?",
+    "English": "Pyrite$n$\n@You...$pause$you guys...$n$\nAhhhh.$n$\nYou know $Ganache$ do you?",
     "Comments": "",
     "u8": [
       139,
@@ -243626,7 +243626,7 @@
   },
   {
     "Japanese": "\\8b\\13\\86\\9(Cabernet)<br>「なんでガナッシュは行かせて<br>[space]オレは止めるヌ~！?<br>[space]なんでヌ~！！",
-    "English": "\\86\\09$n$\n@How come you let $Ganache$ go but you won't let me?!$n$\nHow come!?",
+    "English": "\\86\\09$n$\n@How come you let $Ganache$ go but you won't let me?!$n$\nHow come?!",
     "Comments": "",
     "u8": [
       139,
@@ -246486,7 +246486,7 @@
   },
   {
     "Japanese": "\\8b\\17\\86\\d(Latte)<br>「<i>ガガガガガガ‥‥‥‥<br>[space]ピ――――――――ッ！</i>",
-    "English": "\\86\\0d$n$\n@Whirrrrrrrrr.....$n$\nBEEEEEEP!",
+    "English": "\\86\\0d$n$\n@Whirrrrrrrrr...$n$\nBEEEEEEP!",
     "Comments": "",
     "u8": [
       139,
@@ -255550,7 +255550,7 @@
   },
   {
     "Japanese": "\\8b\\f\\86\\5(Candy)<br>「このプレーンのどこかに<br>[space]最強のエニグマ‥‥<br>[space]ケルレンドゥがいるわ。<br>[space]ソイツと融合しちゃえば<br>[space]あなたの夢もかなうってことね。",
-    "English": "\\86\\05$n$\n@Somewhere in this plane is the strongest Enigma...$n$\n$ケルレンドゥ$ is here. If you fuse with him, your dream will come true.",
+    "English": "\\86\\05$n$\n@Somewhere in this realm is the strongest Enigma...$n$\n$ケルレンドゥ$ is here. If you fuse with him, your dream will come true.",
     "Comments": "",
     "u8": [
       139,
@@ -256894,7 +256894,7 @@
   },
   {
     "Japanese": "\\8b\\f\\86\\5(Candy)<br>「ヒドいよ‥‥‥‥。<br>[space]私のこと何も知らないくせにッ！<br>[space]今まで、私の気持ちをずっと<br>[space]ふみにじってきた[space]あなたが<br>[space]どうしてそんなこと言えるの！?<br>[space]やっと自分の思いに素直になれた<br>[space]のに、前のままの何もできない<br>[space]私にもどれって言うの！?",
-    "English": "\\86\\05$n$\n@I can't believe you...$n$\nYou don't know anything about me!$n$\nUp until now, you've been trampling over my emotions, so what gives you the right to say that?!$n$\nJust when I've finally become honest to myself...$n$\nAre you telling me to turn back into my old self!?",
+    "English": "\\86\\05$n$\n@I can't believe you...$n$\nYou don't know anything about me!$n$\nUp until now, you've been trampling over my emotions, so what gives you the right to say that?!$n$\nJust when I've finally become honest to myself...$n$\nAre you telling me to turn back into my old self?!",
     "Comments": "",
     "u8": [
       139,
@@ -258948,7 +258948,7 @@
   },
   {
     "Japanese": "\\8b\\11\\86\\7(Peche)<br>「見てくださいですの！！<br>[space]マジックドールですの！！<br>[space]マジックドールが落ちてますの！<br>[space]動きますの！?<br>[space]壊れてますの！?",
-    "English": "\\86\\07$n$\n@Look! It's a magic doll!$n$\nThere's a magic doll on the ground!$n$\nDoes it still work?! Is it broken!?",
+    "English": "\\86\\07$n$\n@Look! It's a magic doll!$n$\nThere's a magic doll on the ground!$n$\nDoes it still work?! Is it broken?!",
     "Comments": "",
     "u8": [
       139,
@@ -260881,7 +260881,7 @@
   },
   {
     "Japanese": "\\8b\\10\\86\\6(Ganache)<br>「連れていかれた??<br>[space]どこへ！?<br>[space]ヤツらはいったい<br>[space]何者なんだ！?",
-    "English": "\\86\\06$n$\n@Taken away?! Where to!?$n$\nWhat are those things!?",
+    "English": "\\86\\06$n$\n@Taken away?! Where to?!$n$\nWhat are those things?!",
     "Comments": "",
     "u8": [
       139,
@@ -263247,7 +263247,7 @@
   },
   {
     "Japanese": "\\8b\\1a\\86\\10(Sesame)<br>「あ~‥‥‥。",
-    "English": "\\86\\10$n$\n@Ahhh....",
+    "English": "\\86\\10$n$\n@Ahhh...",
     "Comments": "",
     "u8": [
       139,
@@ -263320,7 +263320,7 @@
   },
   {
     "Japanese": "\\8b\\15\\86\\b(Cider)<br>「ん‥‥‥‥<br>[space]んんん‥‥‥‥",
-    "English": "\\86\\0b$n$\n@Hngh....$n$\nHnghhh...",
+    "English": "\\86\\0b$n$\n@Hngh...$n$\nHnghhh...",
     "Comments": "",
     "u8": [
       139,
@@ -263479,7 +263479,7 @@
   },
   {
     "Japanese": "\\8b\\e\\86\\4(Chocolat)<br>「う――――[space]あ――――<br>[space]‥‥‥‥",
-    "English": "\\86\\04$n$\n@Ahhhhh....",
+    "English": "\\86\\04$n$\n@Ahhhhh...",
     "Comments": "",
     "u8": [
       139,
@@ -265933,7 +265933,7 @@
   },
   {
     "Japanese": "\\8b\\acマドレーヌ先生<br>「ハァ‥‥‥。<br>[space]やれやれ‥‥‥。<br>[space]またどこかでお会いしましょう。",
-    "English": "$Miss Madeleine$$n$\n@*sigh*...$n$\nMy my....$n$\nLet's meet again elsewhere.",
+    "English": "$Miss Madeleine$$n$\n@*sigh*...$n$\nMy my...$n$\nLet's meet again elsewhere.",
     "Comments": "",
     "u8": [
       139,
@@ -287001,7 +287001,7 @@
   },
   {
     "Japanese": "\\8b\\c8とくめいきぼう<br>「くっくっくっく‥‥‥‥。<br>[space]まちわびたぞ‥‥‥‥。<br>[space]くっくっくっく‥‥‥‥。",
-    "English": "Anonymous hope$n$\n@Hehehe....$n$\nI'm tired of waiting you know...$n$\nHehehe...",
+    "English": "Anonymous hope$n$\n@Hehehe...$n$\nI'm tired of waiting you know...$n$\nHehehe...",
     "Comments": "TODO: not sure about this name",
     "u8": [
       139,
@@ -290261,7 +290261,7 @@
   },
   {
     "Japanese": "\\8b\\11\\86\\7(Peche)<br>「ドワーフさんは、どうなって<br>[space]しまいましたの！?<br>[space]私たち、ドワーフさんを<br>[space]殺してしまいましたの！?",
-    "English": "\\86\\07$n$\n@What happened to the dwarf?!$n$\nDid we kill the dwarf!?",
+    "English": "\\86\\07$n$\n@What happened to the dwarf?!$n$\nDid we kill the dwarf?!",
     "Comments": "",
     "u8": [
       139,
@@ -291410,7 +291410,7 @@
   },
   {
     "Japanese": "\\8b\\c8見覚えあるドワーフ<br>「ダチ！?<br>[space]オマエの！?<br>[space]いんやぁ、なんのことか<br>[space]さ~っぱり。",
-    "English": "Dwarf$n$\n@Friend?! Yours!?$n$\nI have absolutely no idea what you're talking about.",
+    "English": "Dwarf$n$\n@Friend?! Yours?!$n$\nI have absolutely no idea what you're talking about.",
     "Comments": "",
     "u8": [
       139,
@@ -291681,7 +291681,7 @@
   },
   {
     "Japanese": "\\8b\\14\\86\\a(Cassis)<br>「！！！！！！<br>[space]なにモンだ！[space]キサマら！<br>[space]なぜドワーフが魔法を！?",
-    "English": "\\86\\0a$n$\n@!!!$n$\nWhat are you?!$n$\nWhy can a dwarf like you use magic!?",
+    "English": "\\86\\0a$n$\n@!!!$n$\nWhat are you?!$n$\nWhy can a dwarf like you use magic?!",
     "Comments": "",
     "u8": [
       139,
@@ -291924,7 +291924,7 @@
   },
   {
     "Japanese": "\\8b\\c8無名のドワーフ<br>「あんだ~~~~~！?<br>[space]シュクセイか~~~~！?<br>[space]シュクセイがはじまっただ<br>[space]か~~~~~~！?",
-    "English": "Dwarf$n$\n@You?!$n$\nIs this a revolution!?$n$\nHas the revolution begun!?",
+    "English": "Dwarf$n$\n@You?!$n$\nIs this a revolution?!$n$\nHas the revolution begun?!",
     "Comments": "",
     "u8": [
       139,
@@ -293337,7 +293337,7 @@
   },
   {
     "Japanese": "\\8b\\11\\86\\7(Peche)<br>「お願いがあって、<br>[space]やって来ましたの！！<br>[space]カフェオレちゃんを<br>[space]魔動力ジェネレーターに<br>[space]カイゾーしてほしいですの！<br>[space]やってくれますの！?<br>[space]くれませんの！?",
-    "English": "\\86\\07$n$\n@We've come with a favor to ask of you!$n$\nWe want $Latte$ to be retooled into a magical power generator.$n$\nWill you do it for us?!$n$\nPlease!?",
+    "English": "\\86\\07$n$\n@We've come with a favor to ask of you!$n$\nWe want $Latte$ to be retooled into a magical power generator.$n$\nWill you do it for us?!$n$\nPlease?!",
     "Comments": "",
     "u8": [
       139,
@@ -298028,7 +298028,7 @@
   },
   {
     "Japanese": "\\8b\\12\\86\\8(Lemon)<br>「ん！?<br>[space]ショコラじゃないのか！?",
-    "English": "\\86\\08$n$\n@Huh?! Isn't that $Chocolat$!?",
+    "English": "\\86\\08$n$\n@Huh?! Isn't that $Chocolat$?!",
     "Comments": "",
     "u8": [
       139,
@@ -298852,7 +298852,7 @@
   },
   {
     "Japanese": "\\8b\\11\\86\\7(Peche)<br>「ドワーフが魔法を使いますの！?<br>[space]しかもワープ！?<br>[space]信じられませんの！！",
-    "English": "\\86\\07$n$\n@A dwarf that used magic?! And warp magic at that!?$n$\nI don't believe it!",
+    "English": "\\86\\07$n$\n@A dwarf that used magic?! And warp magic at that?!$n$\nI don't believe it!",
     "Comments": "",
     "u8": [
       139,
@@ -299035,7 +299035,7 @@
   },
   {
     "Japanese": "\\8b\\16\\86\\c(Arancia)<br>「え~っ！?<br>[space]ドワーフが魔法を~！?<br>[space]信じられな~い！",
-    "English": "\\86\\0c$n$\n@Whaaat?! A dwarf used magic!?$n$\nNo way!",
+    "English": "\\86\\0c$n$\n@Whaaat?! A dwarf used magic?!$n$\nNo way!",
     "Comments": "",
     "u8": [
       139,
@@ -299473,7 +299473,7 @@
   },
   {
     "Japanese": "\\8b\\d3こんにゃく様<br>「文鳥がジャマで<br>[space]通れないぺたん！！<br>[space]闇のプレーンの文鳥は、根性が<br>[space]すわってて、なかなか動いて<br>[space]くれないでぺた―――ん！！",
-    "English": "Traveling putty$n$\n@A ricebird is blocking the way so I can't pass!$n$\nThe ricebirds in the Dark Plane are stubborn and just sit there!",
+    "English": "Traveling putty$n$\n@A ricebird is blocking the way so I can't pass!$n$\nThe ricebirds in the Dark Realm are stubborn and just sit there!",
     "Comments": "",
     "u8": [
       139,
@@ -303634,7 +303634,7 @@
   },
   {
     "Japanese": "\\8b\\b3ミルフィーユ<br>「しっかりして！！<br>[space]ティラミス！！<br>[space]どうしたの！?<br>[space]いったい、どこでこんな<br>[space]ヒドいケガをッ‥‥‥！?",
-    "English": "$ミルフィ$$n$\n@Get a hold of yourself!$n$\n$ティラミス$!$n$\nWhat's wrong?!$n$\nWhere in the world did these injuries come from...!?",
+    "English": "$ミルフィ$$n$\n@Get a hold of yourself!$n$\n$ティラミス$!$n$\nWhat's wrong?!$n$\nWhere in the world did these injuries come from...?!",
     "Comments": "",
     "u8": [
       139,
@@ -303760,7 +303760,7 @@
   },
   {
     "Japanese": "\\8b\\c\\86\\2(Kirsche)<br>「どうしたんだ！！<br>[space]なんだ、このキズは！！",
-    "English": "\\86\\02$n$\n@What's going on?! What's with these injuries!?",
+    "English": "\\86\\02$n$\n@What's going on?! What's with these injuries?!",
     "Comments": "",
     "u8": [
       139,
@@ -307201,7 +307201,7 @@
   },
   {
     "Japanese": "\\8b\\f\\86\\5(Candy)<br>「何！?<br>[space]どうしたの！?<br>[space]何が起こったの！?",
-    "English": "\\86\\05$n$\n@What?! What happened!?",
+    "English": "\\86\\05$n$\n@What?! What happened?!",
     "Comments": "",
     "u8": [
       139,
@@ -307259,7 +307259,7 @@
   },
   {
     "Japanese": "\\8b\\c\\86\\2(Kirsche)<br>「‥‥‥‥。<br>[space]何が起こったんだ！?<br>[space]キャンディがやったのか！?",
-    "English": "\\86\\02$n$\n@...$n$\nWhat happened?!$n$\nDid $Candy$ do this!?",
+    "English": "\\86\\02$n$\n@...$n$\nWhat happened?!$n$\nDid $Candy$ do this?!",
     "Comments": "",
     "u8": [
       139,
@@ -307449,7 +307449,7 @@
   },
   {
     "Japanese": "\\8b\\f\\86\\5(Candy)<br>「何！?<br>[space]わからないわ！！<br>[space]私がやったの！?",
-    "English": "\\86\\05$n$\n@What?!$n$\nI don't get it!$n$\nI did this!?",
+    "English": "\\86\\05$n$\n@What?!$n$\nI don't get it!$n$\nI did this?!",
     "Comments": "",
     "u8": [
       139,
@@ -307621,7 +307621,7 @@
   },
   {
     "Japanese": "\\8b\\12\\86\\8(Lemon)<br>「なっ！?<br>[space]何が起きたんだ！?",
-    "English": "\\86\\08$n$\n@What?! What happened!?",
+    "English": "\\86\\08$n$\n@What?! What happened?!",
     "Comments": "",
     "u8": [
       139,
@@ -307727,7 +307727,7 @@
   },
   {
     "Japanese": "\\8b\\14\\86\\a(Cassis)<br>「うおっ！！<br>[space]何だ、今のは！?<br>[space]キャンディがやったのか！?",
-    "English": "\\86\\0a$n$\n@Whoa! What was that just now?!$n$\nDid $Candy$ do that!?",
+    "English": "\\86\\0a$n$\n@Whoa! What was that just now?!$n$\nDid $Candy$ do that?!",
     "Comments": "",
     "u8": [
       139,
@@ -309543,7 +309543,7 @@
   },
   {
     "Japanese": "\\8b\\e\\86\\4(Chocolat)<br>「かえるししょ――――っ！?<br>[space]すげ――――っ！！<br>[space]かっけ――――っ！！<br>[space]うお――――っ！！",
-    "English": "\\86\\04$n$\n@Frogteacher?!$n$\nWhaaaat!?$n$\nCool!$n$\nWooooah!",
+    "English": "\\86\\04$n$\n@Frogteacher?!$n$\nWhaaaat?!$n$\nCool!$n$\nWooooah!",
     "Comments": "",
     "u8": [
       139,
@@ -312299,7 +312299,7 @@
   },
   {
     "Japanese": "\\8b\\14\\86\\a(Cassis)<br>「一人でそんなところへ！?\\82<br>[space]アイツ、あのオッサンの話を<br>[space]マに受けたのかよ！！",
-    "English": "\\86\\0a$n$\n@He's going there by himself?!$n$\nDid he really believe that old man's story!?",
+    "English": "\\86\\0a$n$\n@He's going there by himself?!$n$\nDid he really believe that old man's story?!",
     "Comments": "",
     "u8": [
       139,
@@ -318349,7 +318349,7 @@
   },
   {
     "Japanese": "\\8b\\c8クアトロフォルマッジ<br>「ちくしょ――――っ！！",
-    "English": "Quattro Formaggi$n$\n@Damn it!",
+    "English": "Quattro Formaggi$n$\n@Darn it!",
     "Comments": "",
     "u8": [
       139,
@@ -333315,7 +333315,7 @@
   },
   {
     "Japanese": "\\8b\\18\\86\\e(Pistachio)<br>「割るっぴか！?<br>[space]本当に割るっぴか~！！<br>[space]\\85\\0！！<br>[space]割るっぴか~！?",
-    "English": "\\86\\0e$n$\n@Are we shattering him?!$n$\nAre we really!?$n$\n|\\85\\00!$n$\nAre we shattering him!?",
+    "English": "\\86\\0e$n$\n@Are we shattering him?!$n$\nAre we really?!$n$\n|\\85\\00!$n$\nAre we shattering him?!",
     "Comments": "",
     "u8": [
       139,
@@ -338822,7 +338822,7 @@
   },
   {
     "Japanese": "\\8b\\11\\86\\7(Peche)<br>「まったくみんな<br>[space]不真面目ですの！！<br>[space]\\85\\0ちゃんは、<span class=\"red\">音楽室</span>の<br>[space]みんなを呼んできてくださいの！<br>[space]私は<span class=\"red\">ゼン部屋</span>に行きますの！",
-    "English": "\\86\\07$n$\n@Sheesh, no one's taking this seriously!$n$\n|\\85\\00, could you please call the others in the $red$music room$black$?$n$\nI'll be going to the $red$zen room$black$!",
+    "English": "\\86\\07$n$\n@Sheesh, no one's taking this seriously!$n$\n|\\85\\00, could you please call the others in the $red$music room$black$?$n$\nI'll be going to the $red$Meditation Room$black$!",
     "Comments": "",
     "u8": [
       139,
@@ -339033,7 +339033,7 @@
   },
   {
     "Japanese": "\\8b\\14\\86\\a(Cassis)<br>「‥‥‥‥。",
-    "English": "\\86\\0a$n$\n@......",
+    "English": "\\86\\0a$n$\n@...",
     "Comments": "",
     "u8": [
       139,
@@ -342135,7 +342135,7 @@
   },
   {
     "Japanese": "\\8b\\13\\86\\9(Cabernet)<br>「何か！?<br>[space]何かってなんだヌ~！?",
-    "English": "\\86\\09$n$\n@What do you mean?!$n$\nWhat happened!?",
+    "English": "\\86\\09$n$\n@What do you mean?!$n$\nWhat happened?!",
     "Comments": "",
     "u8": [
       139,
@@ -342384,7 +342384,7 @@
   },
   {
     "Japanese": "\\8b\\18\\86\\e(Pistachio)<br>「‥‥‥‥。",
-    "English": "\\86\\0e$n$\n@......",
+    "English": "\\86\\0e$n$\n@...",
     "Comments": "",
     "u8": [
       139,
@@ -347839,7 +347839,7 @@
   },
   {
     "Japanese": "\\8b\\11\\86\\7(Peche)<br>「みんなで何をしてますの！?<br>[space]まさか海岸のタンケンに<br>[space]行ったりするつもりですの！?",
-    "English": "\\86\\07$n$\n@What is everyone doing?!$n$\nYou aren't thinking of exploring the coast are you!?",
+    "English": "\\86\\07$n$\n@What is everyone doing?!$n$\nYou aren't thinking of exploring the coast are you?!",
     "Comments": "",
     "u8": [
       139,
@@ -353208,7 +353208,7 @@
   },
   {
     "Japanese": "\\8b\\18\\86\\e(Pistachio)<br>「どうしたっぴ！?<br>[space]いったい何をする気だっぴ！?",
-    "English": "\\86\\0e$n$\n@What's going on?!$n$\nWhat are you planning on doing exactly!?",
+    "English": "\\86\\0e$n$\n@What's going on?!$n$\nWhat are you planning on doing exactly?!",
     "Comments": "",
     "u8": [
       139,
@@ -354288,7 +354288,7 @@
   },
   {
     "Japanese": "\\8b\\19\\86\\f(Olive)<br>「えっ！?<br>[space]私！?",
-    "English": "\\86\\0f$n$\n@Huh?! Me!?",
+    "English": "\\86\\0f$n$\n@Huh?! Me?!",
     "Comments": "",
     "u8": [
       139,
@@ -360771,7 +360771,7 @@
   },
   {
     "Japanese": "\\8b\\14\\86\\a(Cassis)<br>「事故‥‥‥‥！?<br>[space]よくあること‥‥‥‥！?<br>[space]もし、その全てが今回みてぇな<br>[space]戦争だったとしたらどうする<br>[space]‥‥‥‥?<br>[space]平和なんかウソだったんだと<br>[space]したら、どうする‥‥‥‥！?",
-    "English": "\\86\\0a$n$\n@A drill...?!$n$\nThis usually happens...!?$n$\nWhat if we really are at war...?$n$\nWhat if we're not actually at peace...!?",
+    "English": "\\86\\0a$n$\n@A drill...?!$n$\nThis usually happens...?!$n$\nWhat if we really are at war...?$n$\nWhat if we're not actually at peace...?!",
     "Comments": "",
     "u8": [
       139,
@@ -367593,7 +367593,7 @@
   },
   {
     "Japanese": "\\8b\\cfマッドマン<br>「ほんとだなっす！?<br>[space]オレっちら助かるだなっす！?\\82<br>[space]そしたら、アンタには<br>[space]<span class=\"red\">\\87\\11</span>をやるだなっす！<br>[space]これを持ってると、星のフリを<br>[space]して、<span class=\"red\">星の洞窟・ラキューオ</span>に<br>[space]入れるんだなっす。<br>[space]<span class=\"red\">星の洞窟・ラキューオ</span>のどこかに<br>[space]<span class=\"red\">闇の大精霊・ブラックカラント</span>が<br>[space]いるんだなっす。<br>[space]<span class=\"red\">ブラックカラント</span>から、<br>[space]<span class=\"red\">\\87\\12</span>をもらえば<br>[space]<span class=\"red\">死の回廊</span>に行けるんだなっす。",
-    "English": "Mudman$n$\n@Really?! Are we really saved!?$n$\nIn that case, let me give you the $red$|\\87\\11$black$!$n$\nWith this, you can pretend to be a star and enter the $red$star cavern, Arko$black$.$n$\nSomewhere inside $red$Arko$black$ is the $red$grand dark spirit, Blackcurrant$black$.$n$\nAfter you receive the $red$|\\87\\12$black$ from $red$Blackcurrant$black$, you'll be able to enter the $red$$死の回廊$$black$.",
+    "English": "Mudman$n$\n@Really?! Are we really saved?!$n$\nIn that case, let me give you the $red$|\\87\\11$black$!$n$\nWith this, you can pretend to be a star and enter the $red$star cavern, Arko$black$.$n$\nSomewhere inside $red$Arko$black$ is the $red$grand dark spirit, Blackcurrant$black$.$n$\nAfter you receive the $red$|\\87\\12$black$ from $red$Blackcurrant$black$, you'll be able to enter the $red$$死の回廊$$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -406873,7 +406873,7 @@
   },
   {
     "Japanese": "\\8b\\15\\86\\b(Cider)<br>「‥‥‥‥<br>[space]どうして‥‥‥‥?<br>[space]どうして、そんな‥‥‥‥！?",
-    "English": "\\86\\0b$n$\n@Why..?$n$\nWhy would he...?!",
+    "English": "\\86\\0b$n$\n@Why...?$n$\nWhy would he...?!",
     "Comments": "",
     "u8": [
       139,
@@ -413506,7 +413506,7 @@
   },
   {
     "Japanese": "\\8b\\15\\86\\b(Cider)<br>「そんなんじゃ何も変わらないよ。\\82<br>[space]キミはずっと、ボクの気持ちを<br>[space]わからないままだし、<br>[space]ボクもキミのことを、ずっと<br>[space]わからないままだよ。\\82<br>[space]それは、今のまま<br>[space]変わらないってことだろ?",
-    "English": "\\86\\0b$n$\n@Nothing's going to change that way$n$.\nYou're not going to understand how I think and I'm not going to understand how you think.$n$\nThat won't change even with what you're doing now.",
+    "English": "\\86\\0b$n$\n@Nothing's going to change that way.$n$\nYou're not going to understand how I think and I'm not going to understand how you think.$n$\nThat won't change even with what you're doing now.",
     "Comments": "",
     "u8": [
       139,
@@ -417259,7 +417259,7 @@
   },
   {
     "Japanese": "\\8b\\17\\86\\d(Latte)<br>「<i>エッ！?<br>[space]ソレハッ‥‥‥‥！！</i>",
-    "English": "\\86\\0d$n$\n@What?! Ummm....!",
+    "English": "\\86\\0d$n$\n@What?! Ummm...!",
     "Comments": "",
     "u8": [
       139,
@@ -425441,7 +425441,7 @@
   },
   {
     "Japanese": "\\8b\\c\\86\\2(Kirsche)<br>「キャンディ‥‥‥‥<br>[space]もどったのか‥‥‥‥?<br>[space]もとのキャンディに<br>[space]もどったのか‥‥‥‥?",
-    "English": "\\86\\02$n$\n@$Candy$...$n$\nAre you back...?$n$\nAre you back to your old self..?",
+    "English": "\\86\\02$n$\n@$Candy$...$n$\nAre you back...?$n$\nAre you back to your old self...?",
     "Comments": "",
     "u8": [
       139,
@@ -441064,7 +441064,7 @@
   },
   {
     "Japanese": "\\8b\\17\\86\\d(Latte)<br>「<i>カエロウゼ[space]ガナッシュ。<br>\\82[space]カワラデ[space]カゼヲ[space]カンジテイル<br>[space]トキノ[space]シアワセヲ<br>[space]ワスレタリハ[space]シナイダロ?<br>[space]ダレダッテ[space]ソウダゼ。<br>[space]オマエハ[space]ナニモ<br>[space]トクベツジャナイ。<br>[space]ミンナノ[space]カンジル[space]シアワセ<br>[space]ッテヤツハ[space]ソンナニ[space]チガウ<br>[space]モンジャナイゼ。<br>[space]ダカラ[space]オマエノ<br>[space]サイゴノ[space]ソノイッポヲ<br>[space]オレタチニ[space]アズケテミナイカ?<br>[space]サイゴノ[space]イッポハ<br>[space]ミンナデ[space]フミダソウゼ。</i>",
-    "English": "\\86\\0d$n$\n@Let's go home, $Ganache$.$n$\nYou haven't forgetten how good the wind felt by the riverbank have you?$n$\nEveryone's the same.$n$\nYou're not someone special.$n$\nWe all feel joy and happiness.$n$\nSo why don't you entrust your last step with us?$n$\nWe'll take the last step together.",
+    "English": "\\86\\0d$n$\n@Let's go home, $Ganache$.$n$\nYou haven't forgotten how good the wind felt by the riverbank have you?$n$\nEveryone's the same.$n$\nYou're not someone special.$n$\nWe all feel joy and happiness.$n$\nSo why don't you entrust your last step with us?$n$\nWe'll take the last step together.",
     "Comments": "",
     "u8": [
       139,
@@ -450758,7 +450758,7 @@
   },
   {
     "Japanese": "\\8b\\42ケルレンドゥ<br>「バカめ‥‥‥‥。\\82<br>[space]命を捨てに来たか‥‥‥‥。\\82<br>[space]死のプレーンで死んだら<br>[space]転生できない。<br>[space]魂は完全な無に帰してしまう。\\82<br>[space]その恐怖に勝てるものが<br>[space]死のプレーンで勝ち残る。<br>[space]どういうことか<br>[space]とくと教えてやろう。",
-    "English": "$ケルレンドゥ$$n$\n@You idiots....$n$\nAre you here to throw away your lives...?$n$\nIf you die in the Abyssal Realm, you can't be reborn.$n$\nYour soul will vanish into the void.$n$\nOnly those who can conquer their fears are able to live in the Abyssal Realm.$n$\nI'll show you what that fear is like.",
+    "English": "$ケルレンドゥ$$n$\n@You idiots...$n$\nAre you here to throw away your lives...?$n$\nIf you die in the Abyssal Realm, you can't be reborn.$n$\nYour soul will vanish into the void.$n$\nOnly those who can conquer their fears are able to live in the Abyssal Realm.$n$\nI'll show you what that fear is like.",
     "Comments": "",
     "u8": [
       139,

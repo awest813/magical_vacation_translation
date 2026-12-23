@@ -3,6 +3,13 @@ var number;
 var HEADER_SIZE = 0xBA;
 var BINARY_SIZE = 0x4DD;
 
+// Japanese contains display markup (<br>, colored <span>s). Show it as plain text
+// rather than injecting it as HTML; #japanese preserves the newlines.
+function showJapanese(text) {
+  document.getElementById('japanese').textContent =
+      text.replace(/<br>/g, '\n').replace(/<\/?(span|i)\b[^>]*>/g, '');
+}
+
 function readJSON(e) {
   var file = e.target.files[0]; // FileList object
   var fileReader = new FileReader();
@@ -23,7 +30,7 @@ function readJSON(e) {
 
     // Called each time so that updates to the parsing are reflected.
     generateJapanese(battle_text);
-    document.getElementById('japanese').textContent = battle_text[number].Japanese;
+    showJapanese(battle_text[number].Japanese);
     document.getElementById('english').value = battle_text[number].English;
     document.getElementById('comments').value = battle_text[number].Comments;
   };
@@ -135,7 +142,7 @@ document
 document
   .getElementById('number')
   .addEventListener('change', function(e) {
-    document.getElementById('japanese').textContent = battle_text[number].Japanese;
+    showJapanese(battle_text[number].Japanese);
     document.getElementById('english').value = battle_text[number].English;
     document.getElementById('comments').value = battle_text[number].Comments;
   }, false);
@@ -165,7 +172,7 @@ function heartBeat() {
   var newNumber = parseInt(document.getElementById('number').value, 10);
   if (number != newNumber) {
     number = newNumber;
-    document.getElementById('japanese').textContent = battle_text[number].Japanese;
+    showJapanese(battle_text[number].Japanese);
     document.getElementById('english').value = battle_text[number].English;
     document.getElementById('comments').value = battle_text[number].Comments;
   }

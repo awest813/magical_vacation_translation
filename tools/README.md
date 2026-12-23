@@ -14,4 +14,5 @@ Available tools under `tools/translate/`:
 Additional utilities:
 - `tools/view/` — in-browser ROM viewer
 - `tools/diff/` — binary diff viewer
+- `tools/export_text.js` — run locally (`node tools/export_text.js`, or `make text`) to regenerate every `text/*.bin` from the JSON files; `--check` only verifies them
 - `tools/analyze_text.py` — run locally (`python3 tools/analyze_text.py`) to validate JSON and binary sizes before building

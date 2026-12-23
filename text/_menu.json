@@ -4022,7 +4022,7 @@
       ]
     },
     {
-      "English": "Person\ff\ff",
+      "English": "Person",
       "Japanese": "人\\ff\\ff",
       "Comments": "",
       "u8": [
@@ -4044,7 +4044,7 @@
       ]
     },
     {
-      "English": "Male",
+      "English": "]",
       "Japanese": "男\\ff\\ff",
       "Comments": "This translates to the male symbol in the font.",
       "u8": [
@@ -4055,7 +4055,7 @@
       ]
     },
     {
-      "English": "Female",
+      "English": "[",
       "Japanese": "女\\ff\\ff",
       "Comments": "This translates to the female symbol in the font.",
       "u8": [
@@ -38096,7 +38096,7 @@
       ]
     },
     {
-      "English": "$space$$space$$space$$space$$space$$space$$space$$space$$space$$space$$space$$space$Age: 12$N$\n$space$$space$$space$ Ht: 97cm$space$$space$ Wt: 23kg$N$$N$$N$\nHobby: Reading$N$\nA cowardly boy. Those around$N$\nhim think that that he acts$N$\nlike an old man at times.",
+      "English": "$space$$space$$space$$space$$space$$space$$space$$space$$space$$space$$space$$space$Age: 12$N$\n$space$$space$$space$ Ht: 97cm$space$$space$ Wt: 23kg$N$$N$$N$\nHobby: Reading$N$\nA cowardly boy. Those around$N$\nhim think that he acts$N$\nlike an old man at times.",
       "Japanese": "[space][space][space][space][space][space][space][space][space]１２才\\fe\\ff[space][space][space][space]９７㎝[space]２３㎏\\fe\\ff\\fe\\ff\\fe\\ff趣味[space]読書\\fe\\ff怖がりな男の子。\\fe\\ffみょうにじじくさい面がある\\fe\\ffとみんなに言われている。\\ff\\ff",
       "Comments": "",
       "u8": [

@@ -25,6 +25,12 @@ function readScript(e) {
 
     // Called each time so that updates to the script parsing are reflected.
     generateJapaneseScript(script);
+
+    // Show the first entry now. Otherwise heartBeat() overwrites it with whatever
+    // is still in the text boxes.
+    document.getElementById('japanese').innerHTML = script[number].Japanese;
+    document.getElementById('english').value = script[number].English;
+    document.getElementById('comments').value = script[number].Comments;
   };
   fileReader.readAsText(file);
 }

@@ -28,11 +28,12 @@ From the repository root:
 make
 ```
 
-The build process assembles graphics/text patches into `hacked.gba` (starting from your local `original.gba`) and also regenerates translation-related binary assets.
+The build process assembles graphics/text patches into `hacked.gba` (starting from your local `original.gba`). It packs the `text/*.bin` files as they are, so after editing any `text/_*.json` file run `make text` first.
 
 Other targets:
+- `make text` — regenerate `text/*.bin` from the `text/_*.json` files (needs Node); fails without writing anything if text does not fit
 - `make check` — validate the text JSON and binary sizes (`tools/analyze_text.py`); also runs before every build
-- `make test` — run the Node unit tests for the shared text parser (`tools/lib/parse.js`)
+- `make test` — run the Node unit tests for the shared text parser (`tools/lib/parse.js`) and verify that `text/*.bin` matches the JSON
 - `make clean` — remove the build outputs
 
 ## Translation/editor tools
@@ -42,7 +43,7 @@ This repo includes browser-based helper tools under `tools/translate/` for worki
 Typical local workflow:
 1. Run a static server in repo root.
 2. Open the desired tool in a browser (for example, a page under `tools/translate/`).
-3. Export data and rebuild with `make`.
+3. Export the JSON into `text/`, then run `make text` and `make`.
 4. Test in emulator and note any glitches/regressions.
 
 ## Glitch triage (translation-related)
