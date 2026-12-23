@@ -20,6 +20,14 @@ The main goal is to make the English experience feel polished and coherent by it
 - names/terms consistency across tools and in-game strings
 - visual text glitches (misalignment, clipping, odd wrapping)
 
+## Playing the hack
+
+Apply `mv.bps` to your own dump of the original Japanese ROM (8 MB, CRC32 `59CBE914`) with a BPS patcher such as Flips or Rom Patcher JS. The patch refuses other dumps.
+
+- **Emulators:** any accurate GBA emulator should work, for example mGBA. Many can also apply the patch while loading if it has the same name as the ROM.
+- **Real hardware:** see [below](#game-boy-advance-nintendo-ds-and-other-hardware).
+- **Updating to a newer patch:** continue from an in-game save, not a savestate. A savestate can point to where the text used to be and show garbled dialogue.
+
 ## Build overview
 
 From the repository root:
@@ -32,6 +40,7 @@ The build process assembles graphics/text patches into `hacked.gba` (starting fr
 
 Other targets:
 - `make text` — regenerate `text/*.bin` from the `text/_*.json` files (needs Node); fails without writing anything if text does not fit
+- `make patch` — run `make text` and update the text inside `mv.bps`; needs no ROM. After changing assembly or graphics, create the patch from `original.gba` and `hacked.gba` with a BPS tool instead
 - `make check` — validate the text JSON and binary sizes (`tools/analyze_text.py`); also runs before every build
 - `make test` — run the Node unit tests for the shared text parser (`tools/lib/parse.js`) and verify that `text/*.bin` matches the JSON
 - `make check_rom` — check that `hacked.gba` can boot on real hardware; also runs after every build
@@ -47,16 +56,17 @@ Typical local workflow:
 3. Export the JSON into `text/`, then run `make text` and `make`.
 4. Test in emulator and note any glitches/regressions.
 
-## Nintendo DS and other hardware
+## Game Boy Advance, Nintendo DS and other hardware
 
-The DS and DS Lite run the hack in GBA mode from a Slot-2 flashcart. The hack keeps the original cartridge header, so the BIOS boot check passes and loaders still recognize the game and its save type. Its code doesn't depend on emulator behavior: it clears its variables before use and returns from functions in a way that also works on the ARM9, which loaders such as GBARunner2 use.
+A GBA runs the hack from a flashcart. The DS and DS Lite run the hack in GBA mode from a Slot-2 flashcart. They run it like a GBA does. The hack keeps the original cartridge header, so the BIOS boot check passes and loaders still recognize the game and its save type. Its code doesn't depend on emulator behavior: it clears its variables before use and returns from functions in a way that also works on the ARM9, which loaders such as GBARunner2 use.
 
 Things to know:
+- On the GBA, link cable battles need the same version of the hack on both sides to be safe.
 - The patched ROM is about 8.6 MB (0x8A0000 bytes), larger than the original 8 MB. It needs a flashcart with more than 8 MB of game memory.
 - The DS has no link cable port, so battles over the link cable don't work there. This is also true for the original game.
 - The DSi and 3DS have no Slot-2.
 
-This is based on checking the ROM and code; reports from tests on real hardware are welcome.
+This is based on checking the ROM and running its text routines in a CPU emulator with random RAM contents; reports from tests on real hardware are welcome.
 
 ## Glitch triage (translation-related)
 

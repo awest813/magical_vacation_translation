@@ -15,5 +15,6 @@ Additional utilities:
 - `tools/view/` — in-browser ROM viewer
 - `tools/diff/` — binary diff viewer
 - `tools/export_text.js` — run locally (`node tools/export_text.js`, or `make text`) to regenerate every `text/*.bin` from the JSON files; `--check` only verifies them
+- `tools/update_patch.py` — update the text inside `mv.bps` without a ROM (`make patch`); `--check` only verifies it
 - `tools/check_rom.py` — check the header, size and relocated text of a built ROM (`make check_rom`)
 - `tools/analyze_text.py` — run locally (`python3 tools/analyze_text.py`) to validate JSON and binary sizes before building

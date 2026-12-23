@@ -1,4 +1,4 @@
-.PHONY: all clean check check_rom test text
+.PHONY: all clean check check_rom patch test text
 
 all: check
 	rm -f hacked.gba hacked.ups
@@ -40,6 +40,10 @@ all: check
 text:
 	node tools/export_text.js
 
+# Update the text inside mv.bps from text/*.bin (no ROM needed).
+patch: text
+	python3 tools/update_patch.py
+
 check:
 	python3 tools/analyze_text.py
 
@@ -52,6 +56,7 @@ test:
 	node tests/test_parse_fixes.js
 	node tools/export_text.js --check
 	python3 tests/test_check_rom.py
+	python3 tests/test_update_patch.py
 
 clean:
 	rm -f hacked.gba hacked.ups tmp.S
