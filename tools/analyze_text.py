@@ -82,6 +82,24 @@ def load_glossary_names():
     with open(GLOSSARY_JS, "r", encoding="utf-8") as f:
         return set(re.findall(r'^\s*"([^"]+)"\s*:', f.read(), re.MULTILINE))
 
+def find_dropped_newline(english):
+    """Finds a bare newline that glues two words together.
+
+    The exporter ignores newlines, so "one\\ntwo" is shown as "onetwo".
+    Next to control codes, choices and spacing this is harmless.
+    """
+    for match in re.finditer(r"\n(?=\S)", english):
+        before = re.sub(r"(\$(red|blue|black)\$)+$", "", english[:match.start()])
+        after = english[match.end():]
+        if not before or before[-1].isspace() or before.endswith(("$n$", "$N$", "$space$", "$align$")):
+            continue
+        if re.search(r"\\[0-9a-fA-F]{2}$", before) and not after.startswith("@"):
+            continue
+        if after.startswith(("\\", "$space$", "$choice$", "$end_choice$", "$N$", "$align$")):
+            continue
+        return english[max(0, match.start() - 15):match.end() + 15]
+    return None
+
 def check_english(english, macros):
     """Returns a list of problems that would garble the text in the game."""
     problems = []
@@ -95,6 +113,10 @@ def check_english(english, macros):
         for name in MACRO_REGEX.findall(english):
             if name not in macros:
                 problems.append(f"Unknown macro ${name}$")
+
+    dropped = find_dropped_newline(english)
+    if dropped:
+        problems.append(f"Newline is not exported, use $n$ or a space: {dropped!r}")
 
     # The fonts only cover ASCII.
     plain = CONTROL_CODE_REGEX.sub("", MACRO_REGEX.sub("", english))

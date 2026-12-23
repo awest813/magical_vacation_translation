@@ -7,6 +7,18 @@ var charWidths = {};
 6,6,4,5,4,6,5,7,5,5,4,7,7,7,7,7].forEach(function(w, idx) {
   charWidths[String.fromCharCode(0x20 + idx)] = w;
 });
+// Glyph widths of the font the game actually uses (text_rendering/fonts/vwf_widths.bin).
+// The game advances by the glyph width + 1. charWidths above is only an estimate,
+// but the line breaks of the whole script are tuned to it.
+var fontWidths = {};
+[4,4,6,0,0,7,7,3,4,4,6,6,3,6,3,5,
+6,4,6,6,6,6,6,6,6,6,3,3,0,6,0,6,
+8,6,6,6,6,6,6,6,6,2,5,6,6,8,6,7,
+6,7,6,6,6,6,6,8,6,6,6,6,0,6,0,0,
+0,5,5,5,5,5,5,5,5,2,4,5,3,6,5,5,
+5,5,5,5,5,5,6,8,6,5,5,8,8,0,7,8].forEach(function(w, idx) {
+  fontWidths[String.fromCharCode(0x20 + idx)] = w;
+});
 var itemWidths = [30,69,73,90,92,60,45,74,76,95,50,72,55,55,91,74,98,50,49,80,
                   67,58,59,61,77,63,52,50,66,53,72,81,63,72,56,61,62,69,72,75,
                   76,68,80,71,64,79,63,64,69,68,67,51,47,49,36,76,48,51,84,62,
@@ -55,8 +67,11 @@ function substituteMacros(english) {
 function insertLineBreaks(line, newlineInsert) {
   var words = line.split(" ");
   var widths = [];
+  var pixels = []; // widths on screen
   words.forEach(function (w) {
     var width = 0;
+    var glyphs = 0; // estimated width of the plain characters
+    var glyphPixels = 0;
     for (var ii = 0; ii < w.length; ii++) {
       if (w[ii] == "\\") {
         // Player control code, assume max width of 6 * 9 = 54
@@ -81,20 +96,28 @@ function insertLineBreaks(line, newlineInsert) {
       }
       if (w[ii] == "|" || w[ii] == "`") continue;
       width += (charWidths[w[ii]] || 0) + 1; // + 1 for space
+      glyphs += (charWidths[w[ii]] || 0) + 1;
+      if (fontWidths[w[ii]] !== undefined) glyphPixels += fontWidths[w[ii]] + 1;
     }
     widths.push(width);
+    pixels.push(width - glyphs + glyphPixels);
   });
 
   var width = 0;
   var MAXWIDTH = 160;
+  // The dialogue box fits 184 pixels, of which the indentation takes 8.
+  var linePixels = 0;
+  var MAXPIXELS = 176;
   var line = "";
   for (var jj = 0; jj < words.length; jj++) {
-    if (width + widths[jj] > MAXWIDTH) {
+    if (width + widths[jj] > MAXWIDTH || linePixels + pixels[jj] > MAXPIXELS) {
       line += newlineInsert + words[jj];
       width = widths[jj];
+      linePixels = pixels[jj] + fontWidths[" "] + 1;
     } else {
       line += " " + words[jj];
       width += widths[jj] + 0x4; // +4 for space
+      linePixels += pixels[jj] + fontWidths[" "] + 1;
     }
   }
   return line.trim();

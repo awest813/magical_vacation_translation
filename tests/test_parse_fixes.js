@@ -54,6 +54,31 @@ function testInsertLineBreaksFix() {
   console.log("testInsertLineBreaksFix passed!");
 }
 
+function testInsertLineBreaksFitsBox() {
+  console.log("Running testInsertLineBreaksFitsBox...");
+
+  // Narrow glyphs like "'" and "i" are wider in the real font than estimated.
+  // No line may exceed the 176 pixels next to the portrait.
+  const pixels = (s) => [...s].reduce((sum, c) => sum + fontWidths[c] + 1, 0);
+  const text = "it's 'ill' if I'll fill it, ".repeat(12).trim();
+  insertLineBreaks(text, "\n").split("\n").forEach((line) => {
+    assert.ok(pixels(line) <= 176, `Line is ${pixels(line)} pixels wide: ${line}`);
+  });
+
+  console.log("testInsertLineBreaksFitsBox passed!");
+}
+
+function testFontWidthsMatchFont() {
+  console.log("Running testFontWidthsMatchFont...");
+
+  const font = fs.readFileSync(path.join(__dirname, '../text_rendering/fonts/vwf_widths.bin'));
+  Object.keys(fontWidths).forEach((c) => {
+    assert.strictEqual(fontWidths[c], font[c.charCodeAt(0)], `Width of '${c}'`);
+  });
+
+  console.log("testFontWidthsMatchFont passed!");
+}
+
 function testSubstituteMacrosFix() {
   console.log("Running testSubstituteMacrosFix...");
 
@@ -85,6 +110,8 @@ function testSubstituteMacrosFix() {
 
 try {
   testInsertLineBreaksFix();
+  testInsertLineBreaksFitsBox();
+  testFontWidthsMatchFont();
   testSubstituteMacrosFix();
   console.log("All fix verification tests passed!");
 } catch (err) {

@@ -37,6 +37,8 @@
 
 ## Control codes
 
+- Use `$n$` for a line break. A bare newline in the JSON is only for readability and is not exported, so `one⏎two` shows up as "onetwo" in the game. `make check` reports these.
+- Dialogue starts with the speaker's name, then `$n$`, then `@`.
 - `\85\00たち` — Currently translating as "\85\00 and the others". Consider dropping "and the others".
 
 ## Water People dialogue
