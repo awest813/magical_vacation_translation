@@ -1,4 +1,4 @@
-.PHONY: all clean check test text
+.PHONY: all clean check check_rom test text
 
 all: check
 	rm -f hacked.gba hacked.ups
@@ -34,6 +34,8 @@ all: check
 	bin/armips.exe text_positioning/battle_text/battle_text.S
 	bin/armips.exe misc/name_select.S
 
+	python3 tools/check_rom.py
+
 # Regenerate text/*.bin from text/_*.json.
 text:
 	node tools/export_text.js
@@ -41,10 +43,15 @@ text:
 check:
 	python3 tools/analyze_text.py
 
+# Check that an already built hacked.gba can boot on real hardware.
+check_rom:
+	python3 tools/check_rom.py
+
 test:
 	node tests/test_parse.js
 	node tests/test_parse_fixes.js
 	node tools/export_text.js --check
+	python3 tests/test_check_rom.py
 
 clean:
 	rm -f hacked.gba hacked.ups tmp.S

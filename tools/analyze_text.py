@@ -175,12 +175,17 @@ def check_other_files():
         print(f"Error: {TEXT_S} not found.")
         return 1
 
+    # cutscene.bin is placed at 0x08810400 (text/text.S). The code at 0x08815000
+    # (text_rendering/control_characters/control_characters.S) comes after it.
+    limits["cutscene"] = 0x08815000 - 0x08810400
+
     # Map internal names to filenames
     # SIZE_MENU_TEXT -> text.bin
     # SIZE_MENU_EXPLANATIONS -> explanations.bin
     # etc.
 
     mapping = {
+        "cutscene": "cutscene.bin",
         "menu_text": "text.bin",
         "menu_explanations": "explanations.bin",
         "menu_magic_notebook": "magic_notebook.bin",

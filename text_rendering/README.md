@@ -8,11 +8,11 @@ vwf_script: This hacks the tile-based text rendering routine used for the
             script to render a variable width font.
 
 RAM used:
-0x203FFF0 [byte] = shift variable for vwf_script
-0x203FFF1 [byte] = shift variable for vwf_sprite
-0x203FFF2 [byte] = index into which font set we're using
-0x203FFF4 [word] = variables for vwf_menu (it's messy)
-0x203FFF8 [word] = reserved space for vwf_menu (it's complicated)
+0x203FFF0 [byte] = shift variable shared by vwf_script, vwf_menu and battle text
+
+Real hardware doesn't guarantee that RAM is zeroed at startup, so a variable has
+to be initialized before its first use. FN_RAM_CLEAR and the newline routine
+reset the shift variable.
 
 
 -----------------------------------------------------
