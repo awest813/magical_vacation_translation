@@ -51452,7 +51452,7 @@
   },
   {
     "Japanese": "\\8b\\18\\86\\e(Pistachio)<br>「素直な好青年っぴ。",
-    "English": "\\86\\03$n$\n@He's a fine young man.",
+    "English": "\\86\\0e$n$\n@He's a fine young man.",
     "Comments": "",
     "u8": [
       139,
@@ -59142,7 +59142,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「ありがとう、トルティーヤ。",
-    "English": "\\86\\0e$n$\n@Thanks, Tortilla.",
+    "English": "\\86\\03$n$\n@Thanks, Tortilla.",
     "Comments": "",
     "u8": [
       139,
@@ -60503,7 +60503,7 @@
   },
   {
     "Japanese": "\\8b\\12\\86\\8(Lemon)<br>「ダメじゃん。<br>\\82[space]\\86\\7(Peche)、\\86\\2(Kirsche)、<br>[space]彼女を魔バスまで<br>[space]連れて行ってあげて。",
-    "English": "\\86\\08$n$\n@You're not fine.$n$\n|\\86\\07, |\\86\\06, can you take her back to the magic bus?",
+    "English": "\\86\\08$n$\n@You're not fine.$n$\n|\\86\\07, |\\86\\02, can you take her back to the magic bus?",
     "Comments": "",
     "u8": [
       139,
@@ -72165,7 +72165,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">火の精霊・トースト</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールトースト</span>を使うことで、\\82<br>[space]<span class=\"red\">火の精霊・トースト</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">トースト</span>を呼び出すと、<br>[space]火の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">トースト</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。<br>[space]<span class=\"red\">火の精霊・トースト</span>は、<br>[space]<span class=\"blue\">古の精霊・クロック</span>を<br>[space]ニガテにしています。<br>[space]<span class=\"blue\">クロック</span>が場に出ていると、<br>[space]その数のぶんだけ、威力が<br>[space]弱められてしまいます。<br>[space]場に<span class=\"blue\">クロック</span>が２体、<br>[space]<span class=\"red\">トースト</span>が４体出ている時、<br>[space]火の魔法を使うと<br>[space]<span class=\"blue\">クロック</span>２体と<span class=\"red\">トースト</span>２体が<br>[space]打ち消しあって消えて、\\82<br>[space]魔法の威力は、２体ぶん、<br>[space]すなわち４倍になります。<br>[space]また、<span class=\"red\">火の精霊・トースト</span>は<br>[space]<span class=\"blue\">風の精霊・エア</span>を<br>[space]打ち消す力を持っています。<br>[space]誰かが風の魔法を使用する時に、<br>[space]<span class=\"blue\">エア</span>の風の魔法倍化を<br>[space]打ち消して、消えます。",
-    "English": "If you become friends with the $red$fire spirit Toasty$black$, then during battle you can use $blue$Call Toasty$black$ to summon $red$Toasty$black$. If you summon $red$Toasty$black$, the power of fire magic is doubled. With two $red$Toasty's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Toasty$black$ is weak against the $blue$fire spirit Early$black$. When $blue$Early$black$ is present, it weakens fire moves. For example, if there are 2 $blue$Early's$black$ and 4 $red$Toasty's$black$, then when using fire magic, 2 of the $red$Toasty's$black$ will cancel out with 2 of the $blue$Early's$black$, so you will only see the effect of 2 $red$Toasty's$black$, or 4 times the magic power. Next, $red$Toasty$black$ has the power to negate the power of the $blue$wind spirit Gusty$black$. When someone tries to use wind magic, the effect of $blue$Gusty$black$ is cancelled out.",
+    "English": "If you become friends with the $red$fire spirit Toasty$black$, then during battle you can use $blue$Call Toasty$black$ to summon $red$Toasty$black$. If you summon $red$Toasty$black$, the power of fire magic is doubled. With two $red$Toasty's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Toasty$black$ is weak against the $blue$ancient spirit Early$black$. When $blue$Early$black$ is present, it weakens fire moves. For example, if there are 2 $blue$Early's$black$ and 4 $red$Toasty's$black$, then when using fire magic, 2 of the $red$Toasty's$black$ will cancel out with 2 of the $blue$Early's$black$, so you will only see the effect of 2 $red$Toasty's$black$, or 4 times the magic power. Next, $red$Toasty$black$ has the power to negate the power of the $blue$wind spirit Gusty$black$. When someone tries to use wind magic, the effect of $blue$Gusty$black$ is cancelled out.",
     "Comments": "",
     "u8": [
       0,
@@ -72973,7 +72973,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">風の精霊・エア</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールエア</span>を使うことで、\\82<br>[space]<span class=\"red\">風の精霊・エア</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">エア</span>を呼び出すと、<br>[space]風の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">エア</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。<br>[space]<span class=\"red\">風の精霊・エア</span>は、<br>[space]<span class=\"blue\">火の精霊・トースト</span>を<br>[space]苦手にしています。<br>[space]<span class=\"blue\">トースト</span>が場に出ていると、<br>[space]その数のぶんだけ、威力が<br>[space]弱められてしまいます。<br>[space]場に<span class=\"blue\">トースト</span>が２体、<br>[space]<span class=\"red\">エア</span>が４体出ている時、<br>[space]風の魔法を使うと<br>[space]<span class=\"blue\">トースト</span>２体と<span class=\"red\">エア</span>２体が<br>[space]打ち消しあって消えて、\\82<br>[space]魔法の威力は、２体ぶん、<br>[space]すなわち４倍になります。<br>[space]また、<span class=\"red\">風の精霊・エア</span>は<br>[space]<span class=\"blue\">毒の精霊・ブー</span>を<br>[space]打ち消す力を持っています。<br>[space]誰かが毒の魔法を使用する時に、<br>[space]<span class=\"blue\">ブー</span>の毒の魔法倍化を<br>[space]打ち消して、消えます。",
-    "English": "If you become friends with the $red$wind spirit Gusty$black$, then during battle you can use $blue$Call Gusty$black$ to summon $red$Gusty$black$. If you summon $red$Gusty$black$, the power of wind magic is doubled. With two $red$Gusty's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Gusty$black$ is weak against the $blue$wind spirit Toasty$black$. When $blue$Toasty$black$ is present, it weakens wind moves. For example, if there are 2 $blue$Toasty's$black$ and 4 $red$Gusty's$black$, then when using wind magic, 2 of the $red$Gusty's$black$ will cancel out with 2 of the $blue$Toasty's$black$, so you will only see the effect of 2 $red$Gusty's$black$, or 4 times the magic power. Next, $red$Gusty$black$ has the power to negate the power of the $blue$poison spirit Gloomy$black$. When someone tries to use poison magic, the effect of $blue$Gloomy$black$ is cancelled out.",
+    "English": "If you become friends with the $red$wind spirit Gusty$black$, then during battle you can use $blue$Call Gusty$black$ to summon $red$Gusty$black$. If you summon $red$Gusty$black$, the power of wind magic is doubled. With two $red$Gusty's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Gusty$black$ is weak against the $blue$fire spirit Toasty$black$. When $blue$Toasty$black$ is present, it weakens wind moves. For example, if there are 2 $blue$Toasty's$black$ and 4 $red$Gusty's$black$, then when using wind magic, 2 of the $red$Gusty's$black$ will cancel out with 2 of the $blue$Toasty's$black$, so you will only see the effect of 2 $red$Gusty's$black$, or 4 times the magic power. Next, $red$Gusty$black$ has the power to negate the power of the $blue$poison spirit Gloomy$black$. When someone tries to use poison magic, the effect of $blue$Gloomy$black$ is cancelled out.",
     "Comments": "",
     "u8": [
       0,
@@ -73743,7 +73743,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">毒の精霊・ブー</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールブー</span>を使うことで、\\82<br>[space]<span class=\"red\">毒の精霊・ブー</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">ブー</span>を呼び出すと、<br>[space]毒の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">ブー</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。<br>[space]<span class=\"red\">毒の精霊・ブー</span>は、<br>[space]<span class=\"blue\">風の精霊・エア</span>を<br>[space]苦手にしています。<br>[space]<span class=\"blue\">エア</span>が場に出ていると、<br>[space]その数のぶんだけ、威力が<br>[space]弱められてしまいます。<br>[space]場に<span class=\"blue\">エア</span>が２体、<br>[space]<span class=\"red\">ブー</span>が４体出ている時、<br>[space]毒の魔法を使うと<br>[space]<span class=\"blue\">エア</span>２体と<span class=\"red\">ブー</span>２体が<br>[space]打ち消しあって消えて、\\82<br>[space]魔法の威力は、２体ぶん、<br>[space]すなわち４倍になります。<br>[space]また、<span class=\"red\">毒の精霊・ブー</span>は<br>[space]<span class=\"blue\">美の精霊・パウダー</span>を<br>[space]打ち消す力を持っています。<br>[space]誰かが美の魔法を使用する時に、<br>[space]<span class=\"blue\">パウダー</span>の美の魔法倍化を<br>[space]打ち消して、消えます。",
-    "English": "If you become friends with the $red$poison spirit Gloomy$black$, then during battle you can use $blue$Call Gloomy$black$ to summon $red$Gloomy$black$. If you summon $red$Gloomy$black$, the power of poison magic is doubled. With two $red$Gloomy's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Gloomy$black$ is weak against the $blue$poison spirit Gusty$black$. When $blue$Gusty$black$ is present, it weakens poison moves. For example, if there are 2 $blue$Gusty's$black$ and 4 $red$Gloomy's$black$, then when using poison magic, 2 of the $red$Gloomy's$black$ will cancel out with 2 of the $blue$Gusty's$black$, so you will only see the effect of 2 $red$Gloomy's$black$, or 4 times the magic power. Next, $red$Gloomy$black$ has the power to negate the power of the $blue$beauty spirit Pretty$black$. When someone tries to use beauty magic, the effect of $blue$Pretty$black$ is cancelled out.",
+    "English": "If you become friends with the $red$poison spirit Gloomy$black$, then during battle you can use $blue$Call Gloomy$black$ to summon $red$Gloomy$black$. If you summon $red$Gloomy$black$, the power of poison magic is doubled. With two $red$Gloomy's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Gloomy$black$ is weak against the $blue$wind spirit Gusty$black$. When $blue$Gusty$black$ is present, it weakens poison moves. For example, if there are 2 $blue$Gusty's$black$ and 4 $red$Gloomy's$black$, then when using poison magic, 2 of the $red$Gloomy's$black$ will cancel out with 2 of the $blue$Gusty's$black$, so you will only see the effect of 2 $red$Gloomy's$black$, or 4 times the magic power. Next, $red$Gloomy$black$ has the power to negate the power of the $blue$beauty spirit Pretty$black$. When someone tries to use beauty magic, the effect of $blue$Pretty$black$ is cancelled out.",
     "Comments": "",
     "u8": [
       0,
@@ -74505,7 +74505,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">美の精霊・パウダー</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールパウダー</span>を使うことで、\\82<br>[space]<span class=\"red\">美の精霊・パウダー</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">パウダー</span>を呼び出すと、<br>[space]美の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">パウダー</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。<br>[space]<span class=\"red\">美の精霊・パウダー</span>は、<br>[space]<span class=\"blue\">毒の精霊・ブー</span>を<br>[space]苦手にしています。<br>[space]<span class=\"blue\">ブー</span>が場に出ていると、<br>[space]その数のぶんだけ、威力が<br>[space]弱められてしまいます。<br>[space]場に<span class=\"blue\">ブー</span>が２体、<br>[space]<span class=\"red\">パウダー</span>が４体出ている時、<br>[space]美の魔法を使うと<br>[space]<span class=\"blue\">ブー</span>２体と<span class=\"red\">パウダー</span>２体が<br>[space]打ち消しあって消えて、\\82<br>[space]魔法の威力は、２体ぶん、<br>[space]すなわち４倍になります。<br>[space]また、<span class=\"red\">美の精霊・パウダー</span>は<br>[space]<span class=\"blue\">刃の精霊・スラッシュ</span>を<br>[space]打ち消す力を持っています。<br>[space]誰かが刃の魔法を使用する時に、<br>[space]<span class=\"blue\">スラッシュ</span>の刃の魔法倍化を<br>[space]打ち消して、消えます。",
-    "English": "If you become friends with the $red$beauty spirit Pretty$black$, then during battle you can use $blue$Call Pretty$black$ to summon $red$Pretty$black$. If you summon $red$Pretty$black$, the power of beauty magic is doubled. With two $red$Pretty's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Pretty$black$ is weak against the $blue$beauty spirit Gloomy$black$. When $blue$Gloomy$black$ is present, it weakens beauty moves. For example, if there are 2 $blue$Gloomy's$black$ and 4 $red$Pretty's$black$, then when using beauty magic, 2 of the $red$Pretty's$black$ will cancel out with 2 of the $blue$Gloomy's$black$, so you will only see the effect of 2 $red$Pretty's$black$, or 4 times the magic power. Next, $red$Pretty$black$ has the power to negate the power of the $blue$blade spirit Edgy$black$. When someone tries to use blade magic, the effect of $blue$Edgy$black$ is cancelled out.",
+    "English": "If you become friends with the $red$beauty spirit Pretty$black$, then during battle you can use $blue$Call Pretty$black$ to summon $red$Pretty$black$. If you summon $red$Pretty$black$, the power of beauty magic is doubled. With two $red$Pretty's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Pretty$black$ is weak against the $blue$poison spirit Gloomy$black$. When $blue$Gloomy$black$ is present, it weakens beauty moves. For example, if there are 2 $blue$Gloomy's$black$ and 4 $red$Pretty's$black$, then when using beauty magic, 2 of the $red$Pretty's$black$ will cancel out with 2 of the $blue$Gloomy's$black$, so you will only see the effect of 2 $red$Pretty's$black$, or 4 times the magic power. Next, $red$Pretty$black$ has the power to negate the power of the $blue$blade spirit Edgy$black$. When someone tries to use blade magic, the effect of $blue$Edgy$black$ is cancelled out.",
     "Comments": "",
     "u8": [
       0,
@@ -75307,7 +75307,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">刃の精霊・スラッシュ</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールスラッシュ</span>を使うことで、\\82<br>[space]<span class=\"red\">刃の精霊・スラッシュ</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">スラッシュ</span>を呼び出すと、<br>[space]刃の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">スラッシュ</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。<br>[space]<span class=\"red\">刃の精霊・スラッシュ</span>は、<br>[space]<span class=\"blue\">美の精霊・パウダー</span>を<br>[space]苦手にしています。<br>[space]<span class=\"blue\">パウダー</span>が場に出ていると、<br>[space]その数のぶんだけ、威力が<br>[space]弱められてしまいます。<br>[space]場に<span class=\"blue\">パウダー</span>が２体、<br>[space]<span class=\"red\">スラッシュ</span>が４体出ている時、<br>[space]刃の魔法を使うと<br>[space]<span class=\"blue\">パウダー</span>２体と<span class=\"red\">スラッシュ</span>２体が<br>[space]打ち消しあって消えて、\\82<br>[space]魔法の威力は、２体ぶん、<br>[space]すなわち４倍になります。<br>[space]また、<span class=\"red\">刃の精霊・スラッシュ</span>は<br>[space]<span class=\"blue\">音の精霊・ハミング</span>を<br>[space]打ち消す力を持っています。<br>[space]誰かが音の魔法を使用する時に、<br>[space]<span class=\"blue\">ハミング</span>の音の魔法倍化を<br>[space]打ち消して、消えます。",
-    "English": "If you become friends with the $red$blade spirit Edgy$black$, then during battle you can use $blue$Call Edgy$black$ to summon $red$Edgy$black$. If you summon $red$Edgy$black$, the power of blade magic is doubled. With two $red$Edgy's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Edgy$black$ is weak against the $blue$blade spirit Pretty$black$. When $blue$Pretty$black$ is present, it weakens blade moves. For example, if there are 2 $blue$Pretty's$black$ and 4 $red$Edgy's$black$, then when using blade magic, 2 of the $red$Edgy's$black$ will cancel out with 2 of the $blue$Pretty's$black$, so you will only see the effect of 2 $red$Edgy's$black$, or 4 times the magic power. Next, $red$Edgy$black$ has the power to negate the power of the $blue$sound spirit Catchy$black$. When someone tries to use sound magic, the effect of $blue$Catchy$black$ is cancelled out.",
+    "English": "If you become friends with the $red$blade spirit Edgy$black$, then during battle you can use $blue$Call Edgy$black$ to summon $red$Edgy$black$. If you summon $red$Edgy$black$, the power of blade magic is doubled. With two $red$Edgy's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Edgy$black$ is weak against the $blue$beauty spirit Pretty$black$. When $blue$Pretty$black$ is present, it weakens blade moves. For example, if there are 2 $blue$Pretty's$black$ and 4 $red$Edgy's$black$, then when using blade magic, 2 of the $red$Edgy's$black$ will cancel out with 2 of the $blue$Pretty's$black$, so you will only see the effect of 2 $red$Edgy's$black$, or 4 times the magic power. Next, $red$Edgy$black$ has the power to negate the power of the $blue$sound spirit Catchy$black$. When someone tries to use sound magic, the effect of $blue$Catchy$black$ is cancelled out.",
     "Comments": "",
     "u8": [
       0,
@@ -76139,7 +76139,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">音の精霊・ハミング</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールハミング</span>を使うことで、\\82<br>[space]<span class=\"red\">音の精霊・ハミング</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">ハミング</span>を呼び出すと、<br>[space]音の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">ハミング</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。<br>[space]<span class=\"red\">音の精霊・ハミング</span>は、<br>[space]<span class=\"blue\">刃の精霊・スラッシュ</span>を<br>[space]苦手にしています。<br>[space]<span class=\"blue\">スラッシュ</span>が場に出ていると、<br>[space]その数のぶんだけ、威力が<br>[space]弱められてしまいます。<br>[space]場に<span class=\"blue\">スラッシュ</span>が２体、<br>[space]<span class=\"red\">ハミング</span>が４体出ている時、<br>[space]音の魔法を使うと<br>[space]<span class=\"blue\">スラッシュ</span>２体と<span class=\"red\">ハミング</span>２体が<br>[space]打ち消しあって消えて、\\82<br>[space]魔法の威力は、２体ぶん、<br>[space]すなわち４倍になります。<br>[space]また、<span class=\"red\">音の精霊・ハミング</span>は<br>[space]<span class=\"blue\">石の精霊・フリント</span>を<br>[space]打ち消す力を持っています。<br>[space]誰かが石の魔法を使用する時に、<br>[space]<span class=\"blue\">フリント</span>の石の魔法倍化を<br>[space]打ち消して、消えます。",
-    "English": "If you become friends with the $red$sound spirit Catchy$black$, then during battle you can use $blue$Call Catchy$black$ to summon $red$Catchy$black$. If you summon $red$Catchy$black$, the power of sound magic is doubled. With two $red$Catchy's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Catchy$black$ is weak against the $blue$sound spirit Edgy$black$. When $blue$Edgy$black$ is present, it weakens sound moves. For example, if there are 2 $blue$Edgy's$black$ and 4 $red$Catchy's$black$, then when using sound magic, 2 of the $red$Catchy's$black$ will cancel out with 2 of the $blue$Edgy's$black$, so you will only see the effect of 2 $red$Catchy's$black$, or 4 times the magic power. Next, $red$Catchy$black$ has the power to negate the power of the $blue$stone spirit Rocky$black$. When someone tries to use stone magic, the effect of $blue$Rocky$black$ is cancelled out.",
+    "English": "If you become friends with the $red$sound spirit Catchy$black$, then during battle you can use $blue$Call Catchy$black$ to summon $red$Catchy$black$. If you summon $red$Catchy$black$, the power of sound magic is doubled. With two $red$Catchy's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Catchy$black$ is weak against the $blue$blade spirit Edgy$black$. When $blue$Edgy$black$ is present, it weakens sound moves. For example, if there are 2 $blue$Edgy's$black$ and 4 $red$Catchy's$black$, then when using sound magic, 2 of the $red$Catchy's$black$ will cancel out with 2 of the $blue$Edgy's$black$, so you will only see the effect of 2 $red$Catchy's$black$, or 4 times the magic power. Next, $red$Catchy$black$ has the power to negate the power of the $blue$stone spirit Rocky$black$. When someone tries to use stone magic, the effect of $blue$Rocky$black$ is cancelled out.",
     "Comments": "",
     "u8": [
       0,
@@ -76961,7 +76961,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">石の精霊・フリント</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールフリント</span>を使うことで、\\82<br>[space]<span class=\"red\">石の精霊・フリント</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">フリント</span>を呼び出すと、<br>[space]石の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">フリント</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。<br>[space]<span class=\"red\">石の精霊・フリント</span>は、<br>[space]<span class=\"blue\">音の精霊・ハミング</span>を<br>[space]苦手にしています。<br>[space]<span class=\"blue\">ハミング</span>が場に出ていると、<br>[space]その数のぶんだけ、威力が<br>[space]弱められてしまいます。<br>[space]場に<span class=\"blue\">ハミング</span>が２体、<br>[space]<span class=\"red\">フリント</span>が４体出ている時、<br>[space]石の魔法を使うと<br>[space]<span class=\"blue\">ハミング</span>２体と<span class=\"red\">フリント</span>２体が<br>[space]打ち消しあって消えて、\\82<br>[space]魔法の威力は、２体ぶん、<br>[space]すなわち４倍になります。<br>[space]また、<span class=\"red\">石の精霊・フリント</span>は<br>[space]<span class=\"blue\">虫の精霊・バズ</span>を<br>[space]打ち消す力を持っています。<br>[space]誰かが虫の魔法を使用する時に、<br>[space]<span class=\"blue\">バズ</span>の虫の魔法倍化を<br>[space]打ち消して、消えます。",
-    "English": "If you become friends with the $red$stone spirit Rocky$black$, then during battle you can use $blue$Call Rocky$black$ to summon $red$Rocky$black$. If you summon $red$Rocky$black$, the power of stone magic is doubled. With two $red$Rocky's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Rocky$black$ is weak against the $blue$stone spirit Catchy$black$. When $blue$Catchy$black$ is present, it weakens stone moves. For example, if there are 2 $blue$Catchy's$black$ and 4 $red$Rocky's$black$, then when using stone magic, 2 of the $red$Rocky's$black$ will cancel out with 2 of the $blue$Catchy's$black$, so you will only see the effect of 2 $red$Rocky's$black$, or 4 times the magic power. Next, $red$Rocky$black$ has the power to negate the power of the $blue$bug spirit Ansty$black$. When someone tries to use bug magic, the effect of $blue$Ansty$black$ is cancelled out.",
+    "English": "If you become friends with the $red$stone spirit Rocky$black$, then during battle you can use $blue$Call Rocky$black$ to summon $red$Rocky$black$. If you summon $red$Rocky$black$, the power of stone magic is doubled. With two $red$Rocky's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Rocky$black$ is weak against the $blue$sound spirit Catchy$black$. When $blue$Catchy$black$ is present, it weakens stone moves. For example, if there are 2 $blue$Catchy's$black$ and 4 $red$Rocky's$black$, then when using stone magic, 2 of the $red$Rocky's$black$ will cancel out with 2 of the $blue$Catchy's$black$, so you will only see the effect of 2 $red$Rocky's$black$, or 4 times the magic power. Next, $red$Rocky$black$ has the power to negate the power of the $blue$bug spirit Antsy$black$. When someone tries to use bug magic, the effect of $blue$Antsy$black$ is cancelled out.",
     "Comments": "",
     "u8": [
       0,
@@ -77767,7 +77767,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">虫の精霊・バズ</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールバズ</span>を使うことで、\\82<br>[space]<span class=\"red\">虫の精霊・バズ</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">バズ</span>を呼び出すと、<br>[space]虫の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">バズ</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。<br>[space]<span class=\"red\">虫の精霊・バズ</span>は、<br>[space]<span class=\"blue\">石の精霊・フリント</span>を<br>[space]苦手にしています。<br>[space]<span class=\"blue\">フリント</span>が場に出ていると、<br>[space]その数のぶんだけ、威力が<br>[space]弱められてしまいます。<br>[space]場に<span class=\"blue\">フリント</span>が２体、<br>[space]<span class=\"red\">バズ</span>が４体出ている時、<br>[space]虫の魔法を使うと<br>[space]<span class=\"blue\">フリント</span>２体と<span class=\"red\">バズ</span>２体が<br>[space]打ち消しあって消えて、\\82<br>[space]魔法の威力は、２体ぶん、<br>[space]すなわち４倍になります。<br>[space]また、<span class=\"red\">虫の精霊・バズ</span>は<br>[space]<span class=\"blue\">木の精霊・スティック</span>を<br>[space]打ち消す力を持っています。<br>[space]誰かが木の魔法を使用する時に、<br>[space]<span class=\"blue\">スティック</span>の木の魔法倍化を<br>[space]打ち消して、消えます。",
-    "English": "If you become friends with the $red$bug spirit Ansty$black$, then during battle you can use $blue$Call Ansty$black$ to summon $red$Ansty$black$. If you summon $red$Ansty$black$, the power of bug magic is doubled. With two $red$Ansty's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Ansty$black$ is weak against the $blue$bug spirit Rocky$black$. When $blue$Rocky$black$ is present, it weakens bug moves. For example, if there are 2 $blue$Rocky's$black$ and 4 $red$Ansty's$black$, then when using bug magic, 2 of the $red$Ansty's$black$ will cancel out with 2 of the $blue$Rocky's$black$, so you will only see the effect of 2 $red$Ansty's$black$, or 4 times the magic power. Next, $red$Ansty$black$ has the power to negate the power of the $blue$wood spirit Sticky$black$. When someone tries to use wood magic, the effect of $blue$Sticky$black$ is cancelled out.",
+    "English": "If you become friends with the $red$bug spirit Antsy$black$, then during battle you can use $blue$Call Antsy$black$ to summon $red$Antsy$black$. If you summon $red$Antsy$black$, the power of bug magic is doubled. With two $red$Antsy's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Antsy$black$ is weak against the $blue$stone spirit Rocky$black$. When $blue$Rocky$black$ is present, it weakens bug moves. For example, if there are 2 $blue$Rocky's$black$ and 4 $red$Antsy's$black$, then when using bug magic, 2 of the $red$Antsy's$black$ will cancel out with 2 of the $blue$Rocky's$black$, so you will only see the effect of 2 $red$Antsy's$black$, or 4 times the magic power. Next, $red$Antsy$black$ has the power to negate the power of the $blue$wood spirit Sticky$black$. When someone tries to use wood magic, the effect of $blue$Sticky$black$ is cancelled out.",
     "Comments": "",
     "u8": [
       0,
@@ -78549,7 +78549,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">木の精霊・スティック</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールスティック</span>を使うことで、\\82<br>[space]<span class=\"red\">木の精霊・スティック</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">スティック</span>を呼び出すと、<br>[space]木の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">スティック</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。<br>[space]<span class=\"red\">木の精霊・スティック</span>は、<br>[space]<span class=\"blue\">虫の精霊・バズ</span>を<br>[space]苦手にしています。<br>[space]<span class=\"blue\">バズ</span>が場に出ていると、<br>[space]その数のぶんだけ、威力が<br>[space]弱められてしまいます。<br>[space]場に<span class=\"blue\">バズ</span>が２体、<br>[space]<span class=\"red\">スティック</span>が４体出ている時、<br>[space]木の魔法を使うと<br>[space]<span class=\"blue\">バズ</span>２体と<span class=\"red\">スティック</span>２体が<br>[space]打ち消しあって消えて、\\82<br>[space]魔法の威力は、２体ぶん、<br>[space]すなわち４倍になります。<br>[space]また、<span class=\"red\">木の精霊・スティック</span>は<br>[space]<span class=\"blue\">獣の精霊・ガル</span>を<br>[space]打ち消す力を持っています。<br>[space]誰かが獣の魔法を使用する時に、<br>[space]<span class=\"blue\">ガル</span>の獣の魔法倍化を<br>[space]打ち消して、消えます。",
-    "English": "If you become friends with the $red$wood spirit Sticky$black$, then during battle you can use $blue$Call Sticky$black$ to summon $red$Sticky$black$. If you summon $red$Sticky$black$, the power of wood magic is doubled. With two $red$Sticky's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Sticky$black$ is weak against the $blue$wood spirit Ansty$black$. When $blue$Ansty$black$ is present, it weakens wood moves. For example, if there are 2 $blue$Ansty's$black$ and 4 $red$Sticky's$black$, then when using wood magic, 2 of the $red$Sticky's$black$ will cancel out with 2 of the $blue$Ansty's$black$, so you will only see the effect of 2 $red$Sticky's$black$, or 4 times the magic power. Next, $red$Sticky$black$ has the power to negate the power of the $blue$beast spirit Furry$black$. When someone tries to use beast magic, the effect of $blue$Furry$black$ is cancelled out.",
+    "English": "If you become friends with the $red$wood spirit Sticky$black$, then during battle you can use $blue$Call Sticky$black$ to summon $red$Sticky$black$. If you summon $red$Sticky$black$, the power of wood magic is doubled. With two $red$Sticky's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Sticky$black$ is weak against the $blue$bug spirit Antsy$black$. When $blue$Antsy$black$ is present, it weakens wood moves. For example, if there are 2 $blue$Antsy's$black$ and 4 $red$Sticky's$black$, then when using wood magic, 2 of the $red$Sticky's$black$ will cancel out with 2 of the $blue$Antsy's$black$, so you will only see the effect of 2 $red$Sticky's$black$, or 4 times the magic power. Next, $red$Sticky$black$ has the power to negate the power of the $blue$beast spirit Furry$black$. When someone tries to use beast magic, the effect of $blue$Furry$black$ is cancelled out.",
     "Comments": "",
     "u8": [
       0,
@@ -79357,7 +79357,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">獣の精霊・ガル</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールガル</span>を使うことで、\\82<br>[space]<span class=\"red\">獣の精霊・ガル</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">ガル</span>を呼び出すと、<br>[space]獣の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">ガル</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。<br>[space]<span class=\"red\">獣の精霊・ガル</span>は、<br>[space]<span class=\"blue\">木の精霊・スティック</span>を<br>[space]苦手にしています。<br>[space]<span class=\"blue\">スティック</span>が場に出ていると、<br>[space]その数のぶんだけ、威力が<br>[space]弱められてしまいます。<br>[space]場に<span class=\"blue\">スティック</span>が２体、<br>[space]<span class=\"red\">ガル</span>が４体出ている時、<br>[space]獣の魔法を使うと<br>[space]<span class=\"blue\">スティック</span>２体と<span class=\"red\">ガル</span>２体が<br>[space]打ち消しあって消えて、\\82<br>[space]魔法の威力は、２体ぶん、<br>[space]すなわち４倍になります。<br>[space]また、<span class=\"red\">獣の精霊・ガル</span>は<br>[space]<span class=\"blue\">水の精霊・フロー</span>を<br>[space]打ち消す力を持っています。<br>[space]誰かが水の魔法を使用する時に、<br>[space]<span class=\"blue\">フロー</span>の水の魔法倍化を<br>[space]打ち消して、消えます。",
-    "English": "If you become friends with the $red$beast spirit Furry$black$, then during battle you can use $blue$Call Furry$black$ to summon $red$Furry$black$. If you summon $red$Furry$black$, the power of beast magic is doubled. With two $red$Furry's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Furry$black$ is weak against the $blue$beast spirit Sticky$black$. When $blue$Sticky$black$ is present, it weakens beast moves. For example, if there are 2 $blue$Sticky's$black$ and 4 $red$Furry's$black$, then when using beast magic, 2 of the $red$Furry's$black$ will cancel out with 2 of the $blue$Sticky's$black$, so you will only see the effect of 2 $red$Furry's$black$, or 4 times the magic power. Next, $red$Furry$black$ has the power to negate the power of the $blue$water spirit Rainy$black$. When someone tries to use water magic, the effect of $blue$Rainy$black$ is cancelled out.",
+    "English": "If you become friends with the $red$beast spirit Furry$black$, then during battle you can use $blue$Call Furry$black$ to summon $red$Furry$black$. If you summon $red$Furry$black$, the power of beast magic is doubled. With two $red$Furry's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Furry$black$ is weak against the $blue$wood spirit Sticky$black$. When $blue$Sticky$black$ is present, it weakens beast moves. For example, if there are 2 $blue$Sticky's$black$ and 4 $red$Furry's$black$, then when using beast magic, 2 of the $red$Furry's$black$ will cancel out with 2 of the $blue$Sticky's$black$, so you will only see the effect of 2 $red$Furry's$black$, or 4 times the magic power. Next, $red$Furry$black$ has the power to negate the power of the $blue$water spirit Rainy$black$. When someone tries to use water magic, the effect of $blue$Rainy$black$ is cancelled out.",
     "Comments": "",
     "u8": [
       0,
@@ -80139,7 +80139,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">水の精霊・フロー</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールフロー</span>を使うことで、\\82<br>[space]<span class=\"red\">水の精霊・フロー</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">フロー</span>を呼び出すと、<br>[space]水の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">フロー</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。<br>[space]<span class=\"red\">水の精霊・フロー</span>は、<br>[space]<span class=\"blue\">獣の精霊・ガル</span>を<br>[space]苦手にしています。<br>[space]<span class=\"blue\">ガル</span>が場に出ていると、<br>[space]その数のぶんだけ、威力が<br>[space]弱められてしまいます。<br>[space]場に<span class=\"blue\">ガル</span>が２体、<br>[space]<span class=\"red\">フロー</span>が４体出ている時、<br>[space]水の魔法を使うと<br>[space]<span class=\"blue\">ガル</span>２体と<span class=\"red\">フロー</span>２体が<br>[space]打ち消しあって消えて、\\82<br>[space]魔法の威力は、２体ぶん、<br>[space]すなわち４倍になります。<br>[space]また、<span class=\"red\">水の精霊・フロー</span>は<br>[space]<span class=\"blue\">雷の精霊・テスラ</span>を<br>[space]打ち消す力を持っています。<br>[space]誰かが雷の魔法を使用する時に、<br>[space]<span class=\"blue\">テスラ</span>の雷の魔法倍化を<br>[space]打ち消して、消えます。",
-    "English": "If you become friends with the $red$water spirit Rainy$black$, then during battle you can use $blue$Call Rainy$black$ to summon $red$Rainy$black$. If you summon $red$Rainy$black$, the power of water magic is doubled. With two $red$Rainy's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Rainy$black$ is weak against the $blue$water spirit Furry$black$. When $blue$Furry$black$ is present, it weakens water moves. For example, if there are 2 $blue$Furry's$black$ and 4 $red$Rainy's$black$, then when using water magic, 2 of the $red$Rainy's$black$ will cancel out with 2 of the $blue$Furry's$black$, so you will only see the effect of 2 $red$Rainy's$black$, or 4 times the magic power. Next, $red$Rainy$black$ has the power to negate the power of the $blue$electric spirit Zappy$black$. When someone tries to use electric magic, the effect of $blue$Zappy$black$ is cancelled out.",
+    "English": "If you become friends with the $red$water spirit Rainy$black$, then during battle you can use $blue$Call Rainy$black$ to summon $red$Rainy$black$. If you summon $red$Rainy$black$, the power of water magic is doubled. With two $red$Rainy's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Rainy$black$ is weak against the $blue$beast spirit Furry$black$. When $blue$Furry$black$ is present, it weakens water moves. For example, if there are 2 $blue$Furry's$black$ and 4 $red$Rainy's$black$, then when using water magic, 2 of the $red$Rainy's$black$ will cancel out with 2 of the $blue$Furry's$black$, so you will only see the effect of 2 $red$Rainy's$black$, or 4 times the magic power. Next, $red$Rainy$black$ has the power to negate the power of the $blue$electric spirit Zappy$black$. When someone tries to use electric magic, the effect of $blue$Zappy$black$ is cancelled out.",
     "Comments": "",
     "u8": [
       0,
@@ -80915,7 +80915,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">雷の精霊・テスラ</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールテスラ</span>を使うことで、\\82<br>[space]<span class=\"red\">雷の精霊・テスラ</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">テスラ</span>を呼び出すと、<br>[space]雷の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">テスラ</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。<br>[space]<span class=\"red\">雷の精霊・テスラ</span>は、<br>[space]<span class=\"blue\">水の精霊・フロー</span>を<br>[space]苦手にしています。<br>[space]<span class=\"blue\">フロー</span>が場に出ていると、<br>[space]その数のぶんだけ、威力が<br>[space]弱められてしまいます。<br>[space]場に<span class=\"blue\">フロー</span>が２体、<br>[space]<span class=\"red\">テスラ</span>が４体出ている時、<br>[space]雷の魔法を使うと<br>[space]<span class=\"blue\">フロー</span>２体と<span class=\"red\">テスラ</span>２体が<br>[space]打ち消しあって消えて、\\82<br>[space]魔法の威力は、２体ぶん、<br>[space]すなわち４倍になります。<br>[space]また、<span class=\"red\">雷の精霊・テスラ</span>は<br>[space]<span class=\"blue\">古の精霊・クロック</span>を<br>[space]打ち消す力を持っています。<br>[space]誰かが古の魔法を使用する時に、<br>[space]<span class=\"blue\">クロック</span>の古の魔法倍化を<br>[space]打ち消して、消えます。",
-    "English": "If you become friends with the $red$electric spirit Zappy$black$, then during battle you can use $blue$Call Zappy$black$ to summon $red$Zappy$black$. If you summon $red$Zappy$black$, the power of electric magic is doubled. With two $red$Zappy's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Zappy$black$ is weak against the $blue$electric spirit Rainy$black$. When $blue$Rainy$black$ is present, it weakens electric moves. For example, if there are 2 $blue$Rainy's$black$ and 4 $red$Zappy's$black$, then when using electric magic, 2 of the $red$Zappy's$black$ will cancel out with 2 of the $blue$Rainy's$black$, so you will only see the effect of 2 $red$Zappy's$black$, or 4 times the magic power. Next, $red$Zappy$black$ has the power to negate the power of the $blue$ancient spirit Early$black$. When someone tries to use ancient magic, the effect of $blue$Early$black$ is cancelled out.",
+    "English": "If you become friends with the $red$electric spirit Zappy$black$, then during battle you can use $blue$Call Zappy$black$ to summon $red$Zappy$black$. If you summon $red$Zappy$black$, the power of electric magic is doubled. With two $red$Zappy's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Zappy$black$ is weak against the $blue$water spirit Rainy$black$. When $blue$Rainy$black$ is present, it weakens electric moves. For example, if there are 2 $blue$Rainy's$black$ and 4 $red$Zappy's$black$, then when using electric magic, 2 of the $red$Zappy's$black$ will cancel out with 2 of the $blue$Rainy's$black$, so you will only see the effect of 2 $red$Zappy's$black$, or 4 times the magic power. Next, $red$Zappy$black$ has the power to negate the power of the $blue$ancient spirit Early$black$. When someone tries to use ancient magic, the effect of $blue$Early$black$ is cancelled out.",
     "Comments": "",
     "u8": [
       0,
@@ -81703,7 +81703,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">古の精霊・クロック</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールクロック</span>を使うことで、\\82<br>[space]<span class=\"red\">古の精霊・クロック</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">クロック</span>を呼び出すと、<br>[space]古の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">クロック</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。<br>[space]<span class=\"red\">古の精霊・クロック</span>は、<br>[space]<span class=\"blue\">雷の精霊・テスラ</span>を<br>[space]苦手にしています。<br>[space]<span class=\"blue\">テスラ</span>が場に出ていると、<br>[space]その数のぶんだけ、威力が<br>[space]弱められてしまいます。<br>[space]場に<span class=\"blue\">テスラ</span>が２体、<br>[space]<span class=\"red\">クロック</span>が４体出ている時、<br>[space]古の魔法を使うと<br>[space]<span class=\"blue\">テスラ</span>２体と<span class=\"red\">クロック</span>２体が<br>[space]打ち消しあって消えて、\\82<br>[space]魔法の威力は、２体ぶん、<br>[space]すなわち４倍になります。<br>[space]また、<span class=\"red\">古の精霊・クロック</span>は<br>[space]<span class=\"blue\">火の精霊・トースト</span>を<br>[space]打ち消す力を持っています。<br>[space]誰かが火の魔法を使用する時に、<br>[space]<span class=\"blue\">トースト</span>の火の魔法倍化を<br>[space]打ち消して、消えます。",
-    "English": "If you become friends with the $red$ancient spirit Early$black$, then during battle you can use $blue$Call Early$black$ to summon $red$Early$black$. If you summon $red$Early$black$, the power of ancient magic is doubled. With two $red$Early's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Early$black$ is weak against the $blue$ancient spirit Zappy$black$. When $blue$Zappy$black$ is present, it weakens ancient moves. For example, if there are 2 $blue$Zappy's$black$ and 4 $red$Early's$black$, then when using ancient magic, 2 of the $red$Early's$black$ will cancel out with 2 of the $blue$Zappy's$black$, so you will only see the effect of 2 $red$Early's$black$, or 4 times the magic power. Next, $red$Early$black$ has the power to negate the power of the $blue$fire spirit Toasty$black$. When someone tries to use fire magic, the effect of $blue$Toasty$black$ is cancelled out.",
+    "English": "If you become friends with the $red$ancient spirit Early$black$, then during battle you can use $blue$Call Early$black$ to summon $red$Early$black$. If you summon $red$Early$black$, the power of ancient magic is doubled. With two $red$Early's$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Early$black$ is weak against the $blue$electric spirit Zappy$black$. When $blue$Zappy$black$ is present, it weakens ancient moves. For example, if there are 2 $blue$Zappy's$black$ and 4 $red$Early's$black$, then when using ancient magic, 2 of the $red$Early's$black$ will cancel out with 2 of the $blue$Zappy's$black$, so you will only see the effect of 2 $red$Early's$black$, or 4 times the magic power. Next, $red$Early$black$ has the power to negate the power of the $blue$fire spirit Toasty$black$. When someone tries to use fire magic, the effect of $blue$Toasty$black$ is cancelled out.",
     "Comments": "",
     "u8": [
       0,
@@ -83814,7 +83814,7 @@
   },
   {
     "Japanese": "[space]<span class=\"red\">愛の精霊・ウィッシュ</span>と仲良く<br>[space]なっておくと、戦闘中に<br>[space]<span class=\"blue\">コールウィッシュ</span>を使うことで、\\82<br>[space]<span class=\"red\">愛の精霊・ウィッシュ</span>を<br>[space]呼び出すことができます。<br>[space]<span class=\"red\">ウィッシュ</span>を呼び出すと、<br>[space]愛の魔法の威力が<br>[space]２倍になります。<br>[space]<span class=\"red\">ウィッシュ</span>が２体いると４倍、<br>[space]３体で８倍と、その威力は<br>[space]倍々で増えて行きます。\\82<br>[space]<span class=\"red\">愛の精霊・ウィッシュ</span>には、<br>[space]苦手な精霊がいません。<br>[space]また、他の精霊を打ち消す力も<br>[space]持っていません。",
-    "English": "If you become friends with the $red$love spirit Charity$black$, then during battle you can use \\8fCall Charity$black$ to summon $red$Charity$black$. If you summon $red$Charity$black$, the power of love magic is doubled. With two $red$Charitys$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Charity$black$ is not weak against any spirit. It also does not negate the power of any spirit.",
+    "English": "If you become friends with the $red$love spirit Charity$black$, then during battle you can use $blue$Call Charity$black$ to summon $red$Charity$black$. If you summon $red$Charity$black$, the power of love magic is doubled. With two $red$Charitys$black$, the power is 4 times as strong, with three 8 times, and it continues to double. $red$Charity$black$ is not weak against any spirit. It also does not negate the power of any spirit.",
     "Comments": "",
     "u8": [
       0,
@@ -89082,7 +89082,7 @@
   },
   {
     "Japanese": "\\8b\\12\\86\\8(Lemon)<br>「いいよ、<br>[space]話したくないなら、それで。<br>[space]もっと[space]楽しいこと考えなよ。<br>[space]その顔、見てらんないよ。<br>[space]フフフッ。",
-    "English": "\\86\\06$n$\n@Sure, it's fine if you don't want to talk.$n$\nTry to look on the bright side of things. That face doesn't suit you at all.$n$\nHahaha.",
+    "English": "\\86\\08$n$\n@Sure, it's fine if you don't want to talk.$n$\nTry to look on the bright side of things. That face doesn't suit you at all.$n$\nHahaha.",
     "Comments": "",
     "u8": [
       139,
@@ -89204,7 +89204,7 @@
   },
   {
     "Japanese": "\\8b\\12\\86\\8(Lemon)<br>「<span class=\"red\">同じ属性同士だと、魔法が<br>[space]まったく効かない</span>んだ。<br>[space]ブルーベリーから精霊の<br>[space]話も聞いておきなよ。<br>[space]役に立つよ。",
-    "English": "\\86\\06$n$\n@$red$Those with the same element can't hurt each other with their magic.$black$$n$\nAlso, you should ask $Blueberry$ to tell you about spirits.$n$\nIt'll come in handy.",
+    "English": "\\86\\08$n$\n@$red$Those with the same element can't hurt each other with their magic.$black$$n$\nAlso, you should ask $Blueberry$ to tell you about spirits.$n$\nIt'll come in handy.",
     "Comments": "",
     "u8": [
       139,
@@ -114377,7 +114377,7 @@
   },
   {
     "Japanese": "\\8b\\acマドレーヌ先生<br>「それの、下のほうのボタンを<br>[space]<span class=\"red\">セレクトボタン</span>って言うのよ。<br>[space]<span class=\"red\">セレクトボタン</span>を押すと、<br>[space]<span class=\"red\">ヘルプ</span>って言う、ちょっとした<br>[space]説明が表示されるの。<br>[space]<span class=\"red\">メニュー</span>の使い方や、アイテムの<br>[space]効果など、<span class=\"red\">ヘルプ</span>を見るだけで<br>[space]いろんなことがわかるわ。",
-    "English": "$Miss Madeleine$$n$\n@The one on the bottom is called the $red$select button$black$. If you press the $red$select button$black$, a short explanation called the $red$help screen$black$ will appear. The $red$help screen$red$ will let you know how to use the menu, the effects of an item, and so forth.",
+    "English": "$Miss Madeleine$$n$\n@The one on the bottom is called the $red$select button$black$. If you press the $red$select button$black$, a short explanation called the $red$help screen$black$ will appear. The $red$help screen$black$ will let you know how to use the menu, the effects of an item, and so forth.",
     "Comments": "",
     "u8": [
       139,
@@ -118812,7 +118812,7 @@
   },
   {
     "Japanese": "\\8b\\95石の精霊・フリント<br>「オイラ、<span class=\"red\">石の精霊・フリント</span>で<br>[space]ごっつ―――――ん！！<br>[space]オイラ、<span class=\"red\">\\87\\19</span>が１個<br>[space]ほしいでごっつ―――――ん！！",
-    "English": "Rocky$n$\n@Pow! I'm the $red$rock spirit Rocky$black$!$n$\nPow! I want 1 $red$|\\87\\19$black$!",
+    "English": "Rocky$n$\n@Pow! I'm the $red$stone spirit Rocky$black$!$n$\nPow! I want 1 $red$|\\87\\19$black$!",
     "Comments": "",
     "u8": [
       139,
@@ -120838,7 +120838,7 @@
   },
   {
     "Japanese": "\\8b\\15\\86\\b(Cider)<br>「エイ！[space]エイ！<br>[space]オ~~~~~！<br>[space]な~んてね。<br>[space]ハハッ。",
-    "English": "\\86\\06$n$\n@Ole! Ole! Ole!$pause$ Haha!",
+    "English": "\\86\\0b$n$\n@Ole! Ole! Ole!$pause$ Haha!",
     "Comments": "",
     "u8": [
       139,
@@ -122899,7 +122899,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「きっと、ガナッシュ達ね。",
-    "English": "\\86\\0e$n$\n@It must be them.",
+    "English": "\\86\\03$n$\n@It must be them.",
     "Comments": "",
     "u8": [
       139,
@@ -144928,7 +144928,7 @@
   },
   {
     "Japanese": "\\8b\\12\\86\\8(Lemon)<br>「マジかよ‥‥‥‥。",
-    "English": "\\86\\06$n$\n@Are you serious...?",
+    "English": "\\86\\08$n$\n@Are you serious...?",
     "Comments": "",
     "u8": [
       139,
@@ -152895,7 +152895,7 @@
   },
   {
     "Japanese": "\\8b\\a0木の精霊・スティック<br>「オラ、木の精霊<br>[space]スティックぐり。<br>[space]<span class=\"red\">まつぼっくり</span>はオラの兄弟ぐり。<br>[space]<span class=\"red\">まつぼっくり</span>を<span class=\"red\">\\93個</span>[space]オラに<br>[space]わたすぐり。[space]",
-    "English": "Sticky$n$\n@I'm the tree spirit, Sticky. $red$Pinecones$black$ are my siblings.$n$\nPlease give me some $red$Pinecones$black$.",
+    "English": "Sticky$n$\n@I'm the wood spirit, Sticky. $red$Pinecones$black$ are my siblings.$n$\nPlease give me $red$$number$ Pinecones$black$.",
     "Comments": "UNSATISFACTORY: Need to do this for plurality to work correctly.",
     "u8": [
       139,
@@ -189577,7 +189577,7 @@
   },
   {
     "Japanese": "\\8b\\ab文鳥のオヤジ<br>「ここは<span class=\"red\">ローマ大理石風呂</span>\\82<br>[space]現在までにお泊まりになられた<br>[space]お客様の数は‥‥‥‥<br>[space]<span class=\"red\">\\93</span>人でございます。",
-    "English": "Ricebird$n$\n@This is the $red$Roman Marbled Bath$black$.$n$\nThe number of guests who have visited here is...$n$\n$red$$number$$black$",
+    "English": "Ricebird$n$\n@This is the $red$$ローマ大理石風呂$$black$.$n$\nThe number of guests who have visited here is...$n$\n$red$$number$$black$",
     "Comments": "",
     "u8": [
       139,
@@ -201509,7 +201509,7 @@
   },
   {
     "Japanese": "\\8b\\15\\86\\b(Cider)<br>「セサミの目は、虫の目なんだよ。\\82<br>[space]まわりのことなんて、<br>[space]何も見えてないのさ。",
-    "English": "\\85\\0b$n$\n@$Sesame$, your eyes are like a bug's.$n$\nYou don't pay attention around you at all.",
+    "English": "\\86\\0b$n$\n@$Sesame$, your eyes are like a bug's.$n$\nYou don't pay attention around you at all.",
     "Comments": "",
     "u8": [
       139,
@@ -203828,7 +203828,7 @@
   },
   {
     "Japanese": "\\8b\\1a\\86\\10(Sesame)<br>「こ‥‥<br>[space]こ‥、こん‥‥<br>[space]こんにゃくがしゃべったぁ――<br>[space]――――――――――――――<br>[space]―――――――――――ッ！！",
-    "English": "\\86\\08$n$\n@The...$pause$the...$n$\nP-putty spoooooke!",
+    "English": "\\86\\10$n$\n@The...$pause$the...$n$\nP-putty spoooooke!",
     "Comments": "",
     "u8": [
       139,
@@ -209636,7 +209636,7 @@
   },
   {
     "Japanese": "\\8b\\12\\86\\8(Lemon)<br>「もうおそい‥‥って<br>[space]何が‥‥?",
-    "English": "\\86\\06$n$\n@What do you mean by...$pause$ it's too late...?",
+    "English": "\\86\\08$n$\n@What do you mean by...$pause$ it's too late...?",
     "Comments": "",
     "u8": [
       139,
@@ -214881,7 +214881,7 @@
   },
   {
     "Japanese": "\\8b\\10\\86\\6(Ganache)<br>「なんだ、ついて来たのか?",
-    "English": "\\86\\08$n$\n@So you're coming along with me?",
+    "English": "\\86\\06$n$\n@So you're coming along with me?",
     "Comments": "",
     "u8": [
       139,
@@ -229171,7 +229171,7 @@
   },
   {
     "Japanese": "\\8b\\10\\86\\6(Ganache)<br>「先生、オリーブとキャンディを<br>[space]たのみます！<br>[space]ショコラはオレが助けてくる！",
-    "English": "\\86\\0b$n$\n@$Miss Madeleine$, please look after $Olive$ and $Candy$!$n$\nI'm going to go save $Chocolat$!",
+    "English": "\\86\\06$n$\n@$Miss Madeleine$, please look after $Olive$ and $Candy$!$n$\nI'm going to go save $Chocolat$!",
     "Comments": "",
     "u8": [
       139,
@@ -233856,7 +233856,7 @@
   },
   {
     "Japanese": "\\8b\\12\\86\\8(Lemon)<br>「まぁ、いいか。<br>[space]主役もああ言ってることだし、<br>[space]\\85\\0が決めてくれ。<br>[space]これ以上[space]ややこしくなるの<br>[space]もうイヤだ。<br>[space]ああ、そうそう、<br>[space]パーティは今まで通り、<br>[space]６人までで行こうね。<br>[space]パーティの入れ替えは<br>[space]魔バスでできるってこと<br>[space]忘れないでね。<br>[space]カフェオレもちょっと<br>[space]壊れかかってるけど、<br>[space]ばんばん使っていいからね。<br>[space]とりあえず、ガナッシュ達を<br>[space]探して、みんなが待ってる<br>[space]ことを伝えてちょうだい。<br>[space]それじゃ！<br>[space]GOOD[space]LUCK！",
-    "English": "86\\08$n$\n@Well, all right. If that's what the hero says, then let's have |\\85\\00 decide.$n$\nLet's not make this any more complicated.$n$\nOh right, like before, we can only have up to 6 people in the party.$n$\nDon't forget that we can swap out people on the magic bus.$n$\n$Latte$'s a bit banged up, but you can still use him.$n$\nFor now, let's find $Ganache$ and the others and tell them that everyone's waiting for them.$n$\nGood luck!",
+    "English": "\\86\\08$n$\n@Well, all right. If that's what the hero says, then let's have |\\85\\00 decide.$n$\nLet's not make this any more complicated.$n$\nOh right, like before, we can only have up to 6 people in the party.$n$\nDon't forget that we can swap out people on the magic bus.$n$\n$Latte$'s a bit banged up, but you can still use him.$n$\nFor now, let's find $Ganache$ and the others and tell them that everyone's waiting for them.$n$\nGood luck!",
     "Comments": "",
     "u8": [
       139,
@@ -250249,7 +250249,7 @@
   },
   {
     "Japanese": "\\8b\\18\\86\\e(Pistachio)<br>「１０００年???<br>[space]そんなハズないっぴ！！<br>[space]１００００００００００年昔に<br>[space]できたって、学校で習ったっぴ！",
-    "English": "\\86\\0e$n$\n@1000 years? That can't be true!$n$\nOur school's was founded over 100000000 years ago!",
+    "English": "\\86\\0e$n$\n@1000 years? That can't be true!$n$\nOur school was founded over 10,000,000,000 years ago!",
     "Comments": "",
     "u8": [
       139,
@@ -268216,7 +268216,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「ピップルスのバザーにようこそ！\\82<br>[space]<span class=\"red\">\\87\\94</span>と<span class=\"red\">\\87\\95</span>を<br>[space]あつかっています。<br>[space]どちらも<span class=\"red\">\\87\\1a</span>５個で<br>[space]いいですよ。",
-    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\94$black$ and $red$|\\87\\95$black$.$n$\nThey both will cost you 5 $red$|\\87\\19$black$.",
+    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\94$black$ and $red$|\\87\\95$black$.$n$\nThey both will cost you 5 $red$|\\87\\1a$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -273249,7 +273249,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「話は聞いてるぜ。<br>[space]オカシラに会うんだって?<br>[space]１階のバラカに<br>[space]<span class=\"red\">\\87\\89</span>をわたしな。<br>[space]話をつけてくれるはずさ。<br>[space]入り口の近くで、<span class=\"red\">チーズに<br>[space]かこまれて、しあわせそう<br>[space]にしてるヤツ</span>がバラカだ。<br>[space]まちがえるなよ。",
-    "English": "Souris$n$\n@I heard about you. You're trying to meet the boss?$n$\nHand this $red$|\\87\\89$black$ over to Baraka on the 1st floor.$n$\nBaraka's the one who's $red$ surrounded by cheese near the entrance$black$.$n$\nDon't get it wrong.",
+    "English": "Souris$n$\n@I heard about you. You're trying to meet the boss?$n$\nHand this $red$|\\87\\89$black$ over to Baraka on the 1st floor.$n$\nBaraka's the one who's $red$surrounded by cheese near the entrance$black$.$n$\nDon't get it wrong.",
     "Comments": "",
     "u8": [
       139,
@@ -273479,7 +273479,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「話は聞いてるぜ。<br>[space]オカシラに会うんだって?<br>[space]２階のヌシャテルに<br>[space]<span class=\"red\">\\87\\8a</span>をわたしな。<br>[space]話をつけてくれるはずさ。<br>[space]ヌシャテルは、<span class=\"red\">とにかく足が<br>[space]速い</span>んだ。<br>[space]見ればすぐわかるぜ。",
-    "English": "Souris$n$\n@I heard about you. You're trying to meet the boss?$n$\nHand this $red$|\\87\\8a$black$ over to Neufchatel on the 2nd floor.$n$\nNeufchatel's the one who $red$ walks quickly$black$. It's obvious once you see him.",
+    "English": "Souris$n$\n@I heard about you. You're trying to meet the boss?$n$\nHand this $red$|\\87\\8a$black$ over to Neufchatel on the 2nd floor.$n$\nNeufchatel's the one who $red$walks quickly$black$. It's obvious once you see him.",
     "Comments": "",
     "u8": [
       139,
@@ -273678,7 +273678,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「話は聞いてるぜ。<br>[space]オカシラに会うんだって?<br>[space]２階のクロミエに<br>[space]<span class=\"red\">\\87\\8b</span>をわたしな。<br>[space]話をつけてくれるはずさ。<br>[space]クロミエはオレとちがって<br>[space]のんびり屋だからな。\\82<br>[space]<span class=\"red\">ゆっくり歩いてる</span>のが、<br>[space]クロミエだ。<br>[space]まちがえるなよ。",
-    "English": "Souris$n$\n@I heard about you. You're trying to meet the boss?$n$\nHand this $red$|\\87\\86$black$ over to Coulommiers on the 2nd floor.$n$\nCoulommiers is different from me. He's the one who $red$takes his time when walking$black$.$n$\nDon't get it wrong.",
+    "English": "Souris$n$\n@I heard about you. You're trying to meet the boss?$n$\nHand this $red$|\\87\\8b$black$ over to Coulommiers on the 2nd floor.$n$\nCoulommiers is different from me. He's the one who $red$takes his time when walking$black$.$n$\nDon't get it wrong.",
     "Comments": "",
     "u8": [
       139,
@@ -274133,7 +274133,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「話は聞いてるぜ。<br>[space]オカシラに会うんだって?<br>[space]３階のリヴァロに<br>[space]<span class=\"red\">\\87\\8d</span>をわたしな。<br>[space]話をつけてくれるはずさ。<br>[space]ヤツは落ち着きがねぇんだ。<br>[space]<span class=\"red\">右に左に走り回ってる</span>ヤツが<br>[space]リヴァロだ。<br>[space]まちがえるなよ。",
-    "English": "Souris$n$\n@I heard about you. You're trying to meet the boss?$n$\nHand this $red$|\\87\\8d$black$ over to Livarot on the 3rd floor.$n$\nLivarot is restless so he's the one who $red$ keeps running left and right$black$.$n$\nDon't get it wrong.",
+    "English": "Souris$n$\n@I heard about you. You're trying to meet the boss?$n$\nHand this $red$|\\87\\8d$black$ over to Livarot on the 3rd floor.$n$\nLivarot is restless so he's the one who $red$keeps running left and right$black$.$n$\nDon't get it wrong.",
     "Comments": "",
     "u8": [
       139,
@@ -274357,7 +274357,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「話は聞いてるぜ。<br>[space]オカシラに会うんだって?<br>[space]３階のタレッジョに<br>[space]<span class=\"red\">\\87\\8e</span>をわたしな。<br>[space]話をつけてくれるはずさ。<br>[space]タレッジョは、<span class=\"red\">１歩あるくごとに<br>[space]休む</span>んだ。<br>[space]まちがえるなよ。",
-    "English": "Souris$n$\n@I heard about you. You're trying to meet the boss?$n$\nHand this $red$|\\87\\8e$black$ over to Taleggio on the 3rd floor.$n$\nTaleggio is the one who $red$ takes a rest after each step$black$.$n$\nDon't get it wrong.",
+    "English": "Souris$n$\n@I heard about you. You're trying to meet the boss?$n$\nHand this $red$|\\87\\8e$black$ over to Taleggio on the 3rd floor.$n$\nTaleggio is the one who $red$takes a rest after each step$black$.$n$\nDon't get it wrong.",
     "Comments": "",
     "u8": [
       139,
@@ -274556,7 +274556,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「話は聞いてるぜ。<br>[space]オカシラに会うんだって?<br>[space]３階のマリボーに<br>[space]<span class=\"red\">\\87\\8f</span>をわたしな。<br>[space]話をつけてくれるはずさ。<br>[space]ヤツはカビのことになると<br>[space]やけに話が長いんだ。<br>[space]まったくイヤになるぜ。<br>[space]<span class=\"red\">誰にも相手にされず、<br>[space]マドギワでぼーっとしてる</span><br>[space]ことが多いんだけどな。",
-    "English": "Souris$n$\n@I heard about you. You're trying to meet the boss?$n$\nHand this $red$\\87\\8f$black$ over to Maribo on the 3rd floor.$n$\nOnce he gets moldy, it's really icky.$n$\nAnyways, he's the one who $red$doesn't talk to anyone and likes to stare of into space by the window$black$.",
+    "English": "Souris$n$\n@I heard about you. You're trying to meet the boss?$n$\nHand this $red$|\\87\\8f$black$ over to Maribo on the 3rd floor.$n$\nOnce he gets moldy, it's really icky.$n$\nAnyways, he's the one who $red$doesn't talk to anyone and likes to stare of into space by the window$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -281733,7 +281733,7 @@
   },
   {
     "Japanese": "\\8b\\35ヴァルカネイラ<br>「融合してやる！！<br>[space]ヤツと融合すれば‥‥！！<br>[space]オマエらなんぞに<br>[space]負けん！！",
-    "English": "Vulcanera$n$\n@I'm going to fuse!$n$\nOnce I fuse with him...!$n$\nI won't lose to you guys!",
+    "English": "$ヴァルカネイラ$$n$\n@I'm going to fuse!$n$\nOnce I fuse with him...!$n$\nI won't lose to you guys!",
     "Comments": "",
     "u8": [
       139,
@@ -297934,7 +297934,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「！！！<br>[space]ショコラ！?",
-    "English": "\\86\\0e$n$\n@!!!$n$\n$Chocolat$?!",
+    "English": "\\86\\03$n$\n@!!!$n$\n$Chocolat$?!",
     "Comments": "",
     "u8": [
       139,
@@ -342584,7 +342584,7 @@
   },
   {
     "Japanese": "\\8b\\acマドレーヌ先生<br>「なんだかな~\\82<br>[space]あ、そうそう、忘れてた！\\82<br>[space]<span class=\"red\">\\87\\e</span>を配りまーす。\\82<br>[space]前の人から順にまわして<br>[space]くださーい。<br>[space]<span class=\"red\">\\87\\e</span><span class=\"blue\">には、重要な情報が<br>[space]自動的に書きこまれるので、<br>[space]時々見るようにしてくださいね。</span>",
-    "English": "$Miss Madeleine$$n$\n@I wonder what he wanted?$n$\nAh yes, I almost forget!$n$\nI'll be passing out the $red$|\\87\\0e$black$.$n$\nPlease take one and pass it on.$n$\nThe $red$|\\87\\0e$blue$ will have important information automatically written to it so please check it from time to time.",
+    "English": "$Miss Madeleine$$n$\n@I wonder what he wanted?$n$\nAh yes, I almost forgot!$n$\nI'll be passing out the $red$|\\87\\0e$black$.$n$\nPlease take one and pass it on.$n$\nThe $red$|\\87\\0e$black$ will have important information automatically written to it so please check it from time to time.",
     "Comments": "",
     "u8": [
       139,
@@ -343749,7 +343749,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「ショコラは、ずっと昔から<br>[space]学校近くの小山にいるのよ。<br>[space]グラン・ドラジェが彼の<br>[space]力を見こんで、魔法を教える<br>[space]ために、学校に通わせてるの。",
-    "English": "\\86\\0e$n$\n@$Chocolat$ lived on a hill near school since a long time ago.$n$\nPrincipal Biscotti saw his talent and let him go to our school to learn magic.",
+    "English": "\\86\\03$n$\n@$Chocolat$ lived on a hill near school since a long time ago.$n$\nPrincipal Biscotti saw his talent and let him go to our school to learn magic.",
     "Comments": "",
     "u8": [
       139,
@@ -385719,7 +385719,7 @@
   },
   {
     "Japanese": "\\8b\\d3こんにゃく様<br>「話は聞いてるでぺたん！\\82<br>[space]<span class=\"red\">\\87\\d</span>をゆずって<br>[space]欲しいでぺたん！<br>[space]ちなみに私は<i>バシュラール</i>。<br>[space]これからは<i>バシュラール</i>と<br>[space]呼んで欲しいぺたん！！",
-    "English": "Traveling Putty$n$\n@I heard about you! I hope you'll give me a $red$|\\87\\0d$blue$!$n$\nBy the way, I'm Bachelard.$n$\nPlease call me Bachelard instead of traveling putty from now on!",
+    "English": "Traveling Putty$n$\n@I heard about you! I hope you'll give me a $red$|\\87\\0d$black$!$n$\nBy the way, I'm Bachelard.$n$\nPlease call me Bachelard instead of traveling putty from now on!",
     "Comments": "",
     "u8": [
       139,
@@ -390683,7 +390683,7 @@
   },
   {
     "Japanese": "\\8b\\17\\86\\d(Latte)<br>「<i>ナンダ！?<br>[space]ドウシタンダ！?</i>",
-    "English": "\\86\\0b$n$\n@What?! What happened?!",
+    "English": "\\86\\0d$n$\n@What?! What happened?!",
     "Comments": "",
     "u8": [
       139,
@@ -401029,7 +401029,7 @@
   },
   {
     "Japanese": "\\8b\\17\\86\\d(Latte)<br>「<i>アッ！！<br>[space]ズルイッ！！</i>",
-    "English": "\\86\\0b$n$\n@Hey! That's not fair!",
+    "English": "\\86\\0d$n$\n@Hey! That's not fair!",
     "Comments": "",
     "u8": [
       139,
@@ -417306,7 +417306,7 @@
   },
   {
     "Japanese": "\\8b\\15\\86\\b(Cider)<br>「それ、いいね！\\82<br>[space]一人で旅するのって<br>[space]危険が多いからね。<br>[space]\\85\\0、どう思う?<br>[space]あげてもいいよね?",
-    "English": "\\86\\0d$n$\n@That's a great idea!$n$\nIt's too dangerous for him to travel alone.$n$\nHey |\\85\\00, what do you think?$n$\nShould we give it to him?",
+    "English": "\\86\\0b$n$\n@That's a great idea!$n$\nIt's too dangerous for him to travel alone.$n$\nHey |\\85\\00, what do you think?$n$\nShould we give it to him?",
     "Comments": "",
     "u8": [
       139,
@@ -417655,7 +417655,7 @@
   },
   {
     "Japanese": "\\8b\\15\\86\\b(Cider)<br>「使えるからあげるんだよ。<br>\\82[space]タダのゴミだったら<br>[space]あげられないじゃん。",
-    "English": "\\86\\0d$n$\n@We're giving you to him BECAUSE you're not broken.$n$\nWe can't just give him trash obviously.",
+    "English": "\\86\\0b$n$\n@We're giving you to him BECAUSE you're not broken.$n$\nWe can't just give him trash obviously.",
     "Comments": "",
     "u8": [
       139,
@@ -418085,7 +418085,7 @@
   },
   {
     "Japanese": "\\8b\\15\\86\\b(Cider)<br>「決まりだね。<br>\\82[space]メースに会ったら<br>[space]マジックドールをあげよう。",
-    "English": "\\86\\0d$n$\n@It's decided then.$n$\nWhen we meet $メース$, we'll give him the magic doll.",
+    "English": "\\86\\0b$n$\n@It's decided then.$n$\nWhen we meet $メース$, we'll give him the magic doll.",
     "Comments": "",
     "u8": [
       139,
@@ -429721,7 +429721,7 @@
   },
   {
     "Japanese": "\\8b\\0[space][icon 0x0e]キャムティ金貨の数：\\93<br>[space][space]\\83<span class=\"red\">[icon 0x0e]キャムティ金貨１０枚</span>あげる<br>[space][space]\\83キャンセル\\84",
-    "English": "$Gladius Coin$s: $number$$n$\n$space$$space$$choice$$red$Give 20 $Gladius Coin$s$black$$n$\n$space$$space$$choice$Cancel\n$end_choice$",
+    "English": "$Gladius Coin$s: $number$$n$\n$space$$space$$choice$$red$Give 10 $Gladius Coin$s$black$$n$\n$space$$space$$choice$Cancel\n$end_choice$",
     "Comments": "",
     "u8": [
       139,
@@ -474491,7 +474491,7 @@
   },
   {
     "Japanese": "\\8b\\f\\86\\5(Candy)<br>「げげっ。<br>[space]アクエリム語。<br>[space]私じゃわかんないや。<br>[space]誰かこーゆーの得意な人<br>[space]いないの?",
-    "English": "\\85\\05$n$\n@Eh...$n$\nIt's Aquarium.$n$\nI can't understand it.$n$\nIsn't there one of us who's good at this?",
+    "English": "\\86\\05$n$\n@Eh...$n$\nIt's Aquarium.$n$\nI can't understand it.$n$\nIsn't there one of us who's good at this?",
     "Comments": "",
     "u8": [
       139,
@@ -477207,7 +477207,7 @@
   },
   {
     "Japanese": "\\8b\\c\\86\\2(Kirsche)<br>「うわっ。<br>[space]なんてことを‥‥‥‥。",
-    "English": "\\86\\03$n$\n@Ah. Did you just...?",
+    "English": "\\86\\02$n$\n@Ah. Did you just...?",
     "Comments": "",
     "u8": [
       139,
@@ -487388,7 +487388,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「こんなとこまで来てくれて<br>[space]ありがとうって言ってる。<br>[space]ちょっと笑っちゃった。",
-    "English": "\\86\\0e$n$\n@She says thanks for coming all the way out here.",
+    "English": "\\86\\03$n$\n@She says thanks for coming all the way out here.",
     "Comments": "",
     "u8": [
       139,
@@ -491180,7 +491180,7 @@
   },
   {
     "Japanese": "\\8b\\2eブッチーネ４世<br>「<i>オマエは、オレを連れて行け。<br>[space]見事に、連れていけ。</i>",
-    "English": "Buccine IV$n$\n@Take me with you. Take me.",
+    "English": "Pucine the 4th$n$\n@Take me with you. Take me.",
     "Comments": "",
     "u8": [
       139,
@@ -491259,7 +491259,7 @@
   },
   {
     "Japanese": "\\8b\\2eブッチーネ４世<br>「<i>てめぇ、オレを仲間にしろ。<br>[space]一人へらしてこい。<span class=\"red\">",
-    "English": "Buccine IV$n$\n@You. Be friends with me. Come back with one fewer person.",
+    "English": "Pucine the 4th$n$\n@You. Be friends with me. Come back with one fewer person.",
     "Comments": "",
     "u8": [
       139,
@@ -494319,7 +494319,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「<span class=\"red\">キヤシカゥアのツボ</span>が要求する<br>[space]カエルの数は‥‥‥‥<br>[space]<span class=\"red\">緑のカエル</span>を入れると、<span class=\"red\">２個増え</span><br>[space]て、<span class=\"red\">青のカエル</span>を入れると<span class=\"red\">１個<br>[space]増える</span>‥‥‥‥。<br>[space]そして、<span class=\"red\">赤のカエル</span>を入れると<br>[space]<span class=\"red\">１個減る</span>。",
-    "English": "|",
+    "English": "\\86\\03$n$\n@About the number of frogs the $キヤシカゥアのツボ$ asks for...$n$\nIt goes up by 2 if you offer a $red$green frog$black$, and up by 1 if you offer a $red$blue frog$black$...$n$\nIt goes down by 1 if you offer a $red$red frog$black$.",
     "Comments": "This looks like an outtake",
     "u8": [
       139,
@@ -494525,7 +494525,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「<span class=\"red\">キヤシカゥアのツボ</span>が要求する<br>[space]カエルの数は‥‥‥‥<br>[space]<span class=\"red\">緑や青のカエル</span>を入れると、<br>[space]<span class=\"red\">１個増えて</span>、<span class=\"red\">赤のカエル</span>を<br>[space]入れると<span class=\"red\">１にもどる</span>‥‥‥。",
-    "English": "|",
+    "English": "\\86\\03$n$\n@About the number of frogs the $キヤシカゥアのツボ$ asks for...$n$\nIt goes up by 1 if you offer a $red$green$black$ or $red$blue frog$black$, and goes back to 1 if you offer a $red$red frog$black$...",
     "Comments": "",
     "u8": [
       139,
@@ -494685,7 +494685,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「モンスターにギタイしている<br>[space]カエルを見つけると‥‥‥‥<br>[space]<span class=\"red\">キヤシカゥアのツボ</span>が要求<br>[space]するカエルの数が減るんだって。\\82<br>[space]<span class=\"red\">緑のカエル</span>なら<span class=\"red\">２個</span>、<br>[space]<span class=\"red\">青のカエル</span>なら<span class=\"red\">１個</span>。",
-    "English": "|",
+    "English": "\\86\\03$n$\n@If you find a frog disguised as a monster...$n$\nThey say the $キヤシカゥアのツボ$ will ask for fewer frogs.$pause$$n$\n2 fewer for a $red$green frog$black$, and 1 fewer for a $red$blue frog$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -494871,7 +494871,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「モンスターにギタイしている<br>[space]カエルを見つけると‥‥‥‥<br>[space]<span class=\"red\">キヤシカゥアのツボ</span>が要求<br>[space]するカエルの数が減るんだって。\\82<br>[space]<span class=\"red\">緑のカエル</span>なら<span class=\"red\">２個</span>、<br>[space]<span class=\"red\">青のカエル</span>なら<span class=\"red\">１個</span>。",
-    "English": "|",
+    "English": "\\86\\03$n$\n@If you find a frog disguised as a monster...$n$\nThey say the $キヤシカゥアのツボ$ will ask for fewer frogs.$pause$$n$\n2 fewer for a $red$green frog$black$, and 1 fewer for a $red$blue frog$black$.",
     "Comments": "",
     "u8": [
       139,

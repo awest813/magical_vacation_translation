@@ -125,6 +125,34 @@ def check_english(english, macros):
         problems.append("Characters without a glyph: " + ", ".join(f"U+{ord(c):04X}" for c in bad))
     return problems
 
+def check_colors(english):
+    """Finds text that stays colored because the color isn't set back to black."""
+    colored = False
+    for color in re.findall(r"\$(red|blue|black)\$", english):
+        colored = color != "black"
+    return ["Color isn't set back with $black$"] if colored else []
+
+def check_against_japanese(entry):
+    """Compares the control codes of a dialogue entry with the Japanese ones."""
+    english = entry.get("English", "")
+    if not english:
+        return []
+    japanese = re.sub(r"<[^>]+>|/|\s", "", entry.get("Japanese", ""))
+    problems = []
+
+    # \8b\xx is the portrait, \86\xx the name of the speaker.
+    speaker = re.match(r"\\8b\\[0-9a-f]{1,2}\\86\\([0-9a-f]{1,2})(\([^)]*\))?「", japanese)
+    if speaker:
+        name = re.match(r"\\86\\([0-9a-fA-F]{2})", english)
+        if not name or int(name.group(1), 16) != int(speaker.group(1), 16):
+            problems.append(f"Speaker isn't \\86\\{int(speaker.group(1), 16):02x} as in Japanese")
+
+    def items(text):
+        return {int(code, 16) for code in re.findall(r"\\87\\([0-9a-fA-F]{1,2})", text)}
+    if items(japanese) != items(english):
+        problems.append("Item codes \\87\\xx differ from Japanese")
+    return problems
+
 def check_text_json(filepath, macros):
     print(f"Checking {filepath}...")
     try:
@@ -143,7 +171,10 @@ def check_text_json(filepath, macros):
                 continue
             english = entry.get("English", "")
             where = f"{s}/{i}" if len(sections) > 1 else i
-            for problem in check_english(english, macros):
+            problems = check_english(english, macros) + check_colors(english)
+            if filepath == SCRIPT_JSON and i >= 2:
+                problems += check_against_japanese(entry)
+            for problem in problems:
                 print(f"Error at index {where}: {problem}: {english[:80]!r}")
                 errors += 1
             if "TODO" in english or "FIXME" in english:
