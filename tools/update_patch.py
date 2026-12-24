@@ -1,9 +1,12 @@
-"""Updates the text inside mv.bps from text/*.bin. Needs neither ROM.
+"""Updates the text inside mv.bps from text/*.bin. Needs no ROM.
 
     python3 tools/update_patch.py          update mv.bps
     python3 tools/update_patch.py --check  only verify that it is up to date
 
-This covers the text only. After changing assembly or graphics, build the ROM
+If original.gba is in the repository root, the fixes in CODE_FIXES are added
+as well. Their checksum can't be calculated without the original bytes.
+
+This covers nothing else. After other changes to assembly or graphics, build the ROM
 and create mv.bps from original.gba and hacked.gba with a BPS tool instead.
 """
 import os
@@ -24,6 +27,15 @@ ORIGINALS = [
     ("original_character_cutscene.bin", 0x6ED428),
     ("original_menu.bin", 0x7C229C),
 ]
+
+ORIGINAL_ROM = os.path.join(ROOT, "original.gba")
+
+# Small code fixes that were added after mv.bps was made: {ROM offset: bytes}.
+# The assembly files contain them too.
+CODE_FIXES = {
+    0x0C358: bytes.fromhex("010C080A4028"),  # vwf_script.S
+    0x1650C: bytes.fromhex("3070"),  # battle_text.S
+}
 
 SOURCE_READ, TARGET_READ, SOURCE_COPY, TARGET_COPY = range(4)
 LITERAL = -1
@@ -214,6 +226,20 @@ def main():
         source.update(enumerate(read(TEXT, "original", name), start))
 
     patch = Patch(read(PATCH))
+    if os.path.exists(ORIGINAL_ROM):
+        rom = read(ORIGINAL_ROM)
+        if zlib.crc32(rom) != patch.source_crc:
+            print("ERROR: original.gba isn't the ROM that mv.bps is for.")
+            return 1
+        source = dict(enumerate(rom))
+    has_fixes = all(patch.origin[offset + i] == LITERAL
+                    for offset, data in CODE_FIXES.items() for i in range(len(data)))
+    if has_fixes or os.path.exists(ORIGINAL_ROM):
+        for offset, data in CODE_FIXES.items():
+            files[offset] = data
+            layout[offset] = offset
+    else:
+        print("NOTE: mv.bps lacks the code fixes. Put original.gba here and run \"make patch\".")
     changes = find_changes(patch, files, layout, source)
     if not changes:
         print("mv.bps contains the current text.")

@@ -95,6 +95,14 @@ mov r0, 0x05
 .org 0x0800C260
 .word 0x000001F8
 
+; Voice sounds play if the text begins with an opening quote, which is @ here
+; (one byte) instead of the Japanese one (two bytes). Reported by dingledoop.
+; Also in tools/update_patch.py.
+.org 0x0800C358
+lsr r1, r0, 0x10
+lsr r0, r1, 0x08
+cmp r0, 0x40
+
 ; Gut script call.
 .org 0x0800C186
 ldr r3, =FN_SCRIPT_WRAPPER

@@ -31,9 +31,9 @@ Apply `mv.bps` to your own dump of the original Japanese ROM (8 MB, CRC32 `59CBE
 
 ## Known issues
 
-Two code bugs were reported by dingledoop in the [release thread](https://www.romhacking.net/forum/index.php?topic=20803.140). The suggested edits are **not applied or tested here**, because that needs the original ROM. Verify them against the thread first.
+Two code bugs were reported by dingledoop in the [release thread](https://www.romhacking.net/forum/index.php?topic=20803.140). The fixes are in the assembly code, so a ROM built with `make` has them. They are **untested**, and `mv.bps` doesn't have them yet: put `original.gba` in the repository root and run `make patch` to add them.
 
-| ROM offset | Problem | Suggested bytes |
+| ROM offset | Problem | Fix |
 | --- | --- | --- |
 | `0x1650C` | Magic level-up text corrupts background graphics (`strh` should be `strb`) | `30 70` |
 | `0xC358` | Characters make no voice sounds, because the game looks for the Japanese quote instead of `@` | `01 0C 08 0A 40 28` |
