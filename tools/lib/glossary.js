@@ -628,7 +628,7 @@ var glossary = {
   "シサバレイ":"Tuoekat",
   "リドナヒー":"Yekrut",
   "回復の泉":"Spring of Healing",
-  "大浴場":"Large Bathtub",
+  "大浴場":"Large Bath",
   "大岩温泉":"Stone Spring",
   "石灰棚の泉":"Limestone Spring",
   "五右衛門風呂":"Goemon Bath",

@@ -738,7 +738,7 @@
   },
   {
     "Japanese": "シードル・レインボウ\\fe\\ff\\fe\\ff美の魔法が得意な男の子。\\fe\\ff詩や絵画に興味がある。",
-    "English": "Cider Rainbow|\\fe\\ff\\fe\\ff\nA art-loving boy who|\\fe\\ff\nuses beauty magic.",
+    "English": "Cider Rainbow|\\fe\\ff\\fe\\ff\nAn art-loving boy who|\\fe\\ff\nuses beauty magic.",
     "Comments": "",
     "u8": [
       0,
@@ -819,7 +819,7 @@
   },
   {
     "Japanese": "アランシア・スコアノート\\fe\\ff\\fe\\ff音の魔法が得意な女の子。\\fe\\ffマイペースなのんびりやさん。",
-    "English": "Arancia Scorenote|\\fe\\ff\\fe\\ff\nAn easygoing girl who|\\fe\\ff\ncasts beauty magic.",
+    "English": "Arancia Scorenote|\\fe\\ff\\fe\\ff\nAn easygoing girl who|\\fe\\ff\ncasts sound magic.",
     "Comments": "",
     "u8": [
       0,
@@ -908,7 +908,7 @@
   },
   {
     "Japanese": "カフェオレ・ラスティネイル\\fe\\ff\\fe\\ff古の魔法を使う古代機械。\\fe\\ff１万年以上も前に作られた。",
-    "English": "Latte Rustynail|\\fe\\ff\\fe\\ff\nA 10000 year old machine|\\fe\\ff\nthat uses ancient magic.",
+    "English": "Latte Rustynail|\\fe\\ff\\fe\\ff\nA 10000-year-old machine|\\fe\\ff\nthat uses ancient magic.",
     "Comments": "",
     "u8": [
       0,
@@ -1084,7 +1084,7 @@
   },
   {
     "Japanese": "オリーブ・ティアクラウン\\fe\\ff\\fe\\ff獣の魔法が得意な女の子。\\fe\\ff動物と遊ぶのが大好き。",
-    "English": "Olive Tearclown|\\fe\\ff\\fe\\ff\nA animal-loving girl who|\\fe\\ff\ncasts beast magic.",
+    "English": "Olive Tearclown|\\fe\\ff\\fe\\ff\nAn animal-loving girl who|\\fe\\ff\ncasts beast magic.",
     "Comments": "",
     "u8": [
       0,

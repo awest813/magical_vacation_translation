@@ -12070,7 +12070,7 @@
   },
   {
     "Japanese": "[space][space]\\83５[space][space][space]\\83６[space][space][space]\\83７[space][space][space]\\83０<br>[space][space]\\83９[space][space][space]\\83１０[space][space]\\83１５[space][space]\\83１６\\84",
-    "English": "$choice$5 $choice$6 $choice$7 $choice$0\n$choice$9 $choice$10 $choice$15 $choice$16$end_choice$",
+    "English": "$choice$5 $choice$6 $choice$7 $choice$0$n$\n$choice$9 $choice$10 $choice$15 $choice$16$end_choice$",
     "Comments": "",
     "u8": [
       0,
@@ -12173,7 +12173,7 @@
   },
   {
     "Japanese": "[space]精霊の説明を読みますか?<br>[space][space]\\83はい<br>[space][space]\\83いいえ\\84",
-    "English": "Read the spirit's explanation?$n$\n$space$$space$$choice$Yes$n$\n$space$$space$$choice$No\n$end_choice$",
+    "English": "Read about the spirit?$n$\n$space$$space$$choice$Yes$n$\n$space$$space$$choice$No\n$end_choice$",
     "Comments": "",
     "u8": [
       0,
@@ -13439,7 +13439,7 @@
   },
   {
     "Japanese": "[space][space]\\83アイテム１０[space][space]\\83裏ダンジョン<br>[space][space]\\83カエルフリー[space][space]\\83追加キャラ<br>[space][space]\\83パーティ[space][space][space][space]\\83キャンセル\\84",
-    "English": "$choice$Item 10 $choice$Secret Dungeon\n$choice$Free Frogs $choice$Secret Characters\n$choice$Party $choice$Cancel$end_choice$",
+    "English": "$choice$Item 10 $choice$Secret Dungeon$n$\n$choice$Free Frogs $choice$Characters$n$\n$choice$Party $choice$Cancel$end_choice$",
     "Comments": "Used for some sort of debugging.",
     "u8": [
       0,
@@ -62844,7 +62844,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス一族<br>「この奥には、<span class=\"red\">カエルグミ</span>が<br>[space]たくさんいるでありマス。<br>[space]この奥の<span class=\"red\">カエルグミ</span>を取りたい<br>[space]なら、<span class=\"red\">\\87\\19</span>を<span class=\"red\">５匹</span><br>[space]しはらうであります。",
-    "English": "Souris$n$\n@Inside here, there's a lot of $red$gummy frogs$black$.$n$\nIf you want to catch the $red$gummy frogs$black$ inside, you need to pay me $red$5 |\\87\\19$black$.",
+    "English": "Souris$n$\n@Inside here, there's a lot of $red$gummy frogs$black$.$n$\nIf you want to catch the $red$gummy frogs$black$ inside, you need to pay me $red$5 |\\87\\19s$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -64286,7 +64286,7 @@
   },
   {
     "Japanese": "\\8b\\c7ピップルスの首領・パルメザン<br>「あー、チミチミ！<br>\\82[space]そりはわしの<br>[space]とくチューオーブンなので<br>[space]ありマスのよ、もしかして~<br>[space]ドワーフの親方に、<br>[space]すンごい値段で作ってもらった<br>[space]モノなのよ、もしかして~<br>[space]でも、チミが、どーしても<br>[space]欲しいとゆーなら、売ってあげて<br>[space]もイイのよ、もしかして~<br>[space]<span class=\"red\">\\87\\1a１０個</span>と<br>[space]交換でどうでありマスかね~<br>[space]もしかして~",
-    "English": "Parmesan$n$\n@Ah, you guys! That's my special oven, maybe.$n$\nI paid the boss of the dwarves a steep price to have it made, maybe.$n$\nBut if you really really want it, I could sell it to you, maybe.$n$\nI'll trade it for $red$10 |\\87\\1a$black$, maybe.",
+    "English": "Parmesan$n$\n@Ah, you guys! That's my special oven, maybe.$n$\nI paid the boss of the dwarves a steep price to have it made, maybe.$n$\nBut if you really really want it, I could sell it to you, maybe.$n$\nI'll trade it for $red$10 |\\87\\1as$black$, maybe.",
     "Comments": "",
     "u8": [
       139,
@@ -64831,7 +64831,7 @@
   },
   {
     "Japanese": "\\8b\\c7ピップルスの首領・パルメザン<br>「<span class=\"red\">\\87\\1a１０個</span><br>[space]もってくるのでありマ~ス",
-    "English": "Parmesan$n$\n@I'll be taking $red$10 |\\87\\1a$black$.",
+    "English": "Parmesan$n$\n@I'll be taking $red$10 |\\87\\1as$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -64908,7 +64908,7 @@
   },
   {
     "Japanese": "\\8b\\c7ピップルスの首領・パルメザン<br>「約束通り、<span class=\"red\">\\87\\1a１０個</span><br>[space]持ってきたでありマスね~<br>[space]それじゃあ、オーブン<br>[space]おゆずりしマ~ス<br>[space]もしかして~<br>[space]<span class=\"red\">オーブンに声をかけて<br>[space]連れていってください</span>ね~<br>[space]もしかして~",
-    "English": "Parmesan$n$\n@As promised, you brought me $red$10 |\\87\\1a$black$.$n$\nWell then, here's your oven, maybe.$n$\n$red$Talk to the oven and ask it to join you$black$, maybe.",
+    "English": "Parmesan$n$\n@As promised, you brought me $red$10 |\\87\\1as$black$.$n$\nWell then, here's your oven, maybe.$n$\n$red$Talk to the oven and ask it to join you$black$, maybe.",
     "Comments": "",
     "u8": [
       139,
@@ -108894,7 +108894,7 @@
   },
   {
     "Japanese": "\\8b\\c8MD職人・ウスター<br>「<span class=\"red\">フルーツ</span>で魔法の力が<br>[space]流れやすいようにするだ。<br>[space]<span class=\"red\">\\87\\75</span>やら、<br>[space]<span class=\"red\">\\87\\77</span>やら、<br>[space]いろいろあるでよ、<br>[space]いろんな<span class=\"red\">フルーツ</span>をためすと<br>[space]いいだーな。",
-    "English": "Worcestershire Sauce$n$\n@$red$Fruits$black$ let the magical juice flow smoothly.$n$\nThere's a lot of types such as $red$|\\87\\75$black$ and $red$|\\87\\77$black$. You should try out a variety of different $red$fruits$black$.",
+    "English": "Worcestershire$n$\n@$red$Fruits$black$ let the magical juice flow smoothly.$n$\nThere's a lot of types such as $red$|\\87\\75$black$ and $red$|\\87\\77$black$. You should try out a variety of different $red$fruits$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -112291,7 +112291,7 @@
   },
   {
     "Japanese": "\\8b\\1bマジックドール<br>「ミョィィィィィ~ン",
-    "English": "Magic doll$n$\n@Mignonette?",
+    "English": "Magic Doll$n$\n@Mignonette?",
     "Comments": "",
     "u8": [
       139,
@@ -135935,7 +135935,7 @@
   },
   {
     "Japanese": "\\8b\\bdヴォークスの男<br>「ああ、そうだ。",
-    "English": "Canin Man$n$\n@Yeah. She did.",
+    "English": "Canin$n$\n@Yeah. She did.",
     "Comments": "",
     "u8": [
       139,
@@ -138281,7 +138281,7 @@
   },
   {
     "Japanese": "[space][space]ジンジャーさんから<br>[space][space]<span class=\"red\">\\87\\fd</span>を<span class=\"red\">１０枚<br>[space][space]</span>受け取った",
-    "English": "Received $red$10 |\\87\\fd$black$ from Ginger.",
+    "English": "Received $red$10 |\\87\\fds$black$ from Ginger.",
     "Comments": "",
     "u8": [
       0,
@@ -139240,7 +139240,7 @@
   },
   {
     "Japanese": "[space][space]\\85\\0たちは、<br>[space][space]今までのことをすべて話し‥‥<br>\\82[space][space]ジンジャーさんから受け取った<br>[space][space]<span class=\"red\">\\87\\fd</span><span class=\"red\">１０枚</span>を<br>[space][space]シナモンにわたした。[space][space]",
-    "English": "\\85\\00 and the others explained everything that has happened so far...$n$\nThey handed the $red$10 |\\87\\fd$black$ that Ginger gave them to Cinnamon.",
+    "English": "\\85\\00 and the others explained everything that has happened so far...$n$\nThey handed the $red$10 |\\87\\fds$black$ that Ginger gave them to Cinnamon.",
     "Comments": "",
     "u8": [
       0,
@@ -140359,7 +140359,7 @@
   },
   {
     "Japanese": "\\8b\\c8MD職人・ウスター<br>「あ、そっだなや、わすれてだ。<br>[space]金さわたしとぐ。<br>[space]<span class=\"red\">\\87\\f9</span>さ<span class=\"red\">２０枚</span>あるだ。<br>[space]どこさの店かでブラーにかえて、<br>[space]好きに使うとええだ。<br>[space]ところでなんか聞いとくことは<br>[space]なかんべか?",
-    "English": "Worcestershire$n$\n@Ah, that's right, I forgot. Let me pay you.$n$\nHere's $red$20 |\\87\\f9$black$. You can exchange it for Bura at a store and then use it however you like.$n$\nBy the way, is there anything you'd like to ask me?",
+    "English": "Worcestershire$n$\n@Ah, that's right, I forgot. Let me pay you.$n$\nHere's $red$20 |\\87\\f9s$black$. You can exchange it for Bura at a store and then use it however you like.$n$\nBy the way, is there anything you'd like to ask me?",
     "Comments": "",
     "u8": [
       139,
@@ -143637,7 +143637,7 @@
   },
   {
     "Japanese": "\\8b\\c5ブラウニーの道具屋<br>「金が足りんですじゃ。",
-    "English": "Brownie salesman$n$ \n@You don't have enough money.",
+    "English": "Brownie salesman$n$\n@You don't have enough money.",
     "Comments": "",
     "u8": [
       139,
@@ -151156,7 +151156,7 @@
   },
   {
     "Japanese": "\\8b\\93火の精霊・トースト<br>「こんちは。<br>[space]火の精霊・トーストです。<br>[space]出会ってすぐこう言うのも<br>[space]なんですが、<span class=\"red\">\\87\\f7</span>を<br>[space]<span class=\"red\">\\93枚</span>いただけませんか?",
-    "English": "Toasty$n$\n@Hello. I'm the fire spirit, Toasty.$n$\nThis is sudden given that we just met, but could I have $red$$number$ |\\87\\f7$black$?",
+    "English": "Toasty$n$\n@Hello. I'm the fire spirit, Toasty.$n$\nThis is sudden given that we just met, but could I have $red$$number$ |\\87\\f7s$black$?",
     "Comments": "",
     "u8": [
       139,
@@ -154007,7 +154007,7 @@
   },
   {
     "Japanese": "\\8b\\9b毒の精霊・ブー<br>「<i>おこーんにーちワっ。<br>[space]毒の精霊・ブーざーんす。\\82<br>[space]ミーは、</i><span class=\"red\">\\87\\1f</span><i>が<br>[space]大好きなんざんす。<br>[space]もし[space]よろしかったら、<br>[space]</i><span class=\"red\">\\87\\1f</span><i>を</i><span class=\"red\">\\93個</span><i>ほど<br>[space]ゆずってもらえないざんすか?</i>",
-    "English": "Gloomy$n$\n@Heeellooo. I'm the poison spirit, Gloooomy.$n$\nI looove $red$|\\87\\1f$black$.$n$\nIf poooossible, could you give meeeee $red$$number$ |\\87\\1f$black$?",
+    "English": "Gloomy$n$\n@Heeellooo. I'm the poison spirit, Gloooomy.$n$\nI looove $red$|\\87\\1f$black$.$n$\nIf poooossible, could you give meeeee $red$$number$ |\\87\\1fs$black$?",
     "Comments": "",
     "u8": [
       139,
@@ -154661,7 +154661,7 @@
   },
   {
     "Japanese": "\\8b\\9d美の精霊・パウダー<br>「われは[space]美の精霊・パウダー‥‥<br>[space]われは[space]のぞむ‥‥<br>[space]そなたが<span class=\"red\">\\87\\fe</span>を<span class=\"red\">\\93個</span><br>[space]われにあたえんことを‥‥",
-    "English": "Pretty$n$\n@I am the beauty spirit Pretty...$n$\nWhat I desire is...$pause$ for you to give me $red$$number$ |\\87\\fe$black$...",
+    "English": "Pretty$n$\n@I am the beauty spirit Pretty...$n$\nWhat I desire is...$pause$ for you to give me $red$$number$ |\\87\\fes$black$...",
     "Comments": "",
     "u8": [
       139,
@@ -155096,7 +155096,7 @@
   },
   {
     "Japanese": "\\8b\\9c刃の精霊・スラッシュ<br>「それがしは[space]刃の精霊<br>[space]名はスラッシュ。<br>[space]戦いの時、力になってやる<br>[space]かわりに、<span class=\"red\">\\87\\fd</span>を<br>[space]<span class=\"red\">\\93枚</span>いただきたい。",
-    "English": "Edgy$n$\n@I am the blade spirit, Edgy.$n$\nIn exchange for lending you my power during battle, I would like $red$$number$ |\\87\\fd$black$.",
+    "English": "Edgy$n$\n@I am the blade spirit, Edgy.$n$\nIn exchange for lending you my power during battle, I would like $red$$number$ |\\87\\fds$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -155554,7 +155554,7 @@
   },
   {
     "Japanese": "\\8b\\95石の精霊・フリント<br>「オレは石の精霊・フリントで<br>[space]ごっつーん！！<br>[space]たのみがあるでごっつーん！！<br>[space]<span class=\"red\">\\87\\1a</span>が<span class=\"red\">\\93個</span><br>[space]欲しいでごっつーん！！<br>[space]ゆずって欲しいでごっつーん！！",
-    "English": "Rocky$n$\n@Pow! I'm the stone spirit Rocky!$n$\nPow! I have a favor to ask of you!$n$\nPow! I want $red$$number$ |\\87\\1a$black$!",
+    "English": "Rocky$n$\n@Pow! I'm the stone spirit Rocky!$n$\nPow! I have a favor to ask of you!$n$\nPow! I want $red$$number$ |\\87\\1as$black$!",
     "Comments": "",
     "u8": [
       139,
@@ -156132,7 +156132,7 @@
   },
   {
     "Japanese": "\\8b\\a2虫の精霊・バズ<br>「オイラ、虫の精霊・バズでちー。<br>[space]たのみがあるでちー。<br>[space]<span class=\"red\">\\87\\1c</span>が<span class=\"red\">\\93個</span><br>[space]欲しいでちー。<br>[space]くれでちー。",
-    "English": "Antsy$n$\n@I'm the bug spirit Antzzzy.$n$\nI have a requezzzt.$n$\nCould you give me $red$$number$ |\\87\\1c$black$? Buzzz",
+    "English": "Antsy$n$\n@I'm the bug spirit Antzzzy.$n$\nI have a requezzzt.$n$\nCould you give me $red$$number$ |\\87\\1cs$black$? Buzzz",
     "Comments": "",
     "u8": [
       139,
@@ -156523,7 +156523,7 @@
   },
   {
     "Japanese": "\\8b\\a1獣の精霊・ガル<br>「オイラ、獣の精霊・ガルでがす。<br>[space]たのみがあるでがす。<br>[space]オイラ、<span class=\"red\">\\87\\20</span>が<br>[space]<span class=\"red\">\\93個</span>欲しいでがす。<br>[space]ゆずってほしいでがす。",
-    "English": "Furry$n$\n@I'm the beast spirit, Furry.$n$\nI have a request for you. I'd like $red$$number$ |\\87\\20$black$. Could you give me them?",
+    "English": "Furry$n$\n@I'm the beast spirit, Furry.$n$\nI have a request for you. I'd like $red$$number$ |\\87\\20s$black$. Could you give me them?",
     "Comments": "",
     "u8": [
       139,
@@ -157115,7 +157115,7 @@
   },
   {
     "Japanese": "\\8b\\94水の精霊・フロー<br>「こんにちは。<br>[space]水の精霊・フローです。<br>[space]なんて言うか、この、<br>[space]<span class=\"red\">\\87\\fa</span>が<span class=\"red\">\\93枚</span><br>[space]ほしい時があるよね?<br>[space]もしそれが、今だとしたら、<br>[space]キミはゆずってくれるかい?",
-    "English": "Rainy$n$\n@Hello. I'm the water spirit Rainy.$n$\nHow do I say this, like, have you ever felt like asking for $red$$number$ |\\87\\fa$black$?$n$\nIf I were feeling like that this moment, would you mind giving me some?",
+    "English": "Rainy$n$\n@Hello. I'm the water spirit Rainy.$n$\nHow do I say this, like, have you ever felt like asking for $red$$number$ |\\87\\fas$black$?$n$\nIf I were feeling like that this moment, would you mind giving me some?",
     "Comments": "",
     "u8": [
       139,
@@ -167260,7 +167260,7 @@
   },
   {
     "Japanese": "\\8b\\c\\86\\2(Kirsche)<br>「ガナッシュ！！<br>[space]やめろ！！<br>[space]深追いするな！！",
-    "English": "\\86\\02$n$\n@$Ganache$! Stop it! You're don't need to chase it that far!",
+    "English": "\\86\\02$n$\n@$Ganache$! Stop it! You don't need to chase it that far!",
     "Comments": "",
     "u8": [
       139,
@@ -181009,7 +181009,7 @@
   },
   {
     "Japanese": "\\8b\\0[space][icon 0x0e]ミーロリ銀貨の数：\\93<br>[space][space]\\83ミーロリ銀貨２枚あげる<br>[space][space]\\83キャンセル\\84",
-    "English": "\\00\\0eNumber of Ignis Coins: $number$$n$\n$space$$space$$choice$Give 2 Ignis Coins$n$\n$space$$space$$choice$Cancel$end_choice$",
+    "English": "\\00\\0eIgnis Coins: $number$$n$\n$space$$space$$choice$Give 2 Ignis Coins$n$\n$space$$space$$choice$Cancel$end_choice$",
     "Comments": "",
     "u8": [
       139,
@@ -187990,7 +187990,7 @@
   },
   {
     "Japanese": "\\8b\\c1ニャムネルトの道具屋<br>「大きな声じゃ言えないが<br>[space]‥‥<br>[space]‥‥‥の[space]‥‥‥に<br>[space]‥‥‥が<br>[space]‥‥‥‥‥らしいぜ。",
-    "English": "Felin innkeeper$n$\n@I can't say this out loud but$n$\n...$pause$at the...$pause$of...$n$\nthere's a...$pause$they say.",
+    "English": "Felin shopkeeper$n$\n@I can't say this out loud but$n$\n...$pause$at the...$pause$of...$n$\nthere's a...$pause$they say.",
     "Comments": "",
     "u8": [
       139,
@@ -188871,7 +188871,7 @@
   },
   {
     "Japanese": "\\8b\\ab文鳥のオヤジ<br>「ここは<span class=\"red\">大浴場</span>\\82<br>[space]現在までにお泊まりになられた<br>[space]お客様の数は‥‥‥‥<br>[space]<span class=\"red\">\\93</span>人でございます。",
-    "English": "Ricebird$n$\n@This is the $red$Large Bathtub$black$.$n$\nThe number of guests who have visited here is...$n$\n$red$$number$$black$",
+    "English": "Ricebird$n$\n@This is the $red$Large Bath$black$.$n$\nThe number of guests who have visited here is...$n$\n$red$$number$$black$",
     "Comments": "",
     "u8": [
       139,
@@ -190752,7 +190752,7 @@
   },
   {
     "Japanese": "[space][space]\\83回復の泉[space][space][space][space]\\83大浴場<br>[space][space]\\83大岩温泉[space][space][space][space]\\83石灰棚温泉<br>[space][space]\\83五右衛門風呂[space][space]\\83そのた\\84",
-    "English": "$space$$space$$choice$Healing Springs\n$space$$space$$choice$Large Bathtub$n$\n$space$$space$$choice$Stone Spring\n$space$$space$$choice$Limestone Spring$n$\n$space$$space$$choice$Goemon Bath\n$space$$space$$choice$More\n$end_choice$",
+    "English": "$space$$space$$choice$Healing Springs\n$space$$space$$choice$Large Bath$n$\n$space$$space$$choice$Stone Spring\n$space$$space$$choice$Limestone$n$\n$space$$space$$choice$Goemon Bath\n$space$$space$$choice$More\n$end_choice$",
     "Comments": "",
     "u8": [
       0,
@@ -220086,7 +220086,7 @@
   },
   {
     "Japanese": "\\8b\\0[space][space]\\83こんにゃく様の村にいる<br>[space][space]\\83どこかでのたれ死んだ<br>[space][space]\\83わからない\\84",
-    "English": "$space$$space$$choice$He's in the putties' village$n$\n$space$$space$$choice$He hanged himself somewhere$n$\n$space$$space$$choice$I don't know\n$end_choice$",
+    "English": "$space$$space$$choice$He's in the putties' village$n$\n$space$$space$$choice$He dropped dead$n$\n$space$$space$$choice$I don't know\n$end_choice$",
     "Comments": "",
     "u8": [
       139,
@@ -224271,7 +224271,7 @@
   },
   {
     "Japanese": "\\8b\\3cでっかいけもの<br>「<i>ほが――――――――ッ！！</i>",
-    "English": "Giant creature$n$\n@Roaaar!",
+    "English": "Giant beast$n$\n@Roaaar!",
     "Comments": "",
     "u8": [
       139,
@@ -267331,7 +267331,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「ピップルスのバザーにようこそ！\\82<br>[space]<span class=\"red\">\\87\\87</span>と<span class=\"red\">\\87\\88</span>を<br>[space]あつかっています。<br>[space]どちらも<span class=\"red\">\\87\\19</span>５個で<br>[space]いいですよ。",
-    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\87$black$ and $red$|\\87\\88$black$.$n$\nThey both will cost you 5 $red$|\\87\\19$black$.",
+    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\87$black$ and $red$|\\87\\88$black$.$n$\nThey both will cost you 5 $red$|\\87\\19s$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -267456,7 +267456,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「ピップルスのバザーにようこそ！\\82<br>[space]<span class=\"red\">\\87\\89</span>と<span class=\"red\">\\87\\8a</span>を<br>[space]あつかっています。<br>[space]どちらも<span class=\"red\">\\87\\19</span>５個で<br>[space]いいですよ。",
-    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\89$black$ and $red$|\\87\\8a$black$.$n$\nThey both will cost you 5 $red$|\\87\\19$black$.",
+    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\89$black$ and $red$|\\87\\8a$black$.$n$\nThey both will cost you 5 $red$|\\87\\19s$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -267581,7 +267581,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「ピップルスのバザーにようこそ！\\82<br>[space]<span class=\"red\">\\87\\8b</span>と<span class=\"red\">\\87\\8c</span>を<br>[space]あつかっています。<br>[space]どちらも<span class=\"red\">\\87\\19</span>５個で<br>[space]いいですよ。",
-    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\8b$black$ and $red$|\\87\\8c$black$.$n$\nThey both will cost you 5 $red$|\\87\\19$black$.",
+    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\8b$black$ and $red$|\\87\\8c$black$.$n$\nThey both will cost you 5 $red$|\\87\\19s$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -267706,7 +267706,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「ピップルスのバザーにようこそ！\\82<br>[space]<span class=\"red\">\\87\\8d</span>と<span class=\"red\">\\87\\8e</span>を<br>[space]あつかっています。<br>[space]どちらも<span class=\"red\">\\87\\19</span>５個で<br>[space]いいですよ。",
-    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\8d$black$ and $red$|\\87\\8e$black$.$n$\nThey both will cost you 5 $red$|\\87\\19$black$.",
+    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\8d$black$ and $red$|\\87\\8e$black$.$n$\nThey both will cost you 5 $red$|\\87\\19s$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -267831,7 +267831,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「ピップルスのバザーにようこそ！\\82<br>[space]<span class=\"red\">\\87\\8f</span>と<span class=\"red\">\\87\\90</span>を<br>[space]あつかっています。<br>[space]どちらも<span class=\"red\">\\87\\19</span>５個で<br>[space]いいですよ。",
-    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\8f$black$ and $red$|\\87\\90$black$.$n$\nThey both will cost you 5 $red$|\\87\\19$black$.",
+    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\8f$black$ and $red$|\\87\\90$black$.$n$\nThey both will cost you 5 $red$|\\87\\19s$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -267956,7 +267956,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「ピップルスのバザーにようこそ！\\82<br>[space]<span class=\"red\">\\87\\91</span>と<span class=\"red\">\\87\\92</span>を<br>[space]あつかっています。<br>[space]どちらも<span class=\"red\">\\87\\19</span>５個で<br>[space]いいですよ。",
-    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\91$black$ and $red$|\\87\\92$black$.$n$\nThey both will cost you 5 $red$|\\87\\19$black$.",
+    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\91$black$ and $red$|\\87\\92$black$.$n$\nThey both will cost you 5 $red$|\\87\\19s$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -268081,7 +268081,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「ピップルスのバザーにようこそ！\\82<br>[space]<span class=\"red\">\\87\\93</span>と<span class=\"red\">まつぼっくり</span>を<br>[space]あつかっています。<br>[space]どちらも<span class=\"red\">\\87\\19</span>５個で<br>[space]いいですよ。",
-    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\93$black$ and $red$Pinecones$black$.$n$\nThey both will cost you 5 $red$|\\87\\19$black$.",
+    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\93$black$ and $red$Pinecones$black$.$n$\nThey both will cost you 5 $red$|\\87\\19s$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -268216,7 +268216,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「ピップルスのバザーにようこそ！\\82<br>[space]<span class=\"red\">\\87\\94</span>と<span class=\"red\">\\87\\95</span>を<br>[space]あつかっています。<br>[space]どちらも<span class=\"red\">\\87\\1a</span>５個で<br>[space]いいですよ。",
-    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\94$black$ and $red$|\\87\\95$black$.$n$\nThey both will cost you 5 $red$|\\87\\1a$black$.",
+    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\94$black$ and $red$|\\87\\95$black$.$n$\nThey both will cost you 5 $red$|\\87\\1as$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -269718,7 +269718,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「ネズミのバザーにようこそ！<br>[space]<span class=\"red\">\\87\\96</span>、ありますよ。<br>[space]<span class=\"red\">\\87\\1b</span>５個で<br>[space]いかがですか?",
-    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\96$black$.$n$\nHow about it for 5 $red$|\\87\\1b$black$?",
+    "English": "Souris$n$\n@Welcome to the Souris bazaar!$n$\nWe have $red$|\\87\\96$black$.$n$\nHow about it for 5 $red$|\\87\\1bs$black$?",
     "Comments": "Is this a typo in the Japanese...? Why ネズミ and not ピップルス?",
     "u8": [
       139,
@@ -270457,7 +270457,7 @@
   },
   {
     "Japanese": "[space][space]\\83<span class=\"red\">ラ・ロッシュ</span>の外へ出る<br>[space][space]\\83キャンセル\\84",
-    "English": "$space$$space$$choice$Exit the $red$$ラロッシュの塔$$black$\n$space$$space$$choice$Cancel$end_choice$",
+    "English": "$space$$space$$choice$Exit the $red$$ラロッシュの塔$$black$$n$\n$space$$space$$choice$Cancel$end_choice$",
     "Comments": "",
     "u8": [
       0,
@@ -282609,7 +282609,7 @@
   },
   {
     "Japanese": "\\8b\\d3旅のこんにゃく様<br>「地下から声がするぺたん！！<br>[space]ブキミな声がするぺたん！！",
-    "English": "Traveling puppet$n$\n@A voice is coming from underground!$n$\nA creepy voice!",
+    "English": "Traveling Putty$n$\n@A voice is coming from underground!$n$\nA creepy voice!",
     "Comments": "",
     "u8": [
       139,
@@ -284995,7 +284995,7 @@
   },
   {
     "Japanese": "[space][space]\\83文鳥ケ原まで行く<br>[space][space]\\83キャンセル\\84",
-    "English": "$space$$space$$choice$Go to the Ricebird Plains\n$space$$space$$choice$Cancel$end_choice$",
+    "English": "$space$$space$$choice$Go to the Ricebird Plains$n$\n$space$$space$$choice$Cancel$end_choice$",
     "Comments": "",
     "u8": [
       0,
@@ -285040,7 +285040,7 @@
   },
   {
     "Japanese": "\\8b\\c6ピップルス<br>「コインがなきゃ、ラロッシュの塔<br>[space]には入れねぇぜ。<br>[space]オレが<span class=\"red\">\\87\\19</span>３個と<br>[space]交換に、<span class=\"red\">\\87\\f7</span>を１個<br>[space]ゆずってやるよ。",
-    "English": "Souris$n$\n@If you don't have coins you won't be able to enter the $ラロッシュの塔$.$n$\nIf you trade 3 $red$|\\87\\19$black$ with me, I'll give you 1 $red$|\\87\\f7$black$.",
+    "English": "Souris$n$\n@If you don't have coins you won't be able to enter the $ラロッシュの塔$.$n$\nIf you trade 3 $red$|\\87\\19s$black$ with me, I'll give you 1 $red$|\\87\\f7$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -297119,7 +297119,7 @@
   },
   {
     "Japanese": "[space][space]\\83文鳥ケ原まで行く<br>[space][space]\\83塔の出口まで行く<br>[space][space]\\83キャンセル\\84",
-    "English": "$space$$space$$choice$Go to the Ricebird Plains\n$space$$space$$choice$Go to the tower exit\n$space$$space$$choice$Cancel$end_choice$",
+    "English": "$space$$space$$choice$Go to the Ricebird Plains$n$\n$space$$space$$choice$Go to the tower exit$n$\n$space$$space$$choice$Cancel$end_choice$",
     "Comments": "",
     "u8": [
       0,
@@ -305837,7 +305837,7 @@
   },
   {
     "Japanese": "[space][space]\\83遺跡の入口まで行く<br>[space][space]\\83キャンセル\\84",
-    "English": "$space$$space$$choice$Go to the ruins' entrance\n$space$$space$$choice$Cancel$end_choice$",
+    "English": "$space$$space$$choice$Go to the ruins' entrance$n$\n$space$$space$$choice$Cancel$end_choice$",
     "Comments": "",
     "u8": [
       0,
@@ -305884,7 +305884,7 @@
   },
   {
     "Japanese": "[space][space]\\83宮殿の入口まで行く<br>[space][space]\\83キャンセル\\84",
-    "English": "$space$$space$$choice$Go to the palace entrance\n$space$$space$$choice$Cancel$end_choice$",
+    "English": "$space$$space$$choice$Go to the palace entrance$n$\n$space$$space$$choice$Cancel$end_choice$",
     "Comments": "",
     "u8": [
       0,
@@ -313060,7 +313060,7 @@
   },
   {
     "Japanese": "\\8b\\0[space]カエルグミ合計：\\93個<br>[space][space]\\83<span class=\"red\">カエルグミ</span>を全部捨てる<br>[space][space]\\83キャンセル\\84",
-    "English": "Number of gummy frogs: $number$$n$\n$space$$space$$choice$Discard all $red$gummy frogs$black$$n$\n$space$$space$$choice$Cancel\n$end_choice$",
+    "English": "Gummy frogs: $number$$n$\n$space$$space$$choice$Discard all $red$gummy frogs$black$$n$\n$space$$space$$choice$Cancel\n$end_choice$",
     "Comments": "",
     "u8": [
       139,
@@ -333645,7 +333645,7 @@
   },
   {
     "Japanese": "[space][space]\\83ダンジョンの外へ出る<br>[space][space]\\83ガスパチョ村へ行く<br>[space][space]\\83キャンセル\\84",
-    "English": "$space$$space$$choice$Go outside the dungeon\n$space$$space$$choice$Go to Gazpacho Village\n$space$$space$$choice$Cancel\n$end_choice$",
+    "English": "$space$$space$$choice$Go outside the dungeon$n$\n$space$$space$$choice$Go to Gazpacho Village$n$\n$space$$space$$choice$Cancel\n$end_choice$",
     "Comments": "",
     "u8": [
       0,
@@ -460824,7 +460824,7 @@
   },
   {
     "Japanese": "\\8b\\0ミミズグミ所持数合計：\\93個<br>[space][space]\\83<span class=\"red\">ミミズグミをすべて</span>捨てる<br>[space][space]\\83<span class=\"red\">パウダー１体と永久に</span>別れる\\84",
-    "English": "Number of gummy worms: $number$$n$\n$space$$space$$choice$$red$Toss all gummy worms$black$$n$\n$space$$space$$choice$$red$Part with 1 Pretty$black$\n$end_choice$",
+    "English": "Gummy worms: $number$$n$\n$space$$space$$choice$$red$Toss all gummy worms$black$$n$\n$space$$space$$choice$$red$Part with 1 Pretty$black$\n$end_choice$",
     "Comments": "",
     "u8": [
       139,
@@ -460986,7 +460986,7 @@
   },
   {
     "Japanese": "\\8b\\0<span class=\"red\">パウダーと別れますか?</span>（残<span class=\"red\">\\93体</span>）<br>[space][space]\\83はい<br>[space][space]\\83いいえ\\84",
-    "English": "$red$Part with Pretty?$black$ ($red$$number$$black$ left)$n$\n$space$$space$$choice$Yes$n$\n$space$$space$$choice$No\n$end_choice$",
+    "English": "$red$Give up Pretty?$black$ ($red$$number$$black$)$n$\n$space$$space$$choice$Yes$n$\n$space$$space$$choice$No\n$end_choice$",
     "Comments": "",
     "u8": [
       139,
@@ -471541,7 +471541,7 @@
   },
   {
     "Japanese": "[space][space]\\83死の回廊出口へ行く<br>[space][space]\\83さっきの場所へ戻る<br>[space][space]\\83キャンセル\\84",
-    "English": "$space$$space$$choice$Exit the $死の回廊$\n$space$$space$$choice$Return to the place before\n$space$$space$$choice$Cancel$end_choice$",
+    "English": "$space$$space$$choice$Exit the $死の回廊$$n$\n$space$$space$$choice$Go back to before$n$\n$space$$space$$choice$Cancel$end_choice$",
     "Comments": "",
     "u8": [
       0,
@@ -479232,7 +479232,7 @@
   },
   {
     "Japanese": "\\8b\\dbキヤキスのツボ・クニウギュ<br>「我はキヤキスのツボ。<br>[space]生命の再生を司る者。<br>[space]そなたの持っておる<br>[space]<span class=\"red\">\\87\\19全て</span>と<br>[space]<span class=\"red\">\\87\\13１個</span>を交換しよう。",
-    "English": "Feeb$n$\n@I'm an $キヤキスのツボ$.$n$\nI rule over rebirths.$n$\nI will trade you $red$1 |\\87\\13$black$ for $red$all of your |\\87\\19$black$.",
+    "English": "Feeb$n$\n@I'm an $キヤキスのツボ$.$n$\nI rule over rebirths.$n$\nI will trade you $red$1 |\\87\\13$black$ for $red$all of your |\\87\\19s$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -479372,7 +479372,7 @@
   },
   {
     "Japanese": "\\8b\\dbキヤキスのツボ・クギンシュ<br>「我はキヤキスのツボ。<br>[space]生命の再生を司る者。<br>[space]そなたの持っておる<br>[space]<span class=\"red\">\\87\\1a全て</span>と<br>[space]<span class=\"red\">\\87\\13２個</span>を交換しよう。",
-    "English": "Nokiad$n$\n@I'm an $キヤキスのツボ$.$n$\nI rule over rebirths.$n$\nI will trade you $red$2 |\\87\\13$black$ for $red$all of your |\\87\\1a$black$.",
+    "English": "Nokiad$n$\n@I'm an $キヤキスのツボ$.$n$\nI rule over rebirths.$n$\nI will trade you $red$2 |\\87\\13s$black$ for $red$all of your |\\87\\1as$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -479512,7 +479512,7 @@
   },
   {
     "Japanese": "\\8b\\dbキヤキスのツボ・フート<br>「我はキヤキスのツボ。<br>[space]生命の再生を司る者。<br>[space]そなたの持っておる<br>[space]<span class=\"red\">\\87\\1b全て</span>と<br>[space]<span class=\"red\">\\87\\13３個</span>を交換しよう。",
-    "English": "Elppa$n$\n@I'm an $キヤキスのツボ$.$n$\nI rule over rebirths.$n$\nI will trade you $red$3 |\\87\\13$black$ for $red$all of your |\\87\\1b$black$.",
+    "English": "Elppa$n$\n@I'm an $キヤキスのツボ$.$n$\nI rule over rebirths.$n$\nI will trade you $red$3 |\\87\\13s$black$ for $red$all of your |\\87\\1bs$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -479648,7 +479648,7 @@
   },
   {
     "Japanese": "\\8b\\dbキヤキスのツボ・キタラッシ<br>「我はキヤキスのツボ。<br>[space]生命の再生を司る者。<br>[space]そなたの持っておる<br>[space]<span class=\"red\">\\87\\1c全て</span>と<br>[space]<span class=\"red\">\\87\\13２個</span>を交換しよう。",
-    "English": "Seldoon$n$\n@I'm an $キヤキスのツボ$.$n$\nI rule over rebirths.$n$\nI will trade you $red$2 |\\87\\13$black$ for $red$all of your |\\87\\1c$black$.",
+    "English": "Seldoon$n$\n@I'm an $キヤキスのツボ$.$n$\nI rule over rebirths.$n$\nI will trade you $red$2 |\\87\\13s$black$ for $red$all of your |\\87\\1cs$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -479788,7 +479788,7 @@
   },
   {
     "Japanese": "\\8b\\dbキヤキスのツボ・ケタイーシ<br>「我はキヤキスのツボ。<br>[space]生命の再生を司る者。<br>[space]そなたの持っておる<br>[space]<span class=\"red\">\\87\\1d全て</span>と<br>[space]<span class=\"red\">\\87\\13４個</span>を交換しよう。",
-    "English": "Moorhsum$n$\n@I'm an $キヤキスのツボ$.$n$\nI rule over rebirths.$n$\nI will trade you $red$4 |\\87\\13$black$ for $red$all of your |\\87\\1d$black$.",
+    "English": "Moorhsum$n$\n@I'm an $キヤキスのツボ$.$n$\nI rule over rebirths.$n$\nI will trade you $red$4 |\\87\\13s$black$ for $red$all of your |\\87\\1ds$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -481896,7 +481896,7 @@
   },
   {
     "Japanese": "\\8b\\0\\94所持数：\\93<br>[space][space]\\83<span class=\"red\">\\87\\13１個</span>と交換する<br>[space][space]\\83キャンセル\\84",
-    "English": "$var_item$Amount: $number$$n$\n$space$$space$$choice$$red$Trade for 1 |\\87\\13$black$$n$\n$space$$space$$choice$Cancel\n$end_choice$",
+    "English": "$var_item$Amount: $number$$n$\n$space$$space$$choice$$red$Get 1 |\\87\\13$black$$n$\n$space$$space$$choice$Cancel\n$end_choice$",
     "Comments": "",
     "u8": [
       139,
@@ -481956,7 +481956,7 @@
   },
   {
     "Japanese": "\\8b\\0\\94所持数：\\93<br>[space][space]\\83<span class=\"red\">\\87\\13２個</span>と交換する<br>[space][space]\\83キャンセル\\84",
-    "English": "$var_item$Amount: $number$$n$\n$space$$space$$choice$$red$Trade for 2 |\\87\\13$black$$n$\n$space$$space$$choice$Cancel\n$end_choice$",
+    "English": "$var_item$Amount: $number$$n$\n$space$$space$$choice$$red$Get 2 |\\87\\13s$black$$n$\n$space$$space$$choice$Cancel\n$end_choice$",
     "Comments": "",
     "u8": [
       139,
@@ -482016,7 +482016,7 @@
   },
   {
     "Japanese": "\\8b\\0\\94所持数：\\93<br>[space][space]\\83<span class=\"red\">\\87\\13３個</span>と交換する<br>[space][space]\\83キャンセル\\84",
-    "English": "$var_item$Amount: $number$$n$\n$space$$space$$choice$$red$Trade for 3 |\\87\\13$black$$n$\n$space$$space$$choice$Cancel\n$end_choice$",
+    "English": "$var_item$Amount: $number$$n$\n$space$$space$$choice$$red$Get 3 |\\87\\13s$black$$n$\n$space$$space$$choice$Cancel\n$end_choice$",
     "Comments": "",
     "u8": [
       139,
@@ -482076,7 +482076,7 @@
   },
   {
     "Japanese": "\\8b\\0\\94所持数：\\93<br>[space][space]\\83<span class=\"red\">\\87\\13４個</span>と交換する<br>[space][space]\\83キャンセル\\84",
-    "English": "$var_item$Amount: $number$$n$\n$space$$space$$choice$$red$Trade for 4 |\\87\\13$black$$n$\n$space$$space$$choice$Cancel\n$end_choice$",
+    "English": "$var_item$Amount: $number$$n$\n$space$$space$$choice$$red$Get 4 |\\87\\13s$black$$n$\n$space$$space$$choice$Cancel\n$end_choice$",
     "Comments": "",
     "u8": [
       139,

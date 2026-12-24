@@ -151,6 +151,13 @@ def check_against_japanese(entry):
         return {int(code, 16) for code in re.findall(r"\\87\\([0-9a-fA-F]{1,2})", text)}
     if items(japanese) != items(english):
         problems.append("Item codes \\87\\xx differ from Japanese")
+
+    # More choices on a line than in Japanese means that a $n$ is missing.
+    def choices_per_line(text, newline, choice):
+        return max(len(re.findall(choice, line)) for line in re.split(newline, text))
+    if (choices_per_line(english, r"\$n\$|\\80", r"\$choice\$|\\83") >
+            choices_per_line(entry.get("Japanese", ""), r"<br>", r"\\83")):
+        problems.append("Missing $n$ between choices")
     return problems
 
 def check_text_json(filepath, macros):

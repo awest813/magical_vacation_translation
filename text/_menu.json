@@ -11266,7 +11266,7 @@
       ]
     },
     {
-      "English": "It tastes like apple. Heals$N$\n30 HP.",
+      "English": "It tastes like melon. Heals$N$\n30 HP.",
       "Japanese": "なぜかメロンの味がするぞ。\\fe\\ffHP３０ポイント回復。\\ff\\ff",
       "Comments": "",
       "u8": [
@@ -12198,7 +12198,7 @@
       ]
     },
     {
-      "English": "A bomb that envelopes with$N$\nthe power of love.",
+      "English": "A bomb that envelops with$N$\nthe power of love.",
       "Japanese": "愛の力を封じ込めた玉だ。\\fe\\ff精霊に帰ってもらえるぞ。\\ff\\ff",
       "Comments": "",
       "u8": [
@@ -13977,7 +13977,7 @@
       ]
     },
     {
-      "English": "The lens are crafted from$N$\nglossy fluorite.",
+      "English": "The lenses are crafted from$N$\nglossy fluorite.",
       "Japanese": "うでに装備するアイテム。\\fe\\ffすきとおった石のレンズだ。\\ff\\ff",
       "Comments": "",
       "u8": [
@@ -14800,7 +14800,7 @@
       ]
     },
     {
-      "English": "The grip on these shoes$N$\nprevent slips.",
+      "English": "The grip on these shoes$N$\nprevents slips.",
       "Japanese": "あしに装備するアイテムだ。\\fe\\ffしっかりグリップするぞ。\\ff\\ff",
       "Comments": "",
       "u8": [
@@ -25902,7 +25902,7 @@
       ]
     },
     {
-      "English": "Hits 1 foe.$N$\nPower: 10 + ATK down.",
+      "English": "Hits 1 foe.$N$\nPower: 10 + ATK down",
       "Japanese": "敵１体をかぶとむしが襲う。\\fe\\ff威力は１０＋力ダウン大。\\ff\\ff",
       "Comments": "",
       "u8": [
@@ -26675,7 +26675,7 @@
       ]
     },
     {
-      "English": "Summon 1 Rainy.",
+      "English": "Summons 1 Rainy.",
       "Japanese": "水の精霊・フローを呼び出す\\fe\\ff魔法だ。\\ff\\ff",
       "Comments": "",
       "u8": [
@@ -28637,7 +28637,7 @@
       ]
     },
     {
-      "English": "Heals an ally's HP.",
+      "English": "Heals an ally's HP.$N$\nMore MP used, more healed.",
       "Japanese": "味方１人のHPを回復する。\\fe\\ff使ったMPが多いほど効果大。\\ff\\ff",
       "Comments": "",
       "u8": [
@@ -28702,7 +28702,7 @@
       ]
     },
     {
-      "English": "Heals an ally's MP.",
+      "English": "Heals an ally's MP.$N$\nMore MP used, more restored.",
       "Japanese": "味方１人のMPを回復する。\\fe\\ff使ったMPが多いほど効果大。\\ff\\ff",
       "Comments": "",
       "u8": [
@@ -28767,7 +28767,7 @@
       ]
     },
     {
-      "English": "Heals all allies' HP.",
+      "English": "Heals all allies' HP.$N$\nMore MP used, more healed.",
       "Japanese": "味方全✈のHPを回復する。\\fe\\ff使ったMPが多いほど効果大。\\ff\\ff",
       "Comments": "",
       "u8": [
@@ -32573,7 +32573,7 @@
       ]
     },
     {
-      "English": "Elemental stickers boost $N$\nmagic defense.",
+      "English": "Elemental stickers boost$N$\nmagic defense.",
       "Japanese": "属性シールをはることで\\fe\\ff魔法ぼうぎょをアップするぞ。\\ff\\ff",
       "Comments": "",
       "u8": [
@@ -33181,7 +33181,7 @@
       ]
     },
     {
-      "English": "Magic Doll's amplify the$N$\nbewitched soul's power.",
+      "English": "Magic Dolls amplify the$N$\nbewitched soul's power.",
       "Japanese": "MDパワーは入魂したキャラの\\fe\\ff能力とパワー倍率できまるぞ。\\ff\\ff",
       "Comments": "",
       "u8": [
