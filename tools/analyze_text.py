@@ -152,6 +152,14 @@ def check_against_japanese(entry):
     if items(japanese) != items(english):
         problems.append("Item codes \\87\\xx differ from Japanese")
 
+    # Dialogue with a portrait needs a name, a line break and the text after @.
+    # Boxes lacking one of these may be behind the freezes players reported.
+    if re.match(r"\\8b\\[0-9a-f]{1,2}[^「]*「", japanese):
+        if not re.match(r"[^@]+(\$n\$|\\80)\n?@.*\S", english, re.DOTALL):
+            problems.append("Dialogue isn't of the form name$n$@text")
+    if english.endswith("UNTRANSLATED"):
+        problems.append("Untranslated")
+
     # More choices on a line than in Japanese means that a $n$ is missing.
     def choices_per_line(text, newline, choice):
         return max(len(re.findall(choice, line)) for line in re.split(newline, text))

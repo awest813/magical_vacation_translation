@@ -42769,7 +42769,7 @@
   },
   {
     "Japanese": "\\8b\\16\\86\\c(Arancia)<br>「できないって‥‥[space]どうして~<br>[space]どうしてなのよ~?",
-    "English": "\\86\\0c$n$\n@What...why can't you do it?$n$\nWhy?",
+    "English": "\\86\\0c$n$\n@What... why can't you do it?$n$\nWhy?",
     "Comments": "",
     "u8": [
       139,
@@ -137364,7 +137364,7 @@
   },
   {
     "Japanese": "\\8b\\beシナモン<br>「‥‥なに??<br>[space]‥‥なんのこと??<br>[space]‥‥なんなの??<br>[space]わからない‥‥",
-    "English": "Cinnamon$n$\n@...what?$n$\n...what are you talking about?$n$\n...what do you mean?$n$\nI don't understand...",
+    "English": "Cinnamon$n$\n@...What?$n$\n...What are you talking about?$n$\n...what do you mean?$n$\nI don't understand...",
     "Comments": "",
     "u8": [
       139,
@@ -190662,7 +190662,7 @@
   },
   {
     "Japanese": "\\8b\\ab「現在までにお泊まりになられた<br>[space]お客様の数は‥‥‥‥<br>[space]<span class=\"red\">\\93</span>人でございます。",
-    "English": "@The number of guests who have visited here is...$n$\n$red$$number$$black$",
+    "English": "Ricebird$n$\n@The number of guests who have visited here is...$n$\n$red$$number$$black$",
     "Comments": "",
     "u8": [
       139,
@@ -205125,7 +205125,7 @@
   },
   {
     "Japanese": "\\8b\\1a\\86\\10(Sesame)<br>「ぺたーん[space]とか‥‥。<br>[space]ぺたこーん[space]とか‥‥。<br>[space]‥‥‥‥‥。",
-    "English": "\\86\\10$n$\n@UNTRANSLATED",
+    "English": "\\86\\10$n$\n@Something that goes *splat*...$n$\nOr maybe *sploing*...$n$\n...",
     "Comments": "TODO: decide on traveling putty's speech style.",
     "u8": [
       139,
@@ -205366,7 +205366,7 @@
   },
   {
     "Japanese": "\\8b\\d3こんにゃく様<br>「ハァ‥‥<br>\\82[space]いや、実は私、<br>[space]<span class=\"red\">\\87\\d</span>をさがして<br>[space]旅をしているんでぺたん。<br>[space]このプレーンには、どこにも<br>[space]売ってないのがわかったで<br>[space]ぺたん。<br>[space]しょうがないでぺたん。\\82<br>[space]ハァ‥‥。\\82<br>[space]タメイキ[space]タメイキ。",
-    "English": "Traveling Putty$n$\n@*sigh*$n$\nYou see, I've traveling around in search of a $red$|\\87\\0d$black$.$n$\nI guess I've learned that they're not sold anywhere in this realm.$n$\nI guess there's nothing I can do about it.$n$\n*sigh*...$n$\nInhale...exhale...",
+    "English": "Traveling Putty$n$\n@*sigh*$n$\nYou see, I've been traveling around in search of a $red$|\\87\\0d$black$.$n$\nI guess I've learned that they're not sold anywhere in this realm.$n$\nI guess there's nothing I can do about it.$n$\n*sigh*...$n$\nInhale...exhale...",
     "Comments": "",
     "u8": [
       139,
@@ -248606,7 +248606,7 @@
   },
   {
     "Japanese": "\\8b\\a7パイライト<br>「<i>ぶっしつかいは、１０００年ほど<br>[space]まえにブラウニーがつくった。</i>",
-    "English": "Pyrite$n$\n@Brownies arrived in the material realm over 1000 years ago.",
+    "English": "Pyrite$n$\n@The material realm was created by Brownies around 1000 years ago.",
     "Comments": "",
     "u8": [
       139,
@@ -248691,7 +248691,7 @@
   },
   {
     "Japanese": "\\8b\\a7パイライト<br>「<i>はーっはっはっは。<br>[space]この、ばかちんがーっ！<br>[space]さとらんかい。</i>",
-    "English": "Pyrite$n$\n@UNTRANSLATED",
+    "English": "Pyrite$n$\n@Hahahaha!$n$\nYou fool!$n$\nBecome enlightened already.",
     "Comments": "Todo: untranslated",
     "u8": [
       139,
@@ -249478,7 +249478,7 @@
   },
   {
     "Japanese": "\\8b\\a7パイライト<br>「<i>プは、プちゅうせんのプ！<br>[space]ぷちゅうせんのプ！</i>",
-    "English": "Pyrite$n$\n@UNTRANSLATED",
+    "English": "Pyrite$n$\n@The pu is for pu-rize draw!$n$\nIt's a pu-rize draw!",
     "Comments": "TODO",
     "u8": [
       139,
@@ -282910,7 +282910,7 @@
   },
   {
     "Japanese": "\\8b\\35ヴァルカネイラ<br>「どうだ‥‥‥‥<br>[space]融合してみる気になったか?",
-    "English": "$ヴァルカネイラ$$n$\n@So...do you feel like fusing with me now?",
+    "English": "$ヴァルカネイラ$$n$\n@So... do you feel like fusing with me now?",
     "Comments": "",
     "u8": [
       139,
@@ -288340,7 +288340,7 @@
   },
   {
     "Japanese": "\\8b\\c8無名のドワーフ<br>「あにすっだ！！<br>[space]手にこぼれただ！！",
-    "English": "Dwarf$n$\n@It's my brother!$n$\nUNTRANSLATED",
+    "English": "Dwarf$n$\n@What are you doing?!$n$\nYou spilled it on my hand!",
     "Comments": "TODO: untranslated",
     "u8": [
       139,
@@ -378242,7 +378242,7 @@
   },
   {
     "Japanese": "\\8b\\d3<i>ウィトゲンシュタイン</i><br>「私たちは<i>しあわせ</i>を追求する<br>[space]こんにゃく様でぺたん。<br>[space]私が<i>しあわせ</i>だと感じるのは、<br>[space]ミミカキして、大きいミミカスが<br>[space]取れた時でぺたん。<br>[space]うっとり。",
-    "English": "Wittgenstein$n$\n@We are traveling putties that seek happiness.$n$\nI feel happy when I pick my teeth and am able to finally get that scrap of food out.$n$\nThat's right.",
+    "English": "Wittgenstein$n$\n@We are traveling putties that seek happiness.$n$\nI feel happy when I clean my ears and get a big piece of earwax out.$n$\nHow dreamy.",
     "Comments": "",
     "u8": [
       139,
@@ -378909,7 +378909,7 @@
   },
   {
     "Japanese": "\\8b\\d3<i>スピノザ</i><br>「私たちは<i>しあわせ</i>を追求する<br>[space]こんにゃく様でぺたん。<br>[space]指の先にささったトゲが<br>[space]抜けた時、<i>しあわせ</i>~と<br>[space]思ったでぺたん。",
-    "English": "Spinoza$n$\n@We are traveling putties seeking happiness.$n$\nI am happy when I cut my fingernails.",
+    "English": "Spinoza$n$\n@We are traveling putties seeking happiness.$n$\nI am happy when I finally get a splinter out of my finger.",
     "Comments": "",
     "u8": [
       139,
@@ -379055,7 +379055,7 @@
   },
   {
     "Japanese": "\\8b\\d3<i>フーコー</i><br>「ギャグを飛ばしたら、<br>[space]場がシラ~っとしたでぺたん。<br>[space]でも、そのシラ~っとした<br>[space]場の中で、えも言えぬ<br>[space]<i>しあわせ</i>を感じたでぺたん。<br>[space]その時、何かをきわめたな~<br>[space]と、思ったでぺたん。",
-    "English": "Foucault$n$\n@UNTRANSLATED",
+    "English": "Foucault$n$\n@I once told a joke and everyone went dead silent.$n$\nBut in that awkward silence, I felt an indescribable happiness.$n$\nAt that moment, I felt like I had mastered something.",
     "Comments": "TODO: untranslated",
     "u8": [
       139,
@@ -379261,7 +379261,7 @@
   },
   {
     "Japanese": "\\8b\\d3<i>ヘーゲル</i><br>「<i>しあわせ</i>な時と言えば、\\82<br>[space]ハナゲ抜いてテーブルの上に絵を<br>[space]描いてる時かなぁ。",
-    "English": "Hegel$n$\n@I feel happy when I pluck my eyebrows or when I draw pictures.",
+    "English": "Hegel$n$\n@I feel happy when I pluck my nose hairs and make pictures with them on the table.",
     "Comments": "",
     "u8": [
       139,
@@ -445426,7 +445426,7 @@
   },
   {
     "Japanese": "\\8b\\12\\86\\8(Lemon)<br>「グレイト！！<br>[space]ちょっとキツいけど‥‥‥‥<br>[space]なんとかなるだろ！！",
-    "English": "\\86\\08$n$\n@Great! Just great!$n$\nThis is kinda tough...but we'll manage!",
+    "English": "\\86\\08$n$\n@Great! Just great!$n$\nThis is kinda tough... but we'll manage!",
     "Comments": "",
     "u8": [
       139,
@@ -465613,7 +465613,7 @@
   },
   {
     "Japanese": "\\8b\\c8クアトロフォルマッジ<br>「あに言うだ。<br>[space]同じドワーフでねげ。<br>[space]ちょっくら機械を借りに<br>[space]行くくれー、かまわねべさ。",
-    "English": "Quattro Formaggi$n$\n@UNTRANSLATED",
+    "English": "Quattro Formaggi$n$\n@What are you talking about?$n$\nWe're all dwarfs, aren't we?$n$\nSurely it's fine if we just go and borrow a machine for a bit.",
     "Comments": "TODO: untranslated",
     "u8": [
       139,
@@ -475990,7 +475990,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「水のプレーンの住人よ。\\82<br>[space]だけど今はもう、<br>[space]水のプレーンにはいないの。<br>[space]闇のプレーンに何人かいるって<br>[space]話は聞いたことあるけど‥‥‥‥<br>[space]どうしてここに?",
-    "English": "\\86\\03$n$\n@Inhabitants of the Water Realm.$n$\nAlthough now, none of them exist there anymore.$n$\nI had heard there were a few left in the Dark Realm but...here?",
+    "English": "\\86\\03$n$\n@Inhabitants of the Water Realm.$n$\nAlthough now, none of them exist there anymore.$n$\nI had heard there were a few left in the Dark Realm but... here?",
     "Comments": "",
     "u8": [
       139,
@@ -486991,7 +486991,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「モンスターにギタイしている<br>[space]カエルを見つけると‥‥‥‥<br>[space]<span class=\"red\">キヤシカゥアのツボ</span>が要求<br>[space]するカエルの数が減ることが<br>[space]あるんだって。<br>[space]<span class=\"red\">緑のカエル</span>だったら<span class=\"red\">１個減る</span>けど<br>[space]<span class=\"red\">青のカエル</span>は<span class=\"red\">減らない</span>んだって。",
-    "English": "\\86\\03$n$\n@If you find a frog masquerading as a monster...the number of frogs the $red$$キヤシカゥアのツボ$$black$ requests goes down she says. If it's a $red$green frog$black$, it'll go down by $red$1$black$ but if it's a $red$blue frog$black$ it $red$won't go down$black$ she says.",
+    "English": "\\86\\03$n$\n@If you find a frog masquerading as a monster... the number of frogs the $red$$キヤシカゥアのツボ$$black$ requests goes down she says. If it's a $red$green frog$black$, it'll go down by $red$1$black$ but if it's a $red$blue frog$black$ it $red$won't go down$black$ she says.",
     "Comments": "",
     "u8": [
       139,
@@ -494319,7 +494319,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「<span class=\"red\">キヤシカゥアのツボ</span>が要求する<br>[space]カエルの数は‥‥‥‥<br>[space]<span class=\"red\">緑のカエル</span>を入れると、<span class=\"red\">２個増え</span><br>[space]て、<span class=\"red\">青のカエル</span>を入れると<span class=\"red\">１個<br>[space]増える</span>‥‥‥‥。<br>[space]そして、<span class=\"red\">赤のカエル</span>を入れると<br>[space]<span class=\"red\">１個減る</span>。",
-    "English": "\\86\\03$n$\n@About the number of frogs the $キヤシカゥアのツボ$ asks for...$n$\nIt goes up by 2 if you offer a $red$green frog$black$, and up by 1 if you offer a $red$blue frog$black$...$n$\nIt goes down by 1 if you offer a $red$red frog$black$.",
+    "English": "\\86\\03$n$\n@The number of frogs the $red$$キヤシカゥアのツボ$$black$ requests... $red$increases by 2$black$ if you put in a $red$green frog$black$, $red$increases by 1$black$ if you put in a $red$blue frog$black$, and $red$decreases by 1$black$ if you put in a $red$red frog$black$.",
     "Comments": "This looks like an outtake",
     "u8": [
       139,
@@ -494525,7 +494525,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「<span class=\"red\">キヤシカゥアのツボ</span>が要求する<br>[space]カエルの数は‥‥‥‥<br>[space]<span class=\"red\">緑や青のカエル</span>を入れると、<br>[space]<span class=\"red\">１個増えて</span>、<span class=\"red\">赤のカエル</span>を<br>[space]入れると<span class=\"red\">１にもどる</span>‥‥‥。",
-    "English": "\\86\\03$n$\n@About the number of frogs the $キヤシカゥアのツボ$ asks for...$n$\nIt goes up by 1 if you offer a $red$green$black$ or $red$blue frog$black$, and goes back to 1 if you offer a $red$red frog$black$...",
+    "English": "\\86\\03$n$\n@The number of frogs the $red$$キヤシカゥアのツボ$$black$ requests... $red$increases by 1$black$ if you put in a $red$green frog$black$ or a $red$blue frog$black$, and $red$goes back to 1$black$ if you put in a $red$red frog$black$...",
     "Comments": "",
     "u8": [
       139,
@@ -494685,7 +494685,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「モンスターにギタイしている<br>[space]カエルを見つけると‥‥‥‥<br>[space]<span class=\"red\">キヤシカゥアのツボ</span>が要求<br>[space]するカエルの数が減るんだって。\\82<br>[space]<span class=\"red\">緑のカエル</span>なら<span class=\"red\">２個</span>、<br>[space]<span class=\"red\">青のカエル</span>なら<span class=\"red\">１個</span>。",
-    "English": "\\86\\03$n$\n@If you find a frog disguised as a monster...$n$\nThey say the $キヤシカゥアのツボ$ will ask for fewer frogs.$pause$$n$\n2 fewer for a $red$green frog$black$, and 1 fewer for a $red$blue frog$black$.",
+    "English": "\\86\\03$n$\n@If you find a frog masquerading as a monster... the number of frogs the $red$$キヤシカゥアのツボ$$black$ requests goes down she says.$pause$$n$\nIt'll go down by $red$2$black$ if it's a $red$green frog$black$, and by $red$1$black$ if it's a $red$blue frog$black$.",
     "Comments": "",
     "u8": [
       139,
@@ -494871,7 +494871,7 @@
   },
   {
     "Japanese": "\\8b\\d\\86\\3(Blueberry)<br>「モンスターにギタイしている<br>[space]カエルを見つけると‥‥‥‥<br>[space]<span class=\"red\">キヤシカゥアのツボ</span>が要求<br>[space]するカエルの数が減るんだって。\\82<br>[space]<span class=\"red\">緑のカエル</span>なら<span class=\"red\">２個</span>、<br>[space]<span class=\"red\">青のカエル</span>なら<span class=\"red\">１個</span>。",
-    "English": "\\86\\03$n$\n@If you find a frog disguised as a monster...$n$\nThey say the $キヤシカゥアのツボ$ will ask for fewer frogs.$pause$$n$\n2 fewer for a $red$green frog$black$, and 1 fewer for a $red$blue frog$black$.",
+    "English": "\\86\\03$n$\n@If you find a frog masquerading as a monster... the number of frogs the $red$$キヤシカゥアのツボ$$black$ requests goes down she says.$pause$$n$\nIt'll go down by $red$2$black$ if it's a $red$green frog$black$, and by $red$1$black$ if it's a $red$blue frog$black$.",
     "Comments": "",
     "u8": [
       139,

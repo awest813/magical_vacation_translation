@@ -25,8 +25,18 @@ The main goal is to make the English experience feel polished and coherent by it
 Apply `mv.bps` to your own dump of the original Japanese ROM (8 MB, CRC32 `59CBE914`) with a BPS patcher such as Flips or Rom Patcher JS. The patch refuses other dumps.
 
 - **Emulators:** any accurate GBA emulator should work, for example mGBA. Many can also apply the patch while loading if it has the same name as the ROM.
+- **No "New Game/Continue" on the title screen:** set the emulator's save type to Flash 64 KB (players reported this for VisualBoyAdvance).
 - **Real hardware:** see [below](#game-boy-advance-nintendo-ds-and-other-hardware).
 - **Updating to a newer patch:** continue from an in-game save, not a savestate. A savestate can point to where the text used to be and show garbled dialogue.
+
+## Known issues
+
+Two code bugs were reported by dingledoop in the [release thread](https://www.romhacking.net/forum/index.php?topic=20803.140). The suggested edits are **not applied or tested here**, because that needs the original ROM. Verify them against the thread first.
+
+| ROM offset | Problem | Suggested bytes |
+| --- | --- | --- |
+| `0x1650C` | Magic level-up text corrupts background graphics (`strh` should be `strb`) | `30 70` |
+| `0xC358` | Characters make no voice sounds, because the game looks for the Japanese quote instead of `@` | `01 0C 08 0A 40 28` |
 
 ## Build overview
 
